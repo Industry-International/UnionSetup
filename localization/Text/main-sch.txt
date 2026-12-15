@@ -1403,4 +1403,21 @@ Special Weapons Shop unlocked=特殊武器商店已解锁
 Special Weapons Shop - Capture to unlock the shop=特殊武器商店：占领后解锁商店
 Utility Weapons Shop unlocked=辅助武器商店已解锁
 Utility Weapons Shop - Capture to unlock the shop=辅助武器商店：占领后解锁商店
+
+// 战役大地图沿用社区原版地图译名
+Island=Island海岛
+Citadel=Citadel要塞
+Rafts=Rafts木筏
+Glacier=Glacier冰川
+Desert Hill=Desert Hill荒漠
+Archipelago=Archipelago群岛
+Canyon=Canyon峡谷
+Dustbowl=Dustbowl沙漠基地
+Coastline=Coastline海岸线
+Temple=Temple雪地神庙
+River Delta=River Delta三角洲
+Mountain Range=Mountain Range山脉
+Twin Islands=Twin Islands双子岛
+Tunnel=Tunnel隧道
+Vehicle Testing=Vehicle Testing载具测试地图
 #unset level 36
