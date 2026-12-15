@@ -13,29 +13,26 @@ PrintWarning(){
 ExitScript(){
   echo "Now you can close the terminal"
   read -s
-  exit
+  exit "${1:-0}"
 }
 
 CatchError(){
   echo -e "\e[33mWARNING: $1\e[0m"
-  ExitScript
-  ExitScript
-  read -s
-  exit
+  ExitScript 1
 }
 
 if (( $EUID == 0 )); then
   PrintWarning "This script cannot be run on root access";
-  EXitScript
+  ExitScript 1
 fi
 
-if [ $(uname -m) == "i386" ]; then
+if [[ $(uname -m) == i[3-6]86 ]]; then
   CatchError "32-bit platform is not compatible with this script";
 fi
 
 #是否为ARM
 isArm=0
-elif [ $(uname -m) == "i386" ]; then
+if [[ $(uname -s) == Darwin && $(uname -m) == arm64 ]]; then
   PrintWarning "ARM platform maybe not compatible with this script";
   isArm=1
 fi
@@ -66,7 +63,7 @@ bepinEXHash_macos_x64='22A872EFAE6EE658019BD7C25FDB05B361AAD876453A4D7B988790E72
 bepInEXInfo_macos_x64='5.4.23.3 for macos x64'
 
 #平台判断
-if [ $(uname -s) == "Drawin" ]; then
+if [ $(uname -s) == "Darwin" ]; then
   isMacos=1;
   echo "Runs on Macos"
   PrintWarning  "Maybe buggy, please feedback"
@@ -83,14 +80,14 @@ if (( $isMacos == 1 )); then
   cd ~
   homePath=$(pwd)
   gamePath="$homePath/Library/Application Support/Steam/steamapps/common/${gameName}/"
-  if test -e $gamePath; then
+  if test -e "$gamePath"; then
     :
   else
     CatchError "Cannot find out game path"
   fi
 else
   gamePath="$HOME/.steam/steam/steamapps/common/${gameName}/"
-  if test -e $gamePath; then
+  if test -e "$gamePath"; then
     :
   else
     CatchError "Cannot find out game path"
@@ -120,7 +117,7 @@ Please enter index"
     if (( $useProton != 0 && $useProton != 1)); then
       CatchError "Invaild input"
     fi
-  elif
+  else
     return;
   fi
 
@@ -153,48 +150,53 @@ Please enter index"
   echo "BepInEX downloaded"
 	
   #unzip
-  unzip -o $bepinexDownloadPath -d $gamePath 
+  unzip -o "$bepinexDownloadPath" -d "$gamePath"
   if (($? != 0)); then
     CatchError "BepInEX install failed" 
   fi
   echo "BepInEX installed"
   
-  #配置1
-  if (($isMacos == 1)); then
-    sed '/executable_name=""/a\executable_name="Ravenfield.app"' "$gamePath/run_bepinex.sh" > "$gamePath/run_bepinex.sh"
-  else
-    sed '/executable_name=""/a\executable_name="Ravenfield.x86_64"' "$gamePath/run_bepinex.sh" > "$gamePath/run_bepinex.sh"
+  # Windows compatibility mode uses winhttp.dll instead of a native launch script.
+  if ((useProton == 1)); then
+    return
   fi
+
+  executableName="Ravenfield.x86_64"
+  if ((isMacos == 1)); then
+    executableName="Ravenfield.app"
+  fi
+  launchScript="${gamePath%/}/run_bepinex.sh"
+  mv "$launchScript" "$launchScript.txt" &&
+    sed "s/^executable_name=\"\"$/executable_name=\"$executableName\"/" "$launchScript.txt" > "$launchScript"
   if (($? == 0)); then
     echo "BepInEX configured"
   else 
-    PrintWarning "BepInEX configure failed, manual configure maybe needed, please open game directory and follow `https://docs.bepinex.dev/` to check file `run_bepinex.sh`"
+    PrintWarning "BepInEX configure failed, manual configure maybe needed, please open game directory and follow https://docs.bepinex.dev/ to check file run_bepinex.sh"
   fi
   
   #配置2
-  chmox u+x $gamePath/run_bepinex.sh
+  chmod u+x "$gamePath/run_bepinex.sh"
   if (($? == 0)); then
     echo "BepInEX script access configured"
   else 
-    PrintWarning "BepInEX script access configure failed, manual configure maybe needed, please open game directory and follow `https://docs.bepinex.dev/` to configure `run_bepinex.sh` on terminal"
+    PrintWarning "BepInEX script access configure failed, manual configure maybe needed, please open game directory and follow https://docs.bepinex.dev/ to configure run_bepinex.sh on terminal"
   fi
   
   #arm配置
   if (($isArm == 1)); then
-    echo "#!/bin/sh
-arch -x86_64 /bin/bash ./run_bepinex.sh" > $gamePath/RUN_ME.sh
-    chmox u+x $gamePath/RUN_ME.sh
+    printf '%s\n' '#!/bin/sh' 'exec arch -x86_64 /bin/bash "$(dirname "$0")/run_bepinex.sh" "$@"' > "$gamePath/RUN_ME.sh"
+    chmod u+x "$gamePath/RUN_ME.sh"
 	if (($? == 0)); then
       echo "BepInEX script for arm access configured"
     else 
-      PrintWarning "BepInEX script for arm access configure failed, manual configure maybe needed, please open game directory and follow `https://docs.bepinex.dev/` to configure `run_bepinex.sh` on terminal"
+      PrintWarning "BepInEX script for arm access configure failed, manual configure maybe needed, please open game directory and follow https://docs.bepinex.dev/ to configure run_bepinex.sh on terminal"
     fi
   fi
 }
 
 function ApplyRavenM() {
-  json=$(curl 'https://api.github.com/repos/iliadsh/RavenM/releases/latest' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' -H 'Connection: keep-alive' -H 'Sec-Fetch-Dest: document' -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0' -H 'sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135"')
-  if (($? != 304)); then
+  json=$(curl -f 'https://api.github.com/repos/iliadsh/RavenM/releases/latest' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' -H 'Connection: keep-alive' -H 'Sec-Fetch-Dest: document' -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0' -H 'sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135"')
+  if (($? != 0)); then
     CatchError "Error when fetching info of RavenM"
   fi
   
@@ -223,18 +225,15 @@ ApplyRavenM
 
 #最后步骤
 echo "Installation fisished"
-if (($isArm == 1)); then
-  echo "Run BepInEX from the game directory, please run the script `RUN_ME.sh` which created by this script instead of `run_bepinex.sh`"
+if ((isArm == 1 && useProton != 1)); then
+  echo "Run BepInEX from the game directory, please run the script RUN_ME.sh which created by this script instead of run_bepinex.sh"
 fi
 
 echo "if you want to run BepInEX, please add this command to game startup argument(On Steam -> Game properties -> Advanced startup arguments, or others):"
 if (($useProton == 1)); then
   echo "WINEDLLOVERRIDES=\"winhttp.dll=n,b\" %command%"
-elif (($macos == 1)); then
-  if (($isArm == 1)); then
-    echo "\"$gamePath/RUN_ME.sh\" %command%"
-  else
-  fi
+elif ((isMacos == 1 && isArm == 1)); then
+  echo "\"$gamePath/RUN_ME.sh\" %command%"
 else
   echo "./run_bepinex.sh %command%
 "
