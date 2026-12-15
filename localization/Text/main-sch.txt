@@ -1,0 +1,1449 @@
+;filename: main-sch.txt
+;description: a example mlang for origin game file on schinese
+;tip: if you want to enable the full support of talk UI, you can let the plugin setting GeneratePartialTranslations=True
+;updatetime: 202604182200
+
+
+
+
+#set level 0
+;loadingsence 初始场景
+LOADING MENU...=正在加载游戏...
+
+
+
+
+#set level 1
+;menu_loadingmods 主菜单_载入模组
+LOADING CUSTOM CONTENT=正在加载模组...
+
+;menu_mainmenu 主菜单_选项
+PRESS ANY BUTTON=按下任意键以继续
+PLAY=开始游戏
+MODS=模组
+MAP EDITOR=地图编辑器
+OPTIONS=设置
+QUIT=退出
+
+;menu_modpage 主菜单_MOD页
+Find more mods here!=在这里找到更多模组！
+BROWSE WORKSHOP=浏览Steam创意工坊
+Ravenfield is not connected to Steam - No Steam Workshop mods available=游戏未连接Steam - Steam工坊模组不可用
+This mod contains custom game content=外部未知来源模组包
+DISABLE=禁用此模组
+DISABLED=已禁用
+RELOAD MOD CONTENT=重新加载模组
+
+;menu_mode 主菜单_模式
+INSTANT ACTION=即时战斗模式
+CONQUEST=战役模式
+CAMPAIGNS=战役模式
+
+;menu_mode_conquest 主菜单_模式_conquest
+Hey! Conquest is still very early and under active development. A lot of features are currently lacking or not available, so the experience might feel a little light. \n\nPlease check back from time to time and see how things are shaping up!=Hi!  Conquest征服 仍是一个相当早期的且 **低开发优先级** 的游戏模式, 一堆特性还未实装或完善, 导致目前游玩并无什么亮点\n 但我们欢迎你常回来看看这里又多了什么新东西!
+NEW=新存档
+CONTINUE=继续上次存档
+
+;menu_mode_campaigns
+Campaigns=战役模式
+Select Campaign=选择模式
+Load=载入
+Continue=继续
+Start new=新建存档
+ 
+;menu_campaigns_mode
+Arcade=休闲
+Play through 9 rounds of increasingly difficult battles. Choose wisely between new weapons, extra vehicles or reinforcements as you prepare for the final showdown.\n\nNo arcade session plays quite the same so good luck out there!=进行九局难度渐增的战斗，在生死对局中慎重选择新武器、额外载具和增援\n\n所有存档都是随机的，顺祝玩得开心！
+
+;menu_campaigns_new
+Start=开始
+Back=返回
+CONFIGURE GAME=配置游戏
+Requires at least: 3 active maps=至少需要3张地图组成战役
+MAP POOL SELECT=选择地图
+Required map count: 3=需要地图数: 3
+NO NIGHTS=禁用夜晚
+MATCH LENGTH=每局游戏长度
+Shortened=短
+Extended=加长
+
+;menu_mode_instant 主菜单_模式_instant
+MAIN=主要
+CONFIG=配置
+
+;menu_mode_instant_old 主菜单_模式_instant_主配置_old
+MAP=地图
+CUSTOM MAPS=自定义地图
+GAME MODE=游戏模式
+PLAYER TEAM=玩家队伍
+GAME LENGTH=游戏长度
+BOTS=Bot数量
+BALANCE=双方队伍人数平衡
+GAME CONFIGURATION=游戏配置
+CHARACTER SKINS=队伍皮肤
+WEAPON SWITCH=武器编辑页面
+VEHICLE SWITCH=载具编辑页面
+MUTATORS=脚本模组页面
+
+;menu_mode_instant
+GAME MODES=游戏模式
+CONFIGURE FLAGS=自定义初始据点
+RESPAWN TIME=重生间隔
+BOT AMOUNT: EAGLE=EAGLE队伍 Bot数量
+BOT AMOUNT: RAVEN=RAVEN队伍 Bot数量
+Play=开始游戏
+
+;menu_mode_instant_map_old 主菜单_模式_instant_地图_old
+Cool Story Mission=非常酷的故事模式
+Island=Island海岛
+Citadel=Citadel要塞
+Rafts=Rafts木筏
+Glacier=Glacier冰川
+Desert Hill=Desert Hill荒漠
+Archipelago=Archipelago群岛
+Canyon=Canyon峡谷
+Dustbowl=Dustbowl沙漠基地
+Coastline=Coastline海岸线
+Temple=Temple雪地神庙
+River Delta=River Delta三角洲
+Mountain Range=Mountain Range山脉
+Twin Islands=Twin Islands双子岛
+Tunnel=Tunnel隧道
+Vehicle Testing=Vehicle Testing载具测试地图
+No custom maps found :(\n\nYou can find and download maps on Steam Workshop!=无外部地图
+This custom level has no image :(=此地图无封面
+
+;menu_mode_instant_gamemode  主菜单_模式_instant_游戏模式
+SCRIPTED MISSION=脚本故事模式
+BATTLE=BATTLE战争模式
+Battle=BATTLE战争模式
+HAUNTED=HAUNTED亡灵模式
+POINT MATCH=POINT MATCH据点征服模式
+SKIRMISH=SKIRMISH死斗模式
+DOMINATION=DOMINATION兵力对抗模式
+SPEC OPS=SPEC OPS特别行动模式
+
+;menu_mode_instant_team  主菜单_模式_instant_玩家队伍
+Spectator=观察者
+
+;menu_mode_instant_length_old 主菜单_模式_instant_游戏长度_old
+EPIC!=史诗级！
+Long=超长
+Normal=标准
+Short=短小
+
+;menu_mode_instant_length 主菜单_模式_instant_游戏长度
+Epic=史诗级
+
+;menu_mode_instant_config_old 主菜单_模式_instant_配置预设_old
+LOAD CONFIGURATION=加载一个配置...
+Default Weapons/Vehicles=原版武器/载具
+SAVE NEW CONFIG=保存新配置
+SAVE CONFIGURATION=保存配置
+NAME=名称
+SAVE=保存
+CONFIGURATION SAVED!=已保存
+
+;menu_mode_instant_config
+TEAM CONFIG=队伍配置
+Save=保存
+SAVE TEAM=保存
+EDIT EAGLE=编辑 EAGLE队伍
+EDIT RAVEN=编辑 RAVEN队伍
+MUTATOR CONFIG=脚本配置
+Switch team=切换队伍
+SAVE GAME CONFIG=保存配置
+SAVE TEAM CONFIG=保存配置
+Saved configs=已保存的配置
+FILE NAME=文件名
+Link to team configs=关联单个对应队伍配置
+Save or load active team configs to use=仅于单独在队伍配置页面里保存配置可用
+Override save=保存并覆盖
+Save as new=创建并保存
+
+
+;menu_mode_instant_teamconfig
+TEAM CONFIGURATION=队伍配置
+DEFAULT EAGLE=原版
+DEFAULT RAVEN=原版
+TEAM NAME=队伍名
+Color=颜色
+Skin=皮肤
+WEAPONS=武器
+VEHICLES=载具
+Skin Select=选择皮肤
+Weapon Select=选择武器
+Vehicle Select=选择载具
+DEFAULT=原版
+Tab / Scroll\nRMB on Load Team=Tab键或滚轮\n右键预设列表的选项
+Switch Team\nLoad Specific=切换队伍\n加载特定预设项
+Load Skin=只加载皮肤
+Load Weapons=只加载武器
+Load Vehicles=只加载载具
+
+;menu_mode_instant_picker
+FILTER=筛选
+ALL=所有
+MOD=模组
+ALL MODS=所有模组
+OFFICIAL=原版
+MOD: OFFICIAL=MOD: 原版
+MOD: ALL MODS=MOD: 所有模组
+CLEAR FILTER=清空筛选条件
+Search...=搜索...
+Tab\nA/D or </>\nLMB + Drag \nRMB on Image\nRMB on "Switch Team"\n1-4\nShift + 1-4=Tab键\nA和D或<和>\n鼠标左键图标并拖动 \n右键图标\n右键`切换队伍`按钮\n1-4\nShift键 + 1到4
+Switch Team\nSwitch Slot\nPaint\nExtra Options\nCopy to Other Team\nChange Paint Option\nPaint All=切换队伍\n切换类型\n\n涂抹稀有度\n拓展菜单\n复制配置到隔壁\n\n选择稀有度 \n全部应用
+
+
+;menu_mode_instant_picker_skin
+SKINS=皮肤
+No skins found with these filters :(\n\nYou can find and download more on Steam Workshop!=找不到目标皮肤
+
+;menu_mode_instant_picker_weapon
+Weapon slot:=武器
+ALL WEAPONS=所有武器
+ENABLED=已启用项目
+Disabled=已禁用
+RARITY=稀有度
+ANY RARITY=任意
+COMMON=普通
+UNCOMMON=不平常
+RARE=稀有
+No weapons found with these filters :(\n\nYou can find and download more on Steam Workshop!=找不到目标皮肤
+CLEAR FILTERS=清空筛选条件
+
+;menu_mode_instant_picker_vehicle
+VEHICLE SLOT:=载具
+ALL VEHICLES=所有载具
+ALL VEHICLE TYPES=所有载具
+CAR=吉普车
+CAR MG=武装吉普车
+QUADBIKE=四轮摩托
+TANK=坦克
+ATTACK HELI=攻击直升机
+TRANSPORT HELI=运输直升机
+BOMBER PLANE=轰炸机
+ATTACK PLANE=攻击机
+TRANSPORT BOAT=运输艇
+ATTACK BOAT=攻击艇
+MG TURRET=固定机枪
+ANTI TANK TURRET=反坦克炮
+ANTI AIR TURRET=防空炮
+SHOW ALL=所有
+TYPE=类型
+ALL TYPES=所有类型
+RESET FILTER=清空筛选条件
+No vehicles found with these filters :(\n\nYou can find and download more on Steam Workshop!=找不到目标载具
+PAINT ALL=全部应用稀有度
+SWITCH TEAM=切换队伍
+Filter by author=按Mod作者筛选
+Filter by mod=按Mod包筛选
+Paint all in tag=本槽位全部应用
+
+;menu_mode_instant_picker_mutator
+PLAYER ALL WEAPONS=玩家可用所有武器
+PLAYER LOADOUT SHOWS ALL WEAPONS=忽略队伍配置
+PAINT EXPLOSIONS!!!!=血液溅射爆炸
+EVERYWHERE=任何地方
+CHOCOLATE RAIN=巧克力雨
+Get your sugar rush here!=糖分补给在这里!
+
+;menu_mode_instant_picker_map
+MAPS=地图
+SCRIPTED MAPS=脚本任务地图
+No maps found with these filters :(\n\nYou can find and download maps on Steam Workshop!=找不到目标地图
+
+;menu_mode_instant_skin_old   主菜单_模式_instant_皮肤_old
+Default=原版
+Ravenfield 2016=方块人版本(RF 2016)
+
+;menu_mode_instant_other  主菜单_模式_instant_其他配置
+PAINT EXPLOSIONS EVERYWHERE!!!!=血液溅射爆炸
+Respawn Time=重生间隔
+Reverse Mode=初始据点反转
+Player Has All Weapons=玩家可用所有武器
+Night=夜晚模式
+Configure Flags=自定义初始据点
+
+;menu_mode_instant_weapon  主菜单_模式_instant_武器
+TOGGLE ALL=全选
+BOTH TEAMS=队伍双方
+
+;menu_mode_instant_vehicle  主菜单_模式_instant_载具
+None=无
+NONE=无
+Official Vehicles=官方(Official)载具
+Attack Plane=攻击机
+Anti Air=防空炮
+Transport Boat=运输艇
+Quadbike=四轮摩托
+Attack Heli=攻击直升机
+APC=装甲人员运输车
+Car MG=武装吉普车
+Bomber Plane=轰炸机
+Anti Tank=反坦克炮
+Tank=坦克
+Attack Boat=攻击艇
+;fix
+ATTACK BOAT - Official=ATTACK BOAT - Official
+MG Turret=固定机枪
+Transport Heli=运输直升机
+Car=吉普车
+SHOW ALL VEHICLES=显示所有载具
+
+;menu_mode_instant_mutator  主菜单_模式_instant_mutators
+Restricts ground vehicles and boats from firing at aicraft=限制地面载具和船只向飞机开火
+RESTRICT ANTI-AIR=反制空
+BIG HEAD MODE=令人头大
+Bigger killstreak \= bigger head!=大头皮肤
+How Big?=有多大?
+Limit Break=
+Allows the bots to complain when you teamkill them.=Bot的虚拟实时聊天框
+CHAT FEED=聊天框
+Puts a name tag label over all soldiers=显示别的Bot头上的名称
+NAME TAGS=名称标签
+Adds a crosshair to your weapon=给你的武器添加准星
+CROSSHAIR=准星
+Color %=颜色配置
+Alpha=透明度
+TEAM COLORS=自定义队伍颜色
+Here comes Duck team!=我超，哪来的鸭队!
+Team 1=队伍 1
+Team 2=队伍 2
+EAGLE=EAGLE
+RAVEN=RAVEN
+SPARROW=麻雀队
+DUCK=鸭队
+PENGUIN=企鹅队
+CROW=乌鸦队
+KILL FEED=击杀记录
+Whodunnit=到底谁是凶手
+VEHICLE REINFORCEMENTS=载具增援
+Calls in vehicles periodically=定期召唤载具
+Friendly=友军
+Enemy=敌军
+Airplanes=飞机
+Helicopters=直升机
+Repeat=重复
+Once=仅一次
+Repeat Spawn Time=重复间隔
+
+#set level 2
+;menu_loadmap  主菜单_模式_instant_进入地图ing
+LOADING=加载中
+Done=完成
+Starting Map=进入地图...
+Loading terrain=加载地形...
+Loading materials=加载材质...
+Loading covers=加载风格背景...
+Loading prefabs=加载预制件...
+Unpacking Data=解读数据...
+Finding Map=检索地图...
+
+
+
+#unset level 0, 1, 2, 12, 13, 26, 27
+;sence_menu 游戏中_菜单
+RESUME=继续游戏
+RESTART=重新开始
+OPTIONS=游戏选项
+QUIT TO MENU=回到主页面
+SHUTDOWN=关闭游戏
+BACK TO EDITOR=返回地图编辑器
+SURRENDER=投降
+ARE YOU SURE YOU WANT TO\nQUIT THIS GAME?=真的想退出游戏吗?
+
+;sence_loadout 游戏中_loadout面板
+BATTLE PLAN=作战计划
+DEPLOYMENT=出生地点
+DEPLOY=部署
+RESPAWN=重生并应用
+ALWAYS FOLLOW PLAN=总是遵循作战计划
+
+;sence_inspet 游戏中_上帝模式
+Press I for image effects, Ctrl+I to disable image effects. Hide the UI with Home/End=按I键启用景深(Ctrl+I 关闭), 按Home/End键隐藏UI,按空格键启用摄像机平滑
+
+;sence_hub_squad  游戏中_小队ui
+SQUAD - FOLLOW=小队状态 - 跟随中
+SQUAD - GO TO=小队状态 - 前往目的地
+SQUAD - HOLD=小队状态 - 待命
+NO SQUAD=无小队
+GO TO=前往
+REGROUP=集合
+CLOSE=关闭
+MOVE TO=前往
+ATTACK SOLDIER=攻击敌兵
+ATRACK POINT=攻下据点
+DEFEND POINT=防卫据点
+
+;sence_hub  游戏中_hub与击杀提示
+OOPSIE...=意外阵亡
+VICTORY=胜利
+DEFEAT=战败
+
+;sence_hub_keybindtip 游戏中_键位提示
+Change Fire Mode=切换开火模式
+Change Scope=切换瞄具
+Plant Timed Explosive (30s)=部署定时引爆 (30秒)
+
+;sence_vehicle 游戏中_官方载具hub
+SMOKE=烟雾弹
+R.RATE=刷新率
+SPEED=速度
+SPD=速度
+GEAR=挡位
+RDY=就绪
+FLARE RDY=干扰弹 就绪
+AUTO HOVER=自动悬停启用
+H-SPD=水平速度
+V-SPD=垂直速度
+ALT=高度
+
+
+#set level 12
+;MapEditor_mainmenu 地图编辑器_主菜单
+MAP EDITOR=地图编辑器
+LOAD MAP=加载地图
+CREATE NEW=新建地图
+EXIT=返回主菜单
+
+;MapEditor_creating 地图编辑器_主菜单_创建
+GENERATE MAP=创建地图
+Map Size=地图大小
+SMALL=迷你
+MEDIUM=中等
+LARGE=巨大
+Biome=风格
+Flat=海平面
+Round Island=环岛
+Monument Valley=峡谷
+GENERATE=生成
+GENERATING MAP=生成地图
+Crunching numbers...=使用随机种子生成中...
+OK=确定
+
+#set level 12, 13
+;MapEditor_filedialog
+LOAD MAP=加载
+File name=文件名
+Enter text...=输入文件名...
+Show autosaves=显示自动存档
+LOAD=加载
+CANCEL=返回
+ERROR=错误
+;;;An error occurred while trying to load the map descriptor.\n\nError:\nArgumentException: Map name is empty (or contains only spaces.)\nParameter name: mapName=未选择地图
+
+#set level 13
+;editsence_ui 地图编辑器_主界面_选修卡
+MAIN MENU=主菜单
+PLAY=开始游戏
+OPEN=打开
+SAVE=保存
+LEVEL DETAILS=地图配置
+SETTINGS=编辑器设置
+NAV-MESH=寻路预览
+MUTE=静音
+NIGHT=夜晚视图
+EXIT=退出编辑器
+GLOBAl=GLOBAL
+LOCAL=LOCAL
+SELECT=选择
+MOVE=移动
+ROTATE=旋转
+SCALE=缩放
+TERRAIN=地形
+PLACE=物品
+PHOTO=封面
+ASSETS=物品
+MATERIALS=地形材质
+HELP=帮助
+Are you sure? Any changes are lost.=你确定吗? 修改将不被保存.
+YES =是
+NO=否
+Autosaved as ''=
+PRESS SPACE TO TAKE PHOTO=按下 空格键 来拍摄地图封面
+Map icon was saved=地图封面已保存
+Saved=地图已保存
+SAVE MAP=保存地图
+Save pathfinding graph=一并保存寻路NAV-MESH
+The pathfinding graph is necessary to play the map. But it can be slow to generate. You can leave the option disabled while building your map to speed up the saving process. Remember to save with pathfinding enabled from time to time.=NAV-MESH对bot是必须的, 你可以暂时关闭该选项或者直接按 Ctrl+S 来加快保存速度, 但最后导出时一定要记得打开!
+OVERWRITE=覆盖
+Overwrite existing file?=覆盖已有的地图吗(也许是自己)?
+GENERATING NAV-MESH=扫描并构建寻路NAV-MESH
+Late post processing=正在进行最后的工作...
+
+
+;editsence_ui_hierarchy 地图编辑器_主界面_场景层级
+HIERARCHY=场景层级
+ADD=添加
+DELETE=删除
+RENAME=重命名
+
+;editsence_mapset 地图编辑器_主界面_地图配置
+;editsence_mapset_neighbours 地图编辑器_主界面_地图配置_临近据点关联
+Neighbours=临近据点关联
+The bots will move from capture point to capture point in the order set on this page.\n\nThis is also where you decide if capture points are accessable by boat and land vehicles.=Bot将按照此页面设置的顺序在据点之间移动.\n\n这也决定每个据点之间,Bot是否可由船只和陆地载具进入.
+Land=陆路可通
+Water=水路可通
+One way=单向路线
+REVERSE=反转
+
+;editsence_mapset_bilpmap 地图编辑器_主界面_地图配置_小地图
+Minimap=小地图
+Adjust the minimap camera here.=在这里调整小地图视角.
+FOV=视角范围FOV
+CENTER=归位中心
+CENTER TERRAIN=以地形为中心
+CENTER OBJECTS=以物体为中心
+
+;editsence_mapset_sc  地图编辑器_主界面_地图配置_背景相机
+Scenery Camera=背景相机
+Select the scenery camera in the hierarchy.=在这里生成和定位进入地图时显示背景画面的相机的位置
+SELECT CAMERA=定位相机
+
+;editsence_mapset_meta 地图编辑器_主界面_地图配置_meta
+Metadata=元数据
+INSTANT ACTION INFO=即时行动模式信息
+Display Name=显示名称
+Your level name=你地图的名字
+Recommended Bot Count=建议的Bot数量
+Biome=地图群落风格
+LEVEL INFO=地图信息
+Unknown=未知
+Grass=草原
+Desert=沙漠
+Jungle=热带丛林
+Snow=雪地
+Gloom=昏暗
+Terrain=地形
+Plains=平原
+Forest=森林
+Mountains=群山
+Ocean=海洋
+Decorate=装饰
+Nothing=无
+Decorator=主菜单预览背景风格
+Settlement=居民地
+City=城市
+Airport=机场
+Factory=工厂
+Base=基地
+
+;editsence_mapset_world  地图编辑器_主界面_地图配置_世界属性
+World=世界环境
+Water Level=海平面高度
+
+;editsence_mapset_lighting   地图编辑器_主界面_地图配置_环境光
+Lighting=环境光照
+Sunlight Color=太阳光颜色
+Moonlight Color=月光颜色
+Sun Direction=太阳方向(角度)
+Moon Direction=月亮方向(角度)
+Sun Pitch=太阳高度
+Moon Pitch=月亮高度
+Day Light Above=白天高光
+Night Light Above=夜晚高光
+Day Light Side=白天侧光
+Night Light Side=夜晚侧光
+Day Light Below=白天底光
+Night Light Below=夜晚侧光
+Day Fog Color=白天雾色
+Night Fog Color=夜晚雾色
+Day Fog Density=白天雾密度
+Night Fog Density=夜晚雾密度
+COLOR PICKER=拾色器
+Intensity=色彩浓烈程度
+HEX=HEX值
+OK=确定
+CANCEL=取消
+
+;editsence_editorsetting
+EDITOR SETTINGS=编辑器设置
+Snap to Grid Size=?网格捕捉大小
+Autosave Interval (0 = disable)=自动保存间隔 (0=禁用)
+
+;editsence_mapset_atom   地图编辑器_主界面_地图配置_
+Atmosphere=大气散射
+Day Sky Thickness=白天天空厚重度
+Night Sky Thickness=夜晚天空厚重度
+Day Sky Exposure=白天天空通透率
+Night Sky Exposure=夜晚天空通透率
+Sun Size=太阳大小
+Moon Size=月亮大小
+Day Sky Tint=白天天空色调
+Day Ground Color=白天地面色调
+Night Sky Tint=夜晚天空色调
+Night Ground Color=夜晚地面色调
+Post Processing Preset=后处理预设
+Default=默认
+Bright=明亮
+Muted=沉寂
+Dark=黑暗
+HotSand=热土
+ScorchingFire=火炙
+CoolIce=冰雪
+FrozenSolid=冻土
+Moody=幻情
+Trippy=迷幻
+
+;va
+Validation=可玩性检查
+Validate this map prior to publication=检查地图是否满足可游玩要求
+Please fix the following problems:=以下问题需要修正:
+No problems found!=没有问题需要修正
+
+
+;up
+Upload=上传
+Upload this level to the Steam Workshop=发布地图到创意工坊
+Step 1. Validate=<b>第一步 可玩性检查</b>
+Let's make sure there are not problems with this level=检查地图是否满足可游玩要求
+Step 2. Connect to Steam=<b>第二步 连接Steam</b>
+Make sure Steam is running on your computer=确保Steam正在运行
+CONNECT=连接
+Not connected to Steam=未连接
+Step 3. Create or select a Workshop item=<b>第三步 创建或选择工坊物品</b>
+Create a new Workshop item or update an old=新建或更新已有物品
+Select an item=<b>选择一项工坊物品</b>
+REFRESH=刷新
+CREATE=新建
+Open item's workshop page=> 打开物品的工坊界面
+Step 4. Enter item details=<b>第四步 创建或选择工坊物品</b>
+Describe your level (blank fields are not updated)=描述你的地图 (留空处不会更新)
+Enter a memorable name for this level...=输入一个令人难忘的名字...
+Description=简介
+Describe what makes this level unique...=描述为什么这个地图如此特别...
+Changelog (optional)=更新日志 (可选)
+Describe any changes you've made to the level...=描述你的修改...
+Preview image=封面预览
+This image shows up in the Workshop and on the level select screen.=这个图片将作为物品和主菜单地图选择处的封面
+RELOAD=重新载入
+Step 5. Publish to Steam Workshop=<b>第五步 发布</b>
+Upload the level and publish it on the Steam Workshop. Take a moment to verify that everything is correctly entered. Blank fields are not updated (they will use their previous value if one exists on the Steam Workshop.)=上传此地图到工坊, 记得检查是不是东西都填对了 (留空处不会更新)
+Make public=使物品公开
+By submitting this item, you agree to the workshop=上传即表示您同意工坊用户协议: 
+PUBLISH=上传
+UPLOAD
+Uploading item to Steam Workshop=上传中
+UPLOADING=上传中
+SUCCESS=成功
+Your level was successfully published on the Steam Workshop!\n\nPlease visit the workshop page and verify the submited values. A browser window should open automatically.=已上传!\n\n请访问工坊并检查, Steam窗口应该已经打开
+
+
+;editsence_assetbro 地图编辑器_主界面_物品浏览器
+ASSET BROWSER=物品浏览器
+Search...=搜索...
+​Search Results=搜索结果
+Buildings=建筑物
+Built-in Types=必备物体
+Detail=细节
+Halloween=万圣节
+Ivy=藤蔓
+Level=补给箱&水
+Modular Science Lab=实验室物体
+Nature=自然景观
+Office=办公室物体
+Primitives=基本图形
+Props=支架
+River=河
+Rocks=岩石
+Ruins=废墟
+Snow Temple=雪地神庙
+Trees=树
+Trenches=壕沟
+Waterfalls=瀑布
+Audio Source=声音源
+Avoidance Box=避障箱
+Capture Point=据点
+Colilder Box=空气墙
+Ladder=梯子
+Light=光
+Pathfinding Box=寻路盒
+Pathfinding Link=寻路链接器
+Spawn Point=出生点
+Turrent Spawner=固定炮塔生成器
+Vehicle Spawner=载具生成器
+
+
+;editsence_properties 地图编辑器_主界面_物体属性
+PROPERTIES=物体属性
+Position=位置
+Rotation=旋转
+Scale=缩放
+Name=名称
+Vehicle=载具
+Jeep=吉普车
+JeepMachineGun=武装吉普车
+Quad=四轮摩托
+Tank=坦克
+AttackHelicopter=攻击直升机
+TransportHelicopter=运输直升机
+BomberPlane=轰炸机
+AttackPlane=攻击机
+Rhib=运输艇
+AttackBoat=攻击艇
+Apc=APC
+Common=普通
+Uncommon=不平常
+Rare=稀有
+LowerThenHigher=若先低则后高
+Lower=偏低
+None=无
+MG TURRET=固定机枪
+ANTI TANK TURRET=反坦克炮
+ANTI AIR TURRET=防空炮
+Respawn=重生
+AfterDestroyed=被摧毁后
+AfterMoved=被驶走后
+Never=禁用
+Spawn Time=重生间隔
+Rarity Tier=生产载具的稀有度类型
+Roll Higher Tiers=稀有度偏高
+Rarity Fallback=稀有度策略
+Audio Clip=音频
+(None)=无
+base_alarm=警报
+bassy_wind
+cloth_flapping
+cloth_flapping_fast
+desert_ambience=沙漠
+flickering_light
+halloween_ambience=万圣节
+hanger_ambience=
+ocean_faraway_ambience=远海
+ocean_faraway_bassy_wind=远海狂风
+snowstrom_ambience=风雪
+spook_ops_gem=亡灵
+water_splash=水花
+waterfall=瀑布
+wind_ambience=风
+Max Distance=最大距离
+Min Distance=最小距离
+Volume=音量
+Short Name=简称
+Enter text...=输入文本...
+Owner=初始所有队伍
+Neutral=无
+Red=RAVEN
+Blue=EAGLE
+Protect Range=保护半径
+Capture Range=触发占领半径
+Capture Floor=触发占领深度
+Capture Ceiling=触发占领高度
+Capture Rate=占领用时
+Bottom Exit Direction=底部位置
+Height=高度
+Player Can Exit Halfway=可半程离开
+Top Exit Direction=顶部位置
+Color=颜色
+Range=范围
+
+
+;terra
+TERRAIN TOOL=地形绘制
+RAISE=抬高
+FLATTEN=削低
+SMOOTH=平滑
+Brush size=画笔大小
+Brush intensity=画笔力度
+Layers=地形贴图层级
+EDIT=编辑
+AUTO-PAINT=自动绘制贴图
+
+;t_texture
+MATERIAL EDITOR=地形贴图编辑器
+TEXTURE BROWSER=贴图浏览器
+MATERIAL PROPERTIES=贴图属性
+Main Texture=主贴图
+Normal Texture=底色贴图
+REMOVE=移除
+CLOSE=关闭
+
+;editsence_help 地图编辑器_主界面_帮助
+Help=帮助
+;;;<b>Introduction</b>\n\n • Press <i>CTRL+S</i> to save the descriptor (use the regular save menu to control whether or not to generate the nav-mesh)\n\n<b>Tools</b>\nOn the top bar there is a selection of several tools. Click on any tool to activate it. Some of the available tools are SELECT, MOVE, and ROTATE.\n\n • Press <i>ESC</i> at any time to return to the SELECT tool\n\n<b>Camera</b>\n • Hold <i>Right Click</i> to look around\n • Press <i>WASD</i> to move\n   ◦ and hold <i>SHIFT</i> to move faster\n\n<b>Object Selection</b>\n • Click an object to select it\n   ◦ and hold <i>CTRL</i> to add objects to the selection\n • Press <i>DELETE</i> to delete selected objects\n • Press <i>CTRL+C</i> to copy selected objects\n • Press <i>CTRL+X</i> to cut selected objects\n • Press <i>CTRL+V</i> to paste\n • Press <i>CTRL+Z</i> to undo\n • Press <i>CTRL+Y</i> to redo\n\n<b>Place Tool</b>\n • Press <i>Left Click</i> to place an object\n   ◦ and hold <i>SHIFT</i> to place another\n\n<b>Move Tool</b>\n • Drag an arrow to move the selected objects along that axis\n   ◦ and hold <i>SHIFT</i> to snap to the grid\n • Drag the center sphere to move the selected objects along the gound\n   ◦ and hold <i>CTRL</i> to snap the selected objects to the ground\n • The grid size is adjustable in the editor settings\n\n<b>Rotate Tool</b>\n • Drag a circle to rotate the object along that axis\n\n<b>Scale Tool</b>\n • Drag a cube to scale the object along that axis\n • Drag the center cube to scale the entire object\n\n<b>Terrain Tool</b>\n • Click the top toolbar to switch between the modes or select a layer to enable the paint mode\n \n<b>Terrain Tool - Raise</b>\n • Hold <i>Left Click</i> to raise the terrain\n • Hold <i>CTRL+Left Click</i> to lower the terrain\n\n<b>Terrain Tool - Flatten</b>\n • Press <i>CTRL+Left Click</i> to set the target height\n • Hold <i>Left Click</i> to raise or lower the terrain to the target height\n\n<b>Terrain Tool - Smooth</b>\n • Hold <i>Left Click</i> to smooth the terrain\n\n<b>Terrain Tool - Paint</b>\n • Hold <i>Left Click</i> to paint with the selected layer\n • Enter Paint Mode by clicking one of the layers (such as "Grass")\n • All layers are available in the Materials list\n • Auto-Paint will automatically detect slopes, beaches, and flat areas, and apply the correct texture to these\n   ◦ It will only modify the first three layers\n   ◦ It will perserve layers added by you=A
+
+#set level 27
+;campaigns_acrade_progress
+BEGIN=开始
+ROUND 1=第1局
+ROUND 2=第2局
+ROUND 3=第3局
+ROUND 4=第4局
+ROUND 5=第5局
+ROUND 6=第6局
+ROUND 7=第7局
+ROUND 8=第8局
+ROUND 9=第9局
+
+;campaigns_acrade_operation
+EQUIPMENT DROP=投放装备
+NEW VEHICLE=新载具
+REINFORCEMENTS=增援
+REROLL=另一批
+CONFIRM=确定
+CONTINUE=继续
+;fix
+Reroll 5=另一批 5<sprite=0>
+Buy=购买
+
+;campaigns_acrade_nextphrase
+EXIT=返回主菜单
+PICK YOUR BATTLE=选择进攻点
+DEPLOYABLE VEHICLES=可部署载具
+
+;campaigns_acrade_victory
+COMBAT LOG=战斗结算
+FORCES LOST=损失兵力
+WIN=战利品
+KILLS x0=无击杀
+LONGEST KILLSTREAK x0=无最高连杀
+POINTS CONTROLLED 1/4=控制据点 1/4
+VEHICLES DESTROYED:=摧毁载具:
+GROUND x0=地面 x0
+NAVAL x0=水上 x0
+AERIAL x0=空中 x0
+TOTAL EARNINGS=共
+<b>// VICTORY //</b>\n\nWELL PLAYED!!!\n\nWe will be adding a cool victory screen here!\nPlease check back soon :)=<b>// 胜利 //</b>\n\n干得漂亮!!!\n\n（目前结算UI还没做好，记得常回来看看 :D）
+
+
+#unset level 0, 2, 12, 13, 27, 99
+;option 游戏设置_分类
+GAME=游戏
+
+INPUT=操作
+VIDEO=视频输出
+BACK=返回
+APPLY=应用设置
+OPTIONS APPLIED!=已保存
+
+;option_game 游戏设置_分类_game
+Difficulty=游戏难度
+Easy=简单
+Hard=困难
+Bot Names=Bot名称来源
+Steam Friends=Steam好友
+Custom=自定义
+To change names, edit the botnames.txt file found in ravenfield/ravenfield_Data/botnames.txt=要编辑Bot名字，请编辑 ravenfield游戏根目录/ravenfield_Data/botnames.txt
+Music Sting Volume=刺耳音乐音量
+Music Volume=背景音乐音量
+SFX Volume=特效音效音量
+Audio Output Mix=音频输出混合
+Stereo=立体声
+Surrond 4=4环绕声道
+Surrond 5=5环绕声道
+Surrond 5.1=5.1环绕声道
+Surrond 7.1=7.1环绕声道
+The game must be restarted for Audio changes to take effect!=重启游戏来应用音频输出更改!
+Max Audio Sources=音频同时输出数上限
+Default=默认
+Increased=额外上限
+Field Of View=FOV视角广度
+Blood Splats=血液效果
+Reduced=少量的
+Decals Only=仅贴图
+Off=关闭
+Hitmarkers=命中指示
+Kill Indicators=击杀指示
+Show Control Hints=显示按键提示
+Toggle Crouch=单击切换半蹲(原为长按保持半蹲)
+Toggle Sprint=单击冲刺(原为长按保持冲刺)
+Toggle Aim=单击瞄准(原为长按保持冲刺)
+Auto Reload=无弹药时自动装填
+Endless Instant Action=游戏胜利时不自动结束
+Auto Load Vehicle Mod=测试模式下自动选择载具模组
+
+;MainMenu_option_input 游戏设置_分类_input
+Load Preset=加载预设...
+Keyboard=键盘
+Keyboard (Old flight controls)=键盘(旧飞行键位)
+Xbox Controller=XBOX控制器
+Steam Controller=Steam控制器
+Overwrite binds with...=覆盖键位预设
+Allow Joystick Binds\n=允许使用手柄
+Joystick Deadzone=手柄操作死区
+Move Front/Back=前/后移动
+Move Left/Right=左/右移动
+Lean Left/Right=左/右侧头
+Jump=跳跃
+Crouch\n=半蹲
+Prone=下趴
+Sprint\n=冲刺
+Kick=踢
+Squad Orders=小队面板
+Open Squad Leader Kit=打开小队指挥面板
+Toggle Night Vision=夜视仪
+Mouse Sensitivity=鼠标灵敏度
+Aim Up/Down=准星 上/下移
+Aim Left/Right=准星 左/右移
+Fire\n=开火
+Aim Down Sights=瞄准
+Reload=武器重装填
+Use=与物品交互
+Slow Motion=子弹时间
+Open Loadout\n=打开武器菜单
+View Map\n=查看小地图
+View Scoreboard\n=查看计分板
+Weapon 1=武器槽1
+Weapon 2=武器槽2
+Weapon 3=武器槽3
+Weapon 4=武器槽4
+Weapon 5=武器槽5
+Next Weapon=下一个武器
+Previous Weapon=上一个武器
+Fire Mode=切换开火模式(副武器)
+Next Scope / Zero Up=切换下一个瞄具
+Previous Scope / Zero Down\n=切换上一个瞄具
+Scope Scroll Modifier=瞄具切换键
+Hold Button + Scroll to change sight=瞄具切换键+鼠标滚轮 来切换瞄具
+Vehicle Camera=载具第三人称视角
+Vehicle Countermeasures=载具热诱弹
+Vehicle Seat 1=武器座位1
+Vehicle Seat 2=武器座位2
+Vehicle Seat 3=武器座位3
+Vehicle Seat 4=武器座位4
+Vehicle Seat 5=武器座位5
+Vehicle Seat 6=武器座位6
+Vehicle Seat 7=武器座位7
+Car+Boat Forward/Reverse=车&船只 前进 / 后退 
+Car+Boat Left/Right=车&船只 左 / 右转
+Heli Sensitivity=直升机操作灵敏度
+Heli Throttle Up/Down=直升机油门 上升 / 下降
+Heli Pitch Forward/Back=直升机水平 前进 / 后退
+Heli Turn Left/Right=直升机 左 / 右转
+Heli Roll Left/Right=直升机 左 / 右翻滚
+Heli Auto Hover=直升机自动悬停
+Plane Throttle Up/Down=飞机油门 上升 / 下降
+Plane Pitch Forward/Back=飞机水平 前进 / 后退
+Plane Turn Left/Right=飞机 左 / 右转
+Plane Roll Left/Right=翻滚 左 / 右翻滚
+Plane Sensitivity=飞机操作灵敏度
+Ravenscript Development=RS开发
+Toggle Console=打开控制台
+Reload Scripts (Test Mode only)=重载脚本(仅在测试模式下可用)
+LeftControl=左Ctrl
+LeftShift=左Shift
+Mouse Y +=鼠标上滑
+Mouse Y -=鼠标下滑
+Mouse X +=鼠标右滑
+Mouse X -=鼠标左滑
+Mouse0=鼠标左键
+Mouse1=鼠标右键
+Return=Enter
+Alpha1=1(非小键盘)
+Alpha2=2(非小键盘)
+Alpha3=3(非小键盘)
+Alpha4=4(非小键盘)
+Alpha5=5(非小键盘)
+Mouse4=鼠标侧键1
+Mouse3=鼠标侧键2
+Mouse ScrollWheel -=鼠标滚轮下滑
+Mouse ScrollWheel +=鼠标滚轮上滑
+
+;option_video 游戏设置_分类_video
+Some settings can only be changed in the main menu!=某些设置只能在主菜单修改!
+Quality Level=画质
+Fastest=最流畅
+Fast=流畅
+Simple=简单
+Good=标准
+Beautiful=优秀
+Fantastic=极致
+Resolution=分辨率
+Full Screen=窗口全屏
+V Sync=垂直同步
+High Dynamic Range\n=高动态范围
+Anti Aliasing=抗锯齿
+Off=关闭
+On=打开
+FXAA=一般FXAA
+SMAA Low=低精细SMAA
+SMAA Medium=精细SMAA
+SMAA High=高精细SMAA
+Draw Distance=渲染范围
+Reduced=少量的
+Full=全部
+Terrain Quality=地形质量
+Low=低
+Medium=中等
+High (Recommended)=高(推荐)
+Vegetation Density\n=植被密度
+Tiny=极少量的
+Vegetation Draw Distance\n=植被渲染范围
+Muzzle Flash Light\n=枪口闪光
+Low Intensity=低强度
+Weather Effects=天气效果
+Cloth Physics\n=旗帜物理效果
+POST PROCESSING=画面后处理
+Color Correction=色彩校正
+Ambient Occlusion=AO环境光遮蔽
+Bloom=光影
+High=高
+
+;menu_mode_instant_weapon
+ASSAULT=突击性武器
+MARKSMAN=远程武器
+CLOSE QUARTERS=近战武器
+STEALTH=消音武器
+HANDGUNS=手枪
+PDW=个人自卫武器
+SUPPORT=支援
+GRENADES=手榴弹
+ANTI ARMOR=反装甲武器
+EQUIPMENT=装备
+
+;menu_mode_instant_weapon_assault
+RK-44=RK-44 突击步枪
+GREASER=Greaser M3式冲锋枪
+SIGNAL DMR=Signal DMR 射手步枪
+QUICKSILVER=Quicksilver 冲锋枪
+PATRIOT=Patriot 爱国者突击步枪
+PATRIOT GL=Patriot GL 爱国者突击步枪 (榴弹)
+PATRIOT TAC=Patriot TAC 爱国者突击步枪 (消音)
+HMG=HMG 机枪
+
+;menu_mode_instant_weapon_marksman
+SL-DEFENDER=SL-Defender 阻击步枪
+RECON LRR=Recon LRR 射手步枪
+M1 GARRET=M-1 Garrett 加兰德步枪
+
+;menu_mode_instant_weapon_cq
+76 EAGLE=76 Eagle 霰弹枪
+AUTOMATICO AKIMBO=双持 Automatico 冲锋枪
+
+;menu_mode_instant_weapon_handgun
+S-IND7=S-IND7 半自动手枪
+S-IND7 [SUP]=S-IND7 半自动手枪 (消音)
+.357 CONDOR=.357 Condor 秃鹰左轮手枪
+BUNDLE O' BUSS=Bundle O' Buss 手铳
+
+;menu_mode_instant_weapon_pdw
+AA-AA=AA-AA 个人防空手枪
+AUTOMATICO=Automatico 冲锋枪
+
+;menu_mode_instant_weapon_aa
+DAGGER=Dagger 火箭筒
+SLAM-R=Slam-R 榴弹发射器
+SCALPEL=Scalpel 制导导弹
+HYDRA=Hydra 九头蛇制导导弹
+RAILGUN (UNPOWERED)=电磁炮(未充能)
+RAILGUN=电磁炮
+
+;menu_mode_instant_weapon_g
+SPEARHEAD=Spearhead 眩晕手榴弹
+SMOKE GRENADE=烟雾弹
+FRAG=手雷
+C-4=C-4 塑胶炸弹
+THUMPER=Thumper 榴弹发射器
+
+;menu_mode_instant_weapon_e
+WRENCH=扳手
+SABRE=军刀
+SQUAD LEADER KIT=小队战术望远镜
+RESISTANCE SWORD=<color\=#FF0000>圣剑</color>
+MEDIC BAG=医疗包
+AMMO BAG=弹药包
+AIR HORN=喇叭
+
+#unset level 0, 1, 2, 12, 13, 26, 27, 99
+! MISSILE LOCK !=！导弹锁定！
+! TGT WARNING !=！目标警告！
+"SHE IS FULL OF GAS AND READY TO GO SIR!"="油加满了，随时可以出发，长官！"
++ 1 victory point=+ 1 胜利点
++ Flight control tower=+ 航空管制塔
+.337 MG=.337 机枪
+<b><color\=#FFFFFF>COMMON</color></b>=<b><color\=#FFFFFF>普通</color></b>
+<color\="orange">Low</color> chance of victory=获胜概率<color\="orange">低</color>
+<color\=#0065FF>Eagle</color>=<color\=#0065FF>雄鹰</color>
+<i>Create New</i>=<i>新建</i>
+<team\=teamf>, the mission is go.=<team\=teamf>，任务开始。
+<team\=teamf>, the mission is go. Today's operation is supported by a recon operator.=<team\=teamf>，任务开始。今天的行动有侦察员支援。
+<team\=teamf>? Come in <team\=teamf>...\nAre you still there?=<team\=teamf>？请回答，<team\=teamf>……\n你们还在吗？
+> Hello world=> 你好，世界
+A configuration with this name already exists, do you want to override this save?=已有同名配置，是否覆盖该存档？
+A key for some sort of vehicle. It has a key chain of a little soldier with a pitchfork. How quaint.=某种载具的钥匙。钥匙扣上挂着一个拿草叉的小士兵，还挺别致。
+A photo is required (snap one with the Photo tool)=需要一张照片（请使用拍照工具拍摄）
+A strange lantern found in the woods. Despite having no candle inside, it still emanates a warm glow.=在树林里发现的一盏奇怪提灯。里面没有蜡烛，却仍散发着温暖的光芒。
+ACTOR=角色
+Add blue 1=蓝队 +1
+Add blue 2=蓝队 +2
+Add blue 3=蓝队 +3
+Add Card=添加卡牌
+Add Jeep Card=添加吉普车卡
+Add red 1=红队 +1
+Add red 2=红队 +2
+Add red 3=红队 +3
+add skip card=添加跳过卡
+Add tank card=添加坦克卡
+Aerial=空中
+Aerial Vehicles=空中载具
+Air=空中
+All objectives completed!=所有目标已完成！
+All targets neutralized at {0}.={0} 的目标已全部消灭。
+Allocated RAM=已分配内存
+Anti-tank=反坦克
+Anti-tank Weapons=反坦克武器
+ATTACK POINT=进攻据点
+ATTACKING ISLAND=进攻岛屿
+AUTO BATTLE=自动战斗
+AUTOMATIC=自动
+Autosave Interval (0 \= disable)=自动保存间隔（0 \= 禁用）
+Benchmark Results=基准测试结果
+BETA BRANCH INFO=测试分支说明
+Blackbird=黑鸟
+BOMBER - 500M=轰炸机 - 500 米
+Bonus loot=额外战利品
+BRAKE=刹车
+Build Info=构建信息
+BUTTON=按钮
+CAMPAIGN DEBUG=战役调试
+CAMPAIGN MAPS=战役地图
+CAMPAIGN RESULTS=战役结算
+Cancel=取消
+Cards=卡牌
+CASH\nBACK!=现金\n返还！
+Combat=战斗
+Combat cards=战斗卡
+Command=指挥
+COMMIT=提交
+CONFIGURING {0}=正在配置 {0}
+Cool game=好玩的游戏
+Copied to \nother team=已复制到\n另一支队伍
+Copy to other team=复制到另一支队伍
+Cost=消耗
+Cur FPS=当前帧率
+Current tab header=当前标签页标题
+Debug menu=调试菜单
+DEFAULT (MODIFIED)=默认（已修改）
+DETECTIVE BADGE=侦探徽章
+Do the thing=开始行动
+Eagle=雄鹰
+EARLY ACCESS BUILD=抢先体验版本
+Edit Soldiers=编辑士兵
+EDITOR=编辑器
+END GAME=结束游戏
+Enemy Man, 200 meters, front!=正前方 200 米，发现敌方步兵！
+Enter number...=输入数字……
+ENTER VEHICLE=进入载具
+ERROR LOADING CONTENT=内容加载失败
+Excellent work <team\=teamf>!=干得漂亮，<team\=teamf>！
+Excellent work <team\=teamf>, stand by for exfil!=干得漂亮，<team\=teamf>，待命撤离！
+EXIT GAME=退出游戏
+EXIT TO MENU=返回主菜单
+Eyes on targets, {0}.={0} 的目标已进入视野。
+Eyes open, a nearby {0} is patrolling the area.=注意，一辆 {0} 正在附近巡逻。
+Face off on the battlefield=在战场上正面交锋
+Field Label=字段标签
+FIGHT=出战
+Filter by creator=按作者筛选
+FLAG=旗帜
+FLARE WAIT=热诱饵冷却中
+FOOTER=页脚
+GAME OBJECTS=游戏对象
+Gamestate=游戏状态
+Gear 1=装备栏 1
+Gear 2=装备栏 2
+Gear 3=装备栏 3
+GEARS=装备
+Give Level Bonus=发放关卡奖励
+Give money 100=增加 100 金币
+GLOBAL=全局
+Green=绿色
+Ground=地面
+Ground Vehicles=地面载具
+HE SHELL=高爆弹
+HEADER=页眉
+Heads up, you have an incoming {0}.=当心，{0} 正在接近。
+HEAT SHELL=破甲弹
+HELLO WORLD=你好，世界
+HQ copies all.=总部已全部收到。
+HQ, <team\=teamf> is on board. Leaving the danger zone now!=总部，<team\=teamf> 已登机。正在撤离危险区域！
+I see enemy soldier leaving {0}, they are looking for you.=我看到敌军正离开 {0}，他们在找你们。
+I see targets at {0}.=我在 {0} 看到了目标。
+I'm in position with eyes on <team\=teamf>.=我已就位，看得到 <team\=teamf>。
+I'm seeing an inbound {0}. Better stay out of it's search area!=我看到 {0} 正在接近。避开它的搜索范围！
+I've got movement over at {0}.={0} 那边有动静。
+INCOMING\nTRANSMISSION\nFROM HQ=收到\n总部\n通讯
+Incoming {0}, looks like it's heading for that flare!={0} 正在接近，看来它是冲着那枚信号弹来的！
+ISSUE ORDER=下达命令
+It's really cool!=真的很好玩！
+ITEM NAME=物品名称
+Keep it up, <team\=teamf>!=继续加油，<team\=teamf>！
+KEYCARD=门禁卡
+KILLED <color\=red>STEEL</color>=击杀了 <color\=red>STEEL</color>
+KILLS=击杀
+KILLS x22=击杀 x22
+LANTERN=提灯
+LEFT/RIGHT=左／右
+Level Name=关卡名称
+Linked to game config=已关联到游戏配置
+Load an existing map or create something new!=加载已有地图或创建新地图！
+LOAD SAVE=读取存档
+LOADING FILE=正在加载文件
+Lobby View=查看房间
+LONGEST KILLSTREAK x16=最高连杀 x16
+Looking at {0}, got multiple targets.=正在观察 {0}，发现多个目标。
+Lose game=判负
+Lose Game=判负
+Lose money 100=扣除 100 金币
+MAP DETAILS=地图详情
+MAP NAME=地图名称
+marksman rifle\ncommon=精确射手步枪\n普通
+Material=材质
+Max FPS=最高帧率
+Mean FPS=平均帧率
+message=消息
+Metadata Editor=元数据编辑器
+Min FPS=最低帧率
+MISSILE LOCK=导弹锁定
+Mod description=模组描述
+Model=型号
+Move Missile Target=移动导弹瞄准点
+MOVE YOUR TROOPS, FROM ONE SPACE, AN ADDITIONAL SPACE.=将你的部队额外移动一格。
+My Cool Campaign=我的超酷战役
+my map=我的地图
+Naval=海上
+Naval Vehicles=海上载具
+New Text=新建文本
+New Text\nNew Text\nNew Text=新建文本\n新建文本\n新建文本
+Night Atmosphere=夜间氛围
+NIGHT VISION=夜视
+No campaigns found with these filters :(\n\nYou can find and download more on Steam Workshop!=没有符合筛选条件的战役 :(\n\n你可以在 Steam 创意工坊查找并下载更多战役！
+No game modes found with these filters :(\n\nYou can find and download more on Steam Workshop!=没有符合筛选条件的游戏模式 :(\n\n你可以在 Steam 创意工坊查找并下载更多游戏模式！
+No mutators found with these filters :(\n\nYou can find and download more on Steam Workshop!=没有符合筛选条件的变异模组 :(\n\n你可以在 Steam 创意工坊查找并下载更多变异模组！
+No... Dammit!\nFall back <team\=teamf>, we need to regroup!=不……该死！\n<team\=teamf>，撤退！我们需要重新集结！
+Number of problems: 0=问题数：0
+One or more subscribed mods require you to run the latest test version of the game, which is available on the beta branch. These mods will not work as intended unless you switch to the beta branch.\n\nThe beta branch is available to anyone, but may be way more buggy than the stable branch (believe it or not!). Please click the button below for information on how to switch to the beta branch.=你订阅的一个或多个模组要求使用测试分支上的最新测试版。切换到测试分支后，这些模组才能正常运行。\n\n任何玩家都可以加入测试分支，但遇到的问题可能比稳定版更多。点击下方按钮，查看切换方法。
+Option A=选项 A
+Options=选项
+OVERLAY TEXT=叠加文本
+PLAYER NAME=玩家名称
+PLAYER ONLY=仅限玩家
+PLEASE SAVE YOUR MAP BEFORE TAKING PHOTO=请先保存地图再拍照
+POINTS CONTROLLED 4/20=控制据点 4/20
+PRESS F1 TO BRING UP CAMPAIGN DEBUG MENU=按 F1 打开战役调试菜单
+Primary=主武器
+QUIT GAME=退出游戏
+RAZORBACK=剃刀背
+Recruits:=新兵：
+Reinforcements:=增援：
+Remaining Armies=剩余部队
+Remove Units=移除单位
+Requires at least: 10 active maps=至少需要 10 张启用的地图
+Requires at least: {0} active maps=至少需要 {0} 张启用的地图
+REROLL 10<sprite\=0>=刷新 10<sprite\=0>
+RESET=重置
+RESULT=结果
+RHINO=犀牛
+RNG=测距
+ROADMAP=开发路线图
+Save & Quit=保存并退出
+SAVE & UPLOAD=保存并上传
+Save before play=游玩前保存
+SAVE CONFIGURATIONS=保存配置
+SAVE GAME CONFIGURATION=保存游戏配置
+Save map? Changes are lost otherwise.=要保存地图吗？未保存的更改将丢失。
+Save Name=存档名称
+Save progress=保存进度
+Save the game config to link team=保存游戏配置后即可关联队伍
+Secondary=副武器
+See Help.txt=参见 Help.txt
+SEED POUCH=种子袋
+SHOP=商店
+Shop=商店
+Shop stuff=商店物品
+Sniper Multiplier=狙击手倍率
+SOLD OUT=已售罄
+Some content could not be loaded:=以下内容无法加载：
+Some vehicle spawners are not inside the protection ring of any capture point=部分载具生成点未处于任何据点的保护范围内
+SPAWN=部署
+SPAWNING IN=即将部署
+Special=特殊
+Special Weapons=特殊武器
+START GAME=开始游戏
+STARTS IN 60=60 秒后开始
+Status=状态
+Status...=状态……
+Stay low, eyes on incoming {0}.=压低身形，注意正在接近的 {0}。
+Steam Workshop Uploader=Steam 创意工坊上传工具
+Strategy=策略
+Strategy cards=策略卡
+Subcategory=子类别
+System=系统
+System Message=系统消息
+Targets spotted at {0}.=在 {0} 发现目标。
+team config 1=队伍配置 1
+team config 2=队伍配置 2
+TEAM EAGLE=雄鹰队
+TEAM HAS UNSAVED CHANGES!=队伍有未保存的更改！
+TEAM RAVEN=渡鸦队
+TELEPORT=传送
+terms of service=服务条款
+Text=文本
+TEXT=文本
+Texture Name=纹理名称
+The enemy squad at {0} are leaving their posts.={0} 的敌方小队正在离开岗位。
+This build is for testing custom vehicles - this feature is still a work in progress and may be buggy!\n\nPLEASE NOTE: To use modded vehicles, click the Vehicle Switch button in the Instant Action menu, then load an installed vehicle mod preset!\n\nYou can always switch to the game's stable branch for a less buggy experience!\n\nThank you!=此版本用于测试自定义载具。该功能仍在开发中，可能会遇到问题！\n\n使用载具模组时，请在即时战斗菜单点击载具切换按钮，再加载已安装的载具模组预设。\n\n你可以随时切回稳定分支，减少遇到问题的机会。\n\n谢谢！
+This game config has unsaved changes=此游戏配置有未保存的更改
+This Lobby Has Password=此房间设有密码
+This peculiar key card must lead to somewhere...\nOnly question is where to?=这张古怪的门禁卡一定能打开某处的门……\n问题是，在哪儿呢？
+This team has unsaved changes.=这支队伍有未保存的更改。
+This team is part of a game config. Saving the team will change the associated game config=该队伍属于一个游戏配置。保存队伍会修改关联的游戏配置
+TITLE=标题
+Toggle=切换
+Total bots=机器人总数
+TRACK WARNING=追踪警告
+TRACTOR KEYS=拖拉机钥匙
+Turn Log=回合日志
+Unknown map=未知地图
+UNLOCK=解锁
+Unlock aerial=解锁空中载具
+Unlock Anti tank=解锁反坦克武器
+Unlock Assault=解锁突击武器
+Unlock ground=解锁地面载具
+Unlock Naval=解锁海上载具
+Unlock Special=解锁特殊武器
+Unlock Utility=解锁辅助武器
+Unlocked ground vehicles in shop=商店已解锁地面载具
+UP/DOWN=上／下
+UPLOAD TO=上传至
+UPLOAD TO WORKSHOP=上传到创意工坊
+Usually 40 to 60 depending on level size=通常为 40 至 60，具体取决于地图大小
+Utility=辅助
+Utility Weapons=辅助武器
+Vehicle Spawns:=载具生成点：
+Vehicle transport=载具运输
+VEHICLES DESTROYED:\nGROUND x6\nNAVAL x3\nAERIAL x2=摧毁载具：\n地面 x6\n海上 x3\n空中 x2
+VERSION INFO=版本信息
+Virtual Cores=逻辑核心数
+VRAM=显存
+VS=对阵
+WAIT=等待
+WAOW=哇哦
+WARNING: MOD CONTENT LOADED=警告：已加载模组内容
+WAVE 1: 1/20=第 1 波：1/20
+WAVES CLEARED - 0/7\n\nSKELETONS PURGED - 777\nPURGED BY YOU - 20\n\n\n\nPRESS ENTER TO TRY AGAIN!=已完成波次 - 0/7\n\n已消灭骷髅 - 777\n你消灭的数量 - 20\n\n\n\n按回车键重试！
+WEAPON=武器
+weapon=武器
+Win Game=判胜
+World cards=战略地图卡
+You can do it, <team\=teamf>!=你们能行，<team\=teamf>！
+YOU DIED=你阵亡了
+You have an inbound {0}.=有一辆 {0} 正向你们接近。
+You're about to delete a save file.=即将删除一个存档。
+YOUR TURN=你的回合
+Your very own military detective badge!\n\nUse it to show your authority to others and make them speak, they might have some valuable info.=属于你的军事侦探徽章！\n\n亮出徽章表明身份，让别人开口，他们或许知道些有用的消息。
+ZOOM=缩放
+{0} is clear!={0} 安全！
+{0}: PLANT EXPLOSIVE ({1}s)={0}：安放炸药（{1} 秒）
+EARLY ACCESS BUILD 41=抢先体验版本 41
+Conquest=战役模式
+Play cards to gain the upper hand and face off against your enemy in battle. Strategically deploy and move your army to conquer the world!=打出卡牌抢占先机，在战场上与敌军交锋。部署和调动部队，征服世界！
+
+#set level 36
+Continue=继续
+Combat Log=战斗结算
+Become part of something bigger than yourself. =为比个人更远大的目标而战。
++5 recruit points this turn. =本回合获得 5 点招募点数。
+WORLD=世界
+Recruitment Drive=征兵动员
+Marching toward a common goal.=向着共同的目标进军。
+Your troops get +1 movement range.=你的部队移动距离 +1。
+Mobilization=动员
+The trumpet wakes you from your slumber, it is the break of dawn.=破晓时分，号声将你从睡梦中唤醒。
+Wake up all resting troops on target territory.=唤醒目标领土上所有正在休整的部队。
+STRATEGY=策略
+Reveille=起床号
+KABOOM!!!=轰！！！
+Destroy one enemy troop on target enemy territory.=消灭目标敌方领土上的一支敌军。
+Precision Strike=精确打击
+"She's all fueled up and ready to go, sir!" - Grunt 6767=“油加满了，随时可以出发，长官！”——士兵 6767
+Target troops get +3 movement range.=目标部队移动距离 +3。
+Vehicle Transport=载具运输
+A balanced diet is good for your you.=均衡饮食有益健康。
+Allied troops spawn with 50% more health.=友军部署时生命值提高 50%。
+COMBAT=战斗
+Well Nourished=营养充足
+The new training regimen is yielding very promising results.=新的训练计划已初见成效。
+Your troops gain increased movement speed and are less likely to loose their balance.=你的部队移动更快，也更不容易失去平衡。
+Aerobics=有氧训练
+Aching bodies, hungry stomachs, lack of rest. Such is the lige of a grunt.=浑身酸痛、饥肠辘辘，又没休息够。这就是普通士兵的日子。
+Enemy troops spawn at half health.=敌军部署时只有一半生命值。
+Exhaustion=精疲力竭
+"TANKS A LOT!"=“坦克大礼！”
+A battalion of tanks joins the fight.=一个坦克营加入战斗。
+Tank Battalion=坦克营
+Assault=突击性武器
+Back=返回
+Weapons=武器
+Vehicles=载具
+Assault Weapons\n=突击武器\n
+World=世界环境
+<b>-World</b>=<b>-世界环境</b>
+BUY=购买
+END TURN=结束回合
+SUPERNOVA=超新星
+
+// 战役大地图节点说明
+Victory point - Control all victory points to win=胜利点：控制所有胜利点即可获胜
+Flight control tower - Troops can fly directly to any level in range=航空管制塔：部队可以直飞航程内的任意关卡
+Reward collected=已领取奖励
+Bonus cache - Capture to earn a reward=奖励储藏点：占领后可获得奖励
+Ground Vehicles Shop unlocked=地面载具商店已解锁
+Ground Vehicles Shop - Capture to unlock the shop=地面载具商店：占领后解锁商店
+Naval Vehicles Shop unlocked=海上载具商店已解锁
+Naval Vehicles Shop - Capture to unlock the shop=海上载具商店：占领后解锁商店
+Aerial Vehicles Shop unlocked=空中载具商店已解锁
+Aerial Vehicles Shop - Capture to unlock the shop=空中载具商店：占领后解锁商店
+Assault Weapons Shop unlocked=突击武器商店已解锁
+Assault Weapons Shop - Capture to unlock the shop=突击武器商店：占领后解锁商店
+Anti-tank Weapons Shop unlocked=反坦克武器商店已解锁
+Anti-tank Weapons Shop - Capture to unlock the shop=反坦克武器商店：占领后解锁商店
+Special Weapons Shop unlocked=特殊武器商店已解锁
+Special Weapons Shop - Capture to unlock the shop=特殊武器商店：占领后解锁商店
+Utility Weapons Shop unlocked=辅助武器商店已解锁
+Utility Weapons Shop - Capture to unlock the shop=辅助武器商店：占领后解锁商店
+
+// 战役大地图沿用社区原版地图译名
+Island=Island海岛
+Citadel=Citadel要塞
+Rafts=Rafts木筏
+Glacier=Glacier冰川
+Desert Hill=Desert Hill荒漠
+Archipelago=Archipelago群岛
+Canyon=Canyon峡谷
+Dustbowl=Dustbowl沙漠基地
+Coastline=Coastline海岸线
+Temple=Temple雪地神庙
+River Delta=River Delta三角洲
+Mountain Range=Mountain Range山脉
+Twin Islands=Twin Islands双子岛
+Tunnel=Tunnel隧道
+Vehicle Testing=Vehicle Testing载具测试地图
+
+// 战役操作按钮与回合日志
+RECRUIT=生成兵力
+MOVE=移动
+ATTACK=攻击
+Player turn begins=玩家回合开始
+Enemy turn begins=敌方回合开始
+Enemy purchased a new weapon=敌方购买了新武器
+Enemy purchased a new vehicle=敌方购买了新载具
+Enemy purchased a new turret=敌方购买了新炮塔
+Enemy purchased a new card=敌方购买了新卡牌
+You open the supply crate...=你打开了补给箱……
+The supply crate gleams!=补给箱泛着微光！
+The supply crate sparkles!=补给箱闪闪发光！
+The supply crate was empty. Looks like you already got everything you need!=补给箱是空的。看来你已经拿齐了所需的物品！
+You find some new toys:=你找到了这些新装备：
+That's it - supply has run dry.=补给已经领完。
+
+// 战役卡牌与地图名称
+Rousing Speech=鼓舞士气
+The enemy side skips their next turn.=敌方跳过下一回合。
+"Lady luck is on our side: let us use this advantage to secure our victory!"=“幸运女神站在我们这边，趁此机会拿下胜利！”
+Supplies=补给
+3 random items are added to your loadout.=你的装备库将随机获得 3 件物品。
+What do you call a shipment full of military issued T-rexes? SMALL ARMS.=一批军用霸王龙叫什么？轻武器。你看它们的胳膊多短！
+Island 2023=Island 2023 海岛
+#unset level 36
