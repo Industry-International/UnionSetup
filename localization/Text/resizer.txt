@@ -1,0 +1,2 @@
+#set level 1
+Main Menu Canvas New=AutoResize(true, 10, keep)

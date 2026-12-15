@@ -1,0 +1,122 @@
+;filename: main_regex-sch.txt
+;filename: main_extra-sch.txt
+;description: a example mlang for origin game file on schinese, all regex
+;updatetime: 2026061812200
+
+
+
+
+#set level 1
+;menu_loadingmods 主菜单_载入模组
+r: "LOADING ([\s\S]*)$"=载入 $1
+
+;menu_modpage 主菜单_MOD页
+r: "This mod contains custom game content and ([\s\S]*) map:([\s\S]*)$"=外部未知来源模组包（内有 $1 张地图）
+
+
+;menu_mode_instant_mutator  主菜单_模式_instant_mutators
+r:"CONFIGURING ([\s\S]*)$"=配置 $1
+
+#unset 
+;sence_hub_squad  游戏中_小队ui
+r: "ATTACK ([\s\S]*)$"=攻击 $1 
+r: "Enter ([\s\S]*)$"=进入 $1 
+r: "Exit ([\s\S]*)$"=离开 $1 
+r: "Defend ([\s\S]*)$"=保卫 $1 
+r: "Commandeer ([\s\S]*)$"=召集 $1 的友军
+
+;sence_hub  游戏中_hub与击杀提示
+r: "KILLED ([\s\S]*)$"=击杀了 $1 
+r: "KILLED BY ([\s\S]*)$"=被 $1 击杀
+r: "DISABLED ([\s\S]*)$"=瘫痪了 $1 
+r: "DESTROYED ([\s\S]*)$"=击毁了 $1 
+r: "SPAWNING AT ([\s\S]*) IN ([\s\S]*)$"=$2秒 后在 $1 重生
+r:"([\s\S]*) CAPTURED ([\s\S]*)$"=$1 占领了 $2
+r:"([\s\S]*) LOST A BATTALION$"=$1 失去了一支兵力
+r: "LOADING ([\s\S]*)$"=载入 $1
+
+;sence_specops_talk&tips_target&emeny 游戏中_specops_对话_目标&敌人
+r: "Eyes on targets, ([\s\S]*).$"=注意目标 $1 .
+r: "I've got movement over at ([\s\S]*).$"=我在 $1 上注意到了到了一些动静. 
+r: "You have an inbound ([\s\S]*).$"=你附近有一 $1
+r: "Eyes open, a nearby ([\s\S]*) is patrolling the area.$"=注意目标，附近有一 $1 正在巡逻.
+r: "Enemy Man, ([\s\S]*) meters, front!$"=敌人,前方 $1 米!
+r: "Heads up, you have an incoming ([\s\S]*).$"=注意，$1临近.
+r: "That flare attracted a nearby ([\s\S]*).$"=这颗信号弹吸引了附近的 $1
+
+r: "The enemy squad at ([\s\S]*) are leaving their posts.$"=$1 的敌军小队离开了据点，他们在寻找你们.
+r: "I see enemy soldier leaving ([\s\S]*), they are looking for you.$"=我看见 $1 的敌军离开了据点，他们在寻找你们.
+r: "I see targets at ([\s\S]*).$"=我看见在 $1 的目标.
+r: "Targets spotted at ([\s\S]*).$"=在 $1 发现目标.
+r: "Incoming ([\s\S]*), looks like it's heading for that flare!$"=临近的 $1 ，似乎正向信号弹过去!
+r: "Stay low, eyes on incoming ([\s\S]*).$"=低调，注意临近的 $1.
+r: "Heads up, you have an incoming ([\s\S]*).$"=注意，$1临近.
+r: "Looking at ([\s\S]*), got multiple targets.$"=注意 $1 ，有多个目标.
+r: "I'm seeing an inbound ([\s\S]*). Better stay out of it's search area!$"=我注意到附近的 $1 ，最好离他们的搜索区域远点!
+
+;sence_specops_talk&tips_status 游戏中_specops_对话_状态
+We are taking fire!=我们遭到了攻击！
+We neutralized the target officer!=我们刺杀了目标通讯指挥员!
+r: "([\s\S]*) is clear!$"=$1 已清空!
+r: "We destroyed the targets at ([\s\S]*)!$"=我们摧毁了 $1 的目标!
+r: "We have secured ([\s\S]*)!$"=我们取得了据点 $1 !
+r: "All targets neutralized at ([\s\S]*).$"=$1 处的目标已全部歼灭.
+r: "Get to the landing zone at ([\s\S]*).\nWe have a helicopter inbound.$"=去 $1 .\n我们会派一架直升机接你们.
+Man down, man down! We lost ([\s\S]*)!$"=友军倒下，有友军倒下! 我们失去了 $1 !
+
+;sence_specops_obj 游戏中_specops_任务
+r: "Destroy ([\s\S]*)$"=摧毁 $1	
+r: "Destroy Ammo Crates ([\s\S]*)$"=摧毁弹药箱 $1	
+r: "Clear ([\s\S]*)$"=肃清据点 $1
+
+#set level  M03_Citadel
+;story 游戏中_故事模式
+;story_talker 游戏中_故事模式_对话人物
+r: "TALON-([0-9])$"=鹰爪-$1
+
+#set level 99
+;fix: unknown index of it
+;ui conquest模式_顶栏ui
+r: "DAY ([0-9]*) - MORNING$";=天数 $1 - 早上
+r: "DAY ([0-9]*) - AFTERNOON$";=天数 $1 - 下午
+r: "DAY ([0-9]*) - NIGHT$";=天数 $1 - 晚上
+
+;battledock_main 
+r: "([\s\S]*) at ([\s\S]*)$";= 余$1,需 $2
+
+
+;battledock_battle
+r: "DEFENDING ([\s\S]*)$";=保卫 $1
+r: "ATTACKING ([\s\S]*)$";=攻击 $1
+
+;battledock_tech conquest模式_科技树
+r: "UNLOCK FOR ([\s\S]*)$";=解锁 (需要 $1)
+
+;battledock_map conquest模式_地图
+r: "ATTACKING ([\s\S]*)$";=攻击 $1
+r: " *Interesting level description*([\s\S]*)$"=*多精彩的描述*(以下暂未翻译)$1
+
+
+#set level 1
+;RS控制台
+r:"([\s\S]*)Ready([\s\S]*) Ravenfield Console([\s\S]*)Ravenfield is ® and © SteelRaven7 AB. All rights reserved.([\s\S]*)Press ([\s\S]*) to close the console([\s\S]*)$"= $1预加载就绪$2 Ravenfield控制台$3Ravenfield是SteelRaven7 AB.的版权作品及商标. 保留许可权利 $4按下 $5 以关闭控制台$6
+
+
+
+#set level 13
+;editsence_ui_hierarchy 地图编辑器_主界面_场景层级
+r:"PREFABS ([\s\S]*)$"=Prefab预制件$1
+r:"GAME OBJECTS ([\s\S]*)$"=物体$1
+
+#unset level 1,99,13
+#set level 36
+// 战役大地图：保留增援数量和换行，逐条查询节点说明
+sr:"^(?<count_i>[0-9]+) Reinforcements(?:(?<victory_break_i>\\r?\\n)(?<victory>Victory point - Control all victory points to win))?(?:(?<airport_break_i>\\r?\\n)(?<airport>Flight control tower - Troops can fly directly to any level in range))?(?:(?<reward_break_i>\\r?\\n)(?<reward>Reward collected|Bonus cache - Capture to earn a reward))?(?:(?<shop_break_i>\\r?\\n)(?<shop>(?:Ground Vehicles|Naval Vehicles|Aerial Vehicles|Assault Weapons|Anti-tank Weapons|Special Weapons|Utility Weapons) Shop(?: unlocked| - Capture to unlock the shop)))?(?<end_i>\\r?\\n)?\\z$"=增援：${count_i}${victory_break_i}${victory}${airport_break_i}${airport}${reward_break_i}${reward}${shop_break_i}${shop}
+
+// 战役回合日志：分行翻译，超出前 16 行的内容原样显示
+r:"^Collected ([0-9]+) coins from ([0-9]+) territories\\z$"=从 $2 块领地获得 $1 枚金币
+r:"^Enemy attacking level ([^\\r\\n]+)\\z$"=敌方正在进攻 $1
+r:"^Enemy moved units to level ([^\\r\\n]+)\\z$"=敌方向 $1 调动了部队
+r:"^Enemy recruited ([0-9]+) reinforcements to level ([^\\r\\n]+)\\z$"=敌方在 $2 招募了 $1 支增援部队
+sr:"^\\r?\\n?(?<heading>Player turn begins|Enemy turn begins|玩家回合开始|敌方回合开始)(?:(?<break0_i>\\r?\\n)(?<line0>[^\\r\\n]*))?(?:(?<break1_i>\\r?\\n)(?<line1>[^\\r\\n]*))?(?:(?<break2_i>\\r?\\n)(?<line2>[^\\r\\n]*))?(?:(?<break3_i>\\r?\\n)(?<line3>[^\\r\\n]*))?(?:(?<break4_i>\\r?\\n)(?<line4>[^\\r\\n]*))?(?:(?<break5_i>\\r?\\n)(?<line5>[^\\r\\n]*))?(?:(?<break6_i>\\r?\\n)(?<line6>[^\\r\\n]*))?(?:(?<break7_i>\\r?\\n)(?<line7>[^\\r\\n]*))?(?:(?<break8_i>\\r?\\n)(?<line8>[^\\r\\n]*))?(?:(?<break9_i>\\r?\\n)(?<line9>[^\\r\\n]*))?(?:(?<break10_i>\\r?\\n)(?<line10>[^\\r\\n]*))?(?:(?<break11_i>\\r?\\n)(?<line11>[^\\r\\n]*))?(?:(?<break12_i>\\r?\\n)(?<line12>[^\\r\\n]*))?(?:(?<break13_i>\\r?\\n)(?<line13>[^\\r\\n]*))?(?:(?<break14_i>\\r?\\n)(?<line14>[^\\r\\n]*))?(?:(?<break15_i>\\r?\\n)(?<line15>[^\\r\\n]*))?(?<remaining_i>(?:\\r?\\n[\\s\\S]*)?)\\z$"=${heading}${break0_i}${line0}${break1_i}${line1}${break2_i}${line2}${break3_i}${line3}${break4_i}${line4}${break5_i}${line5}${break6_i}${line6}${break7_i}${line7}${break8_i}${line8}${break9_i}${line9}${break10_i}${line10}${break11_i}${line11}${break12_i}${line12}${break13_i}${line13}${break14_i}${line14}${break15_i}${line15}${remaining_i}
+#unset level 36

@@ -1,0 +1,233 @@
+;filename: main_extra-sch.txt
+;description: a example mlang for origin game file on schinese, including spec ops and old conquset mode.
+;tip: 
+;updatetime: 2026061812200
+
+
+#unset level 0, 1, 12, 13, 26, 99
+;sence_specops 游戏中_specops
+
+;sence_specops_talk&tips_talker 游戏中_specops_对话人物
+Advisor=顾问
+EYES=鹰眼
+PILOT=飞行员
+
+;sence_specops_talk&tips_start&end&other 游戏中_specops_对话_一般
+TALON, the mission is go. Today's operation is supported by a recon operator.=鹰爪，任务开始 今天的行动由一名侦察员提供支持.
+TALON, the mission is go.=鹰爪，任务开始.
+EYES, do you read?=鹰眼，你听到了吗?
+I'm in position with eyes on TALON.=我已就位，正在监视鹰爪.
+Great!\nEYES will be relaying enemy movement.=很好!\n鹰眼将传递敌人的动向给你们.
+That should give you an edge today.=这应该会给你们带来优势.
+Good luck team!=祝任务顺利!
+Negative, explosives are already planted!=不行，炸弹已经部署!
+Move swiftly and quietly.=小声，动作快点.
+Splendid. Maybe I should give you a promotion...=棒极了! 也许我应该给你升职...
+Stand by for exfil...=准备撤离...
+TALON? Come in TALON...\nTAAAALOOOOOOOOOON!=鹰爪? 有人能听到吗...\n鹰爪!!!
+...\nI should never have sent them in.=...\n我真不该把他们送进去.
+Explosive planted, get clear!=炸弹已经部署,快离开!
+Get ready for some fireworks!=准备放烟花吧！
+Get out of there it's gonna blow!=快离开，要爆炸了!
+No... Dammit!\nFall back TALON, we need to regroup!=不...该死!\n撤退，鹰爪，我们需要重组队伍!
+Stand your ground soldiers, we need to finish this fight.=坚守阵地，战士们，我们必须结束这场战争.
+
+;sence_specops_talk&tips_target&emeny 游戏中_specops_对话_目标&敌人
+That's the target officer.=那是目标指挥官.
+Lay low, you've got an incoming patrol.=低调，巡逻队临近.
+Eyes on enemy patrol heading your way.=注意朝你们走来的巡逻队. .
+That flare attracted a nearby patrol.=这颗信号弹吸引了附近的巡逻队.
+Heads up, that flare attracted multiple patrols!=注意，信号弹吸引了多支巡逻队!
+Get to cover, you've got an incoming enemy patrol.=快找掩护，巡逻队来了.
+Keep your heads down!=保持警惕!
+
+;sence_specops_talk&tips_cong 游戏中_specops_对话_鼓励
+Nice one team!=干得好队员们!
+Keep it up, TALON!=继续保持，鹰爪!
+Great job, keep it up!=干得漂亮，继续保持!
+HQ copies all. Flawless work TALON!=总部收到. 漂亮的一仗，鹰爪!
+Excellent work TALON!=漂亮的一仗!
+You can do it, TALON!=你们可以做到!
+Affirmative.=确实.
+Roger.=收到.
+Splendid.=精彩!
+Splendid. Maybe I should give you a promotion...=精彩! 也许我应该给你升职...
+Splendid, that seems to be everything taken care of.=漂亮! 看来一切都解决了.
+
+;sence_specops_talk&tips_status 游戏中_specops_对话_状态
+We are taking fire!=我们遭到了攻击！
+We neutralized the target officer!=我们刺杀了目标通讯指挥员!
+We took out the target vehicle!=我们了摧毁目标载具!
+The area is clear!=区域已清空!
+Area secured.=区域清空!
+Clear!=据点清空!
+30 seconds to detonation...=30秒后爆炸...
+Enemy patrol has been neutralized!=巡逻队已歼灭!
+Enemy patrol is no more.=巡逻队已歼灭!
+We neutralized an enemy patrol.=我们歼灭了巡逻队!
+Excellent work TALON, stand by for exfil!=干得漂亮，准备撤离!
+Negative, explosives are already planted!=别，炸弹已经部署!
+All objectives completed! We are exfiltrating on foot.=所有目标完成! 我们正在徒步撤离.
+All objectives completed, requesting Exfil!=所有目标完成，请求撤离! 
+Airlift is touching down now!=运输直升机正在降落!
+HQ, TALON is on board. Leaving the danger zone now!=总部, 鹰爪已就位. 正在撤出战区!
+Team is on board, returning to base!=小队已登机, 准备返回!
+
+;sence_specops_obj 游戏中_specops_任务
+OBJECTIVES=任务目标	
+Neutralize Infantry Patrol=歼灭步兵巡逻队
+Neutralize Boat Patrol=歼灭水上巡逻队
+Neutralize Vehicle Patrol=歼灭载具巡逻队
+Neutralize Comm. Officer=刺杀敌军通信指挥员
+Exfiltrate=撤离战区
+
+
+
+#set level 26
+;scene_story 游戏中_故事模式
+;story_talker 游戏中_故事模式_对话人物
+RICK=RICK
+Grunt=Grunt
+RADIO=无线电
+MUDSKIPPER DRIVER=APC驾驶员
+
+;scene_story_talk 游戏中_故事模式_对话
+Sorry boss, I'm only getting static on the comms.=对不起，老大，频道里全是杂音.
+Someone must be jamming our frequencies...=一定是有人在干扰我们的频率...
+Major, the assault force is standing by, ready to attack the Citadel.=少校，突击队已经就位，准备攻击要塞.
+As soon as the runway falls, I will signal the attack. No need for radio contact.=一旦跑道被占领，我会发出信号. 无线电联系就不用了.
+You only need to hold out until we breach the walls.=你们只需要坚持到我们攻破城墙.
+We'll be there...=我们会在那里接应你们的...
+The Ravens don't know we're coming, but keep an eye out for smaller patrols.=那帮家伙不知道我们要来，但要注意那些小股巡逻队.
+We've got lots of Ravens up ahead!=我们前面有一帮敌军!
+Boss, I recommend we go through the underground hangar.=老大，我建议我们从地下机库穿过去.
+I have a target behind the doorway. Waiting for you Boss.=门后面有个敌人。等你指示，老大.
+The Airstrip has been destroyed! Begin the assault by taking the west and east bunkers!=简易机场已经摧毁！开始进攻，先拿下东西两侧的碉堡！
+TALON is counting on you!\nLet's get up there and get them home.=鹰爪小队正指望着你!\n上去把他们带回来吧.
+Great work, we have captured the western bunker!=干得漂亮，西碉堡拿下了!
+Focus on taking the east bunker, we need to capture it before we can attack the citadel.=集中力量攻下东碉堡，只有拿下它，我们才能进攻要塞.
+Watch out, there are still Ravens inside the bunkers.=小心, 地堡里还藏着敌人.
+Let's continue the attack and take that citadel!=继续进攻，拿下要塞!
+We now control both bunkers!=我们现在控制了两个碉堡!
+The gate is secure!=大门已经安全了!
+We captured the courtyard. Let's clear out the last of the Ravens!=我们拿下了空地. 清理剩下的敌兵!
+Command - The courtyard is secure, but there are still no signs of TALON.=指挥部 -- 空地已清理完毕, 但还是没有发现鹰爪小队的踪影.
+Come in, command...=拜托, 快回复啊...
+Dammit, no response.\nLet's try to find a way into the underground hangar, TALON might be taking cover down there...=该死, 还是没信号.\先找找去地下机库的路, 鹰爪小队可能隐蔽在那里...
+Command - We cannot get into the hangar, all entrances are blocked.=指挥部 -- 我们进不去机库, 所有入口都被堵住了.
+We need to breach the front gate to gain access. Do you copy?=我们需要破开前门才能进去，收到吗?
+We copy, I'm sending a Mudskipper to breach the gate. Hold your position.=收到，我派了一辆APC去破门. 原地等待.
+We are in position, but we need a squad to stack up by the gate.=我们就位了. 但需要一个小队靠近大门.
+We are in position.\nGet ready to breach!=我们准备好了.\n做好破门准备!
+Get ready to breach!=准备破门!
+
+
+;scene_story_obj 游戏中_故事模式_任务
+REMAIN UNDETECTED=潜伏
+INFILTRATE CITADEL=潜入要塞
+ACTIVATE ELEVATOR=启动升降机
+SABOTAGE PLATFORM=爆破简易机场平台
+CAPTURE WEST BUNKER=占领西碉堡
+CAPTURE EAST BUNKER=占领东碉堡
+CAPTURE COURTYARD=占领 空地COURTYARD
+CLEAR COURTYARD=肃清 空地COURTYARD
+WAIT FOR MUDSKIPPER=等待APC派遣
+INVESTIGATE HANGAR DOOR=调查机库
+STACK UP FOR BREACH=在机库门旁就位等待突破
+
+;scene_story_keybindtip 游戏中_故事模式_按键提示
+Show Objectives=显示任务目标 (注意经常看!)
+Flip=启动升降机
+SKIP=跳过
+
+;scene_story_dialogtext 游戏中_故事模式_切场旁白
+CUTSCENE MISSING!!!\n(Don't worry, it just hasn't been added yet!)=信号丢失!!!\n(别担心, 只是这部分还没做好!)
+TALON team plants explosives on the airstrip platform, but just when they are done they are attacked.\n\nMeanwhile the Eagle soldiers are waiting for the platform to detonate, unable to communicate with TALON.  Suddenly, a big explosion tears the airstrip in two and assault force starts their attack on the citadel...=鹰爪小队在简易机场平台上放置了炸药, 但就在完成时, 他们遭到了袭击.\n\n与此同时, Eagle士兵正在等待平台引爆, 无法与鹰爪通信. 突然, 一场大爆炸将简易机场炸成两半, 突击队开始对城堡发动袭击... (下面还有!)
+The soldiers approach the rubble at the far end of the hangar. What do they find??? You'll have to wait until the cutscene is done :)\n\nThanks for trying out this mission! It's still a WIP so expect things to be polished up over time!=Eagle士兵们走近机库尽头的土堆. 他们发现了什么??? 你必须等待过场动画结束 :)\n\n感谢你尝试了这个故事模式! 它依旧相当早期, 所以敬请期待更好的下一版本(或篇章)!\n(此时可以手动结束游戏)
+
+
+#set level CommandRoom
+;conquest_ui conquest模式_顶栏ui
+
+;conquest_battledock_main 
+Recruit=生成兵力
+END TURN=结束回合
+ATTACK=攻击
+
+;conquest_battledock_battle
+AUTO RESOLVE=自动战斗
+START=开始
+
+;conquest_battledock_tech conquest模式_科技树
+
+;conquest_battledock_tech_weapon conquest模式_科技树_武器
+Standard Issue=标准武器
+Resupply=补给包
+Garret/Greaser=加兰德步枪 / Greaser M3式冲锋枪
+Night Vision Goggles=夜视
+Tactical Grenades=战术手榴弹
+.357 Condor=.357 Condor 秃鹰左轮手枪
+Signal DMR=Signal DMR 射手步枪
+Dagger=Dagger 火箭筒
+Slam-R=Slam-R 榴弹发射器
+SL-Defender=SL-Defender 阻击步枪
+Patriot=Patriot 爱国者突击步枪
+Thumper=Thumper 榴弹发射器
+Suppressors=消音武器
+Patriot GL=Patriot GL 爱国者突击步枪 (榴弹)
+Recon LRR=Recon LRR 射手步枪
+Automatico=Automatico 冲锋枪
+Scalpel=Scalpel 制导导弹
+
+;conquest_battledock_tech_weapon_desc conquest模式_科技树_武器_描述
+The Standard Issue weapons include the tried-and-true RK44, an SIND-7 sidearm along with equipment such as a wrench, saber and frag grenades.=包括久经实战考验的RK44 突击步枪, SIND-7 半自动手枪, 扳手, 军刀, 手雷这类装备
+Resupply mid-battle!=中场补给!
+Some good old classic weapons that we found collecting dust in a warehouse. Let's put them to use!=布满尘土的库房里找到的一些优良的经典武器
+These Night Vision goggles will allow our troops to operate more effectively at nighttime.=让部队的夜间军事行动更加高效
+Tactics are cool=这很酷
+While the revolver design is outdated, few weapons can compete with the Condor's stopping power.=虽然左轮的设计已经有点过时了, 但还是很少有武器能跟这玩意一较高下
+The Signal DMR is a scoped assault rifle designed to increase the engagement range compared to an unscoped weapon.=Signal DMR是一种射手突击步枪, 与无瞄武器相比, 其设计目的是增加攻击范围
+This rocket launcher is an excellent counter to enemy tanks=反敌方装甲很好用
+The Shoulder Launched Anti Materiel Rifle (SLAM-R) is a high-velocity anti tank weapon capable of hitting the most faraway or fast targets.=肩射反器材步枪(SLAM-R) 是一种高速反装甲武器, 可击中距离远或高速运动的目标
+Suppressed weapons makes it easier to operate behind enemy lines without drawing too much attention. Includes the Quicksilver SMG and supressor for your SIND-7 Pistol.=
+This tried-and-true sniper rifle will let you take out faraway targets with ease. Just keep in mind the low rate of fire!=这款久经考验的狙击步枪可以让你轻松灭掉远处的目标, 而且火灾发生率很低!
+The Patriot system is a new approach to weapons manufacturing where parts can be replaced and added to provide different weapon characteristics. This is the base model, which is a solid assault rifle with a holographic sight.=爱国者系列达到的新的武器制造高度, 可以更换和添加配件. 这是基本型号, 带有全息瞄准镜的突击步枪
+A grenade launcher with adjustable sights, the Thumper can rain down high explosive grenades on top of enemies even when they are behind cover. Can optionally also be loaded with smoke grenades for conecealment.=这是一种带有可调瞄具的榴弹发射器, 即使敌人躲在掩体后面, 它也能将高爆手榴弹打中敌人, 也可以选配烟雾弹
+Suppressed weapons makes it easier to operate behind enemy lines without drawing too much attention. Includes the Quicksilver SMG and supressor for your SIND-7 Pistol.=消音武器使在敌后行动更为容易, 不会引起过多注意. 包括用于SIND-7手枪 与 Quicksilver 冲锋枪 的消音器
+This Patriot variant offers an underslung grenade launcher. While not as accurate as a standalone launcher, the added stopping power sure can come in handy in a pinch!=提供了一种下悬式榴弹发射器. 虽然不如专用的精准, 但在紧要关头肯定会派上用场!
+The Long Range Rifle (LRR) is a big departure from conventional weapon design, marking a new era with its bullpup design. This weapon is capable of very high accuracy semi-automatic fire.=远程步枪(LRR) 与传统武器设计有很大不同, 标志着其无挡板设计的新时代. 这种武器能够实现非常高精度的半自动射击.
+The Automatico packs a high rate of fire into a tiny frame, giving you the ultimate in sidearm stopping power - if you're able to control its recoil.=Automatico 冲锋枪 实现将高射速纳入一小框架之中, 如果你能够控制它的后坐力, 它将为你提供究极的侧偏阻击能力
+The ultimate handheld anti-tank solution - just lock on to an enemy vehicle and let the missile guide itself to its target!=终极手持反装甲解决方案 - 只需锁定敌方, 剩下就是让导弹飞！
+
+;conquest_battledock_tech_vehicle conquest模式_科技树_载具
+;waow thanks for tieba.baidu.com/p/6494882998
+Ground Transport=地面运输
+MG Turret=固定机枪
+Razorback MG=剃刀鲸武装吉普车
+Prowler Quadbike=小偷四轮摩托
+Buzzard Plane=秃鹰攻击机
+Rhino Tank=犀牛坦克
+Anti Air turret=防空炮
+Attack Boat=攻击艇
+Cassowary Bomber=食火鸡轰炸机
+Mudskipper APC=飞鲨APC
+Blackbird Helicopter=黑鸟运输直升机
+Raptor Helicopter=迅猛龙攻击直升机
+
+;conquest_battledock_tech_weapon_desc conquest模式_科技树_武器_描述
+It sure is nice to not have to walk everywhere!=不用走路多好!
+A defensive machine gun turret. Very useful for keeping enemies away from our flags!=防御性机枪, 非常有用, 真正做到一人当关万夫莫开!
+The perfect vehicle for quickly getting around large terrains. Too bad it only seats two...=又快又强的地形适应力, 除了只有两个位子...
+It turns out you can just mount a machine gun on a Razorback to get a mobile gun turret!=事实证明, 只需在车上装一挺机枪, 你就可以得到一个自行炮塔!
+Just don't buzz the tower!=只要别在防空塔附近转!
+Stomp through enemy lines with this beast of a machine.=野兽般的战争机器, 有力地碾压敌线!
+Make quick work of aircraft with these AA guns.=AA人用了都说好!
+These long range anti tank weapons are fantastic for keeping enemy tanks at bay.=对AT人再适合不过了!
+Rain down explosive shells on your enemies with this mortar-equipped attack ship.=如雨般倾泻炮弹!
+This plane is nicknamed "The Flying Tank" for a reason. What it lacks in speed it makes up for in armor and payload.=这架飞机被称为"飞行坦克"是有原因的, 速度上的不足在装甲和有效载荷上得到了弥补.
+An amphibious transport vehicle, ready to carry infantry over both ground and water. The APC also comes equipped with a high caliber autocannon, just don't expect it to take a massive beating!=一种两栖运输车, 为在任意环境运送步兵而生. 配备了高口径自动加农炮, 但不要指望它经受得住重创！
+Need to get soldiers to their destination, double time? Look no further than air-insertion using the Blackbird Transport Helicopter.=使用黑鸟运输机比走陆路运兵快两倍!
+As the absolute latest and greatest in air superiority, the Raptor attack helicopter is armed with rocket pods and a mounted gatling gun. This bird will make short work of the enemy!=绝对是最新最强大的空中优势机器, 猛禽攻击直升机配备了火箭炮和机枪, 可以轻而易举地击杀敌人!
+
+;conquest_battledock_map conquest模式_地图
+RAVEN CITADEL=Citadel要塞
