@@ -14,6 +14,7 @@ LOADING MENU...=正在加载游戏...
 
 
 #set level 1
+Island 2023=Island 2023 海岛
 ;menu_loadingmods 主菜单_载入模组
 LOADING CUSTOM CONTENT=正在加载模组...
 
@@ -1446,4 +1447,19 @@ Supplies=补给
 3 random items are added to your loadout.=你的装备库将随机获得 3 件物品。
 What do you call a shipment full of military issued T-rexes? SMALL ARMS.=一批军用霸王龙叫什么？轻武器。你看它们的胳膊多短！
 Island 2023=Island 2023 海岛
+
+// 战役回合提示与商店载具类别
+BOMBER PLANE=轰炸机
+ATTACK PLANE=攻击机
+TRANSPORT HELI=运输直升机
+ATTACK HELI=攻击直升机
+TRANSPORT BOAT=运输艇
+ATTACK BOAT=攻击艇
+APC=装甲人员运输车
+TANK=坦克
+QUADBIKE=四轮摩托
+CAR MG=武装吉普车
+CAR=吉普车
+PLAYER TURN=玩家回合
+ENEMY TURN=敌方回合
 #unset level 36
