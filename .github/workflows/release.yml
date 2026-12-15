@@ -1,0 +1,49 @@
+name: 构建安装脚本
+
+on:
+  pull_request:
+  push:
+    tags: ['1']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 检查 Bash 语法
+        run: |
+          bash -n get_ravenm_d-utf8.sh
+          bash -n get_ravenmcn_d-utf8.sh
+      - name: 检查并生成 Release 资产
+        shell: pwsh
+        run: ./.github/scripts/Build-Release.ps1 -OutputDirectory "$env:RUNNER_TEMP/union-setup"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: union-setup-release
+          path: ${{ runner.temp }}/union-setup/
+          if-no-files-found: error
+
+  publish:
+    if: github.repository == 'Industry-International/UnionSetup' && github.event_name == 'push' && github.ref == 'refs/tags/1'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: union-setup-release
+          path: release-assets
+      - name: 发布 Depot Installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create 1 release-assets/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag \
+            --title 'Depot Installer' \
+            --notes '兼容 RavenfieldCommunity Depot Installer v1 的六个安装脚本资产。' \
+            --latest

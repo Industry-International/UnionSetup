@@ -9,22 +9,21 @@ function Exit-IScript {
   Exit-IScript
 }
 
-#初始化依赖lib
-$w=(New-Object System.Net.WebClient);
-$w.Encoding=[System.Text.Encoding]::UTF8;
-$global:corelibSrc = $null
-$global:corelibSrc = $w.DownloadString('http://ravenfieldcommunity.github.io/static/corelib-utf8.ps1'); 
-if ( $global:corelibSrc -eq $null ) {
-  $global:corelibSrc = $w.DownloadString('https://ghproxy.net/github.com/RavenfieldCommunity/UnionSetup/releases/download/1/corelib-utf8.appx'); 
+#初始化同一 Release 的共享库
+$w = New-Object System.Net.WebClient
+$w.Encoding = [System.Text.Encoding]::UTF8
+$corelibUrl = 'https://github.com/Industry-International/UnionSetup/releases/download/1/corelib-utf8.appx'
+try {
+  $global:corelibSrc = $w.DownloadString('https://tvv.tw/github.com/Industry-International/UnionSetup/releases/download/1/corelib-utf8.appx')
+} catch {
+  $global:corelibSrc = $w.DownloadString($corelibUrl)
+} finally {
+  $w.Dispose()
 }
-if ( $global:corelibSrc -eq $null ) {
-  $global:corelibSrc = $w.DownloadString('http://ravenfieldcommunity-static.netlify.app/corelib-utf8.ps1'); 
+if ([string]::IsNullOrWhiteSpace($global:corelibSrc)) {
+  throw '无法初始化依赖库'
 }
-if ( $global:corelibSrc -eq $null ) {
-  Write-Warning "无法初始化依赖库";
-  Exit-IScript;
-}
-else { iex $global:corelibSrc; }
+Invoke-Expression $global:corelibSrc
 
 #定义下载链接与文件hash
 $translatorUrl = "https://ghproxy.net/https://github.com/bbepis/XUnity.AutoTranslator/releases/download/v5.4.5/XUnity.AutoTranslator-BepInEx-5.4.5.zip"
