@@ -1,0 +1,12 @@
+{"en": "OPTIONS", "first": ["设置", "main-sch.txt:25"], "second": ["游戏选项", "main-sch.txt:349"]}
+{"en": "LOAD MAP", "first": ["加载地图", "main-sch.txt:406"], "second": ["加载", "main-sch.txt:427"]}
+{"en": "EXIT", "first": ["返回主菜单", "main-sch.txt:408"], "second": ["退出编辑器", "main-sch.txt:447"]}
+{"en": "Biome", "first": ["风格", "main-sch.txt:416"], "second": ["地图群落风格", "main-sch.txt:510"]}
+{"en": "CANCEL", "first": ["返回", "main-sch.txt:432"], "second": ["取消", "main-sch.txt:558"]}
+{"en": "Default", "first": ["原版", "main-sch.txt:257"], "second": ["默认", "main-sch.txt:578"]}
+{"en": "Enter text...", "first": ["输入文件名...", "main-sch.txt:429"], "second": ["输入文本...", "main-sch.txt:724"]}
+{"en": "CONTINUE", "first": ["继续上次存档", "main-sch.txt:45"], "second": ["继续", "main-sch.txt:785"]}
+{"en": "Default", "first": ["原版", "main-sch.txt:257"], "second": ["默认", "main-sch.txt:839"]}
+{"en": "Splendid. Maybe I should give you a promotion...", "first": ["棒极了! 也许我应该给你升职...", "main_extra-sch.txt:25"], "second": ["精彩! 也许我应该给你升职...", "main_extra-sch.txt:54"]}
+{"en": "Negative, explosives are already planted!", "first": ["不行，炸弹已经部署!", "main_extra-sch.txt:23"], "second": ["别，炸弹已经部署!", "main_extra-sch.txt:69"]}
+{"en": "ENABLED", "first": ["已启用项目", "main-sch.txt:205"], "second": ["启用", "ravenm-sch.txt:43"]}

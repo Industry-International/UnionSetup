@@ -13,29 +13,26 @@ PrintWarning(){
 ExitScript(){
   echo "您现在可以关闭终端了"
   read -s
-  exit
+  exit "${1:-0}"
 }
 
 CatchError(){
   echo -e "\e[33m警告: $1\e[0m"
-  ExitScript
-  ExitScript
-  read -s
-  exit
+  ExitScript 1
 }
 
 if (( $EUID == 0 )); then
   PrintWarning "此脚本不能以root身份运行";
-  EXitScript
+  ExitScript 1
 fi
 
-if [ $(uname -m) == "i386" ]; then
+if [[ $(uname -m) == i[3-6]86 ]]; then
   CatchError "32位架构不兼容此安装脚本";
 fi
 
 #是否为ARM
 isArm=0
-if [ $(uname -m) == "i386" ]; then
+if [[ $(uname -s) == Darwin && $(uname -m) == arm64 ]]; then
   PrintWarning "ARM架构可能不兼容插件框架";
   isArm=1
 fi
@@ -66,7 +63,7 @@ bepinEXHash_macos_x64='22A872EFAE6EE658019BD7C25FDB05B361AAD876453A4D7B988790E72
 bepInEXInfo_macos_x64='5.4.23.3 for macos x64'
 
 #平台判断
-if [ $(uname -s) == "Drawin" ]; then
+if [ $(uname -s) == "Darwin" ]; then
   isMacos=1;
   echo "本机为 Mac 平台"
   PrintWarning "Mac 平台可能会有未知bug, 请及时报告"	 
@@ -83,14 +80,14 @@ if (( $isMacos == 1 )); then
   cd ~
   homePath=$(pwd)
   gamePath="$homePath/Library/Application Support/Steam/steamapps/common/${gameName}/"
-  if test -e $gamePath; then
+  if test -e "$gamePath"; then
     :
   else
     CatchError "找不到游戏路径"
   fi
 else
   gamePath="$HOME/.steam/steam/steamapps/common/${gameName}/"
-  if test -e $gamePath; then
+  if test -e "$gamePath"; then
     echo ""
   else
     CatchError "找不到游戏路径"
@@ -164,19 +161,24 @@ function ApplyBepinEX() {
 	
   #unzip
   echo "BepInEX 校验通过"
-  unzip -o $bepinexDownloadPath -d $gamePath 
+  unzip -o "$bepinexDownloadPath" -d "$gamePath"
   if (($? != 0)); then
     CatchError "BepInEX 安装失败" 
   fi
   echo "BepInEX 已安装"
   
-  #配置1
-  mv $gamePath/run_bepinex.sh $gamePath/run_bepinex.sh.txt
-  if (($isMacos == 1)); then
-    sed '/executable_name=""/a\executable_name="Ravenfield.app"' $gamePath/run_bepinex.sh.txt > $gamePath/run_bepinex.sh
-  else
-    sed '/executable_name=""/a\executable_name="Ravenfield.x86_64"' $gamePath/run_bepinex.sh.txt > $gamePath/run_bepinex.sh
+  # Windows 兼容层通过 winhttp.dll 启动 BepInEx。
+  if ((useProton == 1)); then
+    return
   fi
+
+  executableName="Ravenfield.x86_64"
+  if ((isMacos == 1)); then
+    executableName="Ravenfield.app"
+  fi
+  launchScript="${gamePath%/}/run_bepinex.sh"
+  mv "$launchScript" "$launchScript.txt" &&
+    sed "s/^executable_name=\"\"$/executable_name=\"$executableName\"/" "$launchScript.txt" > "$launchScript"
   if (($? == 0)); then
     echo "BepInEX 已配置"
   else 
@@ -184,7 +186,7 @@ function ApplyBepinEX() {
   fi
   
   #配置2
-  chmod u+x $gamePath/run_bepinex.sh
+  chmod u+x "$gamePath/run_bepinex.sh"
   if (($? == 0)); then
     echo "BepInEX执行脚本 已配置启动权限"
   else 
@@ -193,9 +195,8 @@ function ApplyBepinEX() {
   
   #arm配置
   if (($isArm == 1)); then
-    echo "#!/bin/sh
-arch -x86_64 /bin/bash '$gamePath/run_bepinex.sh'" > $gamePath/RUN_ME.sh
-    chmod u+x $gamePath/RUN_ME.sh
+    printf '%s\n' '#!/bin/sh' 'exec arch -x86_64 /bin/bash "$(dirname "$0")/run_bepinex.sh" "$@"' > "$gamePath/RUN_ME.sh"
+    chmod u+x "$gamePath/RUN_ME.sh"
 	if (($? == 0)); then
       echo "BepInEX ARM平台执行脚本 已配置启动权限"
     else 
@@ -240,18 +241,16 @@ ApplyRavenMCN
 
 #最后步骤
 echo "安装已结束 (以下步骤若已经执行过请忽略)"
-if (($isArm == 1)); then
-  echo "从游戏目录执行脚本运行 BepInEX, 请执行脚本创建的 `RUN_ME.sh` 而不是 `run_bepinex.sh`"
+if ((isArm == 1 && useProton != 1)); then
+  echo "从游戏目录执行脚本运行 BepInEX, 请执行脚本创建的 RUN_ME.sh 而不是 run_bepinex.sh"
 fi
 
 if (($useProton == 1)); then
   echo "您使用了Windows兼容层, 若要在游戏启动时启用 BepInEX, 请将下行内容添加入游戏启动参数(在 Steam -> 游戏属性 -> 高级启动参数, 或其他):
 WINEDLLOVERRIDES=\"winhttp.dll=n,b\" %command%"
-elif (($isMacos == 1)); then
-  if (($isArm == 1)); then
-    echo "若要在游戏启动时启用 BepInEX, 请将下行内容添加入游戏启动参数(在 Steam -> 游戏属性 -> 高级启动参数, 或其他):
+elif ((isMacos == 1 && isArm == 1)); then
+  echo "若要在游戏启动时启用 BepInEX, 请将下行内容添加入游戏启动参数(在 Steam -> 游戏属性 -> 高级启动参数, 或其他):
 \"$gamePath/RUN_ME.sh\" %command%"
-  fi
 else
   echo "若要在游戏启动时启用 BepInEX, 请将下行内容添加入游戏启动参数(在 Steam -> 游戏属性 -> 高级启动参数, 或其他):
 ./run_bepinex.sh %command%
