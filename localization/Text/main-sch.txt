@@ -1420,4 +1420,21 @@ Mountain Range=Mountain Range山脉
 Twin Islands=Twin Islands双子岛
 Tunnel=Tunnel隧道
 Vehicle Testing=Vehicle Testing载具测试地图
+
+// 战役操作按钮与回合日志
+RECRUIT=生成兵力
+MOVE=移动
+ATTACK=攻击
+Player turn begins=玩家回合开始
+Enemy turn begins=敌方回合开始
+Enemy purchased a new weapon=敌方购买了新武器
+Enemy purchased a new vehicle=敌方购买了新载具
+Enemy purchased a new turret=敌方购买了新炮塔
+Enemy purchased a new card=敌方购买了新卡牌
+You open the supply crate...=你打开了补给箱……
+The supply crate gleams!=补给箱泛着微光！
+The supply crate sparkles!=补给箱闪闪发光！
+The supply crate was empty. Looks like you already got everything you need!=补给箱是空的。看来你已经拿齐了所需的物品！
+You find some new toys:=你找到了这些新装备：
+That's it - supply has run dry.=补给已经领完。
 #unset level 36

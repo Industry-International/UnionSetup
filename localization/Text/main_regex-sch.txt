@@ -112,4 +112,11 @@ r:"GAME OBJECTS ([\s\S]*)$"=物体$1
 #set level 36
 // 战役大地图：保留增援数量和换行，逐条查询节点说明
 sr:"^(?<count_i>[0-9]+) Reinforcements(?:(?<victory_break_i>\\r?\\n)(?<victory>Victory point - Control all victory points to win))?(?:(?<airport_break_i>\\r?\\n)(?<airport>Flight control tower - Troops can fly directly to any level in range))?(?:(?<reward_break_i>\\r?\\n)(?<reward>Reward collected|Bonus cache - Capture to earn a reward))?(?:(?<shop_break_i>\\r?\\n)(?<shop>(?:Ground Vehicles|Naval Vehicles|Aerial Vehicles|Assault Weapons|Anti-tank Weapons|Special Weapons|Utility Weapons) Shop(?: unlocked| - Capture to unlock the shop)))?(?<end_i>\\r?\\n)?\\z$"=增援：${count_i}${victory_break_i}${victory}${airport_break_i}${airport}${reward_break_i}${reward}${shop_break_i}${shop}
+
+// 战役回合日志：分行翻译，超出前 16 行的内容原样显示
+r:"^Collected ([0-9]+) coins from ([0-9]+) territories\\z$"=从 $2 块领地获得 $1 枚金币
+r:"^Enemy attacking level ([^\\r\\n]+)\\z$"=敌方正在进攻 $1
+r:"^Enemy moved units to level ([^\\r\\n]+)\\z$"=敌方向 $1 调动了部队
+r:"^Enemy recruited ([0-9]+) reinforcements to level ([^\\r\\n]+)\\z$"=敌方在 $2 招募了 $1 支增援部队
+sr:"^\\r?\\n?(?<heading>Player turn begins|Enemy turn begins|玩家回合开始|敌方回合开始)(?:(?<break0_i>\\r?\\n)(?<line0>[^\\r\\n]*))?(?:(?<break1_i>\\r?\\n)(?<line1>[^\\r\\n]*))?(?:(?<break2_i>\\r?\\n)(?<line2>[^\\r\\n]*))?(?:(?<break3_i>\\r?\\n)(?<line3>[^\\r\\n]*))?(?:(?<break4_i>\\r?\\n)(?<line4>[^\\r\\n]*))?(?:(?<break5_i>\\r?\\n)(?<line5>[^\\r\\n]*))?(?:(?<break6_i>\\r?\\n)(?<line6>[^\\r\\n]*))?(?:(?<break7_i>\\r?\\n)(?<line7>[^\\r\\n]*))?(?:(?<break8_i>\\r?\\n)(?<line8>[^\\r\\n]*))?(?:(?<break9_i>\\r?\\n)(?<line9>[^\\r\\n]*))?(?:(?<break10_i>\\r?\\n)(?<line10>[^\\r\\n]*))?(?:(?<break11_i>\\r?\\n)(?<line11>[^\\r\\n]*))?(?:(?<break12_i>\\r?\\n)(?<line12>[^\\r\\n]*))?(?:(?<break13_i>\\r?\\n)(?<line13>[^\\r\\n]*))?(?:(?<break14_i>\\r?\\n)(?<line14>[^\\r\\n]*))?(?:(?<break15_i>\\r?\\n)(?<line15>[^\\r\\n]*))?(?<remaining_i>(?:\\r?\\n[\\s\\S]*)?)\\z$"=${heading}${break0_i}${line0}${break1_i}${line1}${break2_i}${line2}${break3_i}${line3}${break4_i}${line4}${break5_i}${line5}${break6_i}${line6}${break7_i}${line7}${break8_i}${line8}${break9_i}${line9}${break10_i}${line10}${break11_i}${line11}${break12_i}${line12}${break13_i}${line13}${break14_i}${line14}${break15_i}${line15}${remaining_i}
 #unset level 36
