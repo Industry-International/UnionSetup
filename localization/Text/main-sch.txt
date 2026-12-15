@@ -1437,4 +1437,13 @@ The supply crate sparkles!=补给箱闪闪发光！
 The supply crate was empty. Looks like you already got everything you need!=补给箱是空的。看来你已经拿齐了所需的物品！
 You find some new toys:=你找到了这些新装备：
 That's it - supply has run dry.=补给已经领完。
+
+// 战役卡牌与地图名称
+Rousing Speech=鼓舞士气
+The enemy side skips their next turn.=敌方跳过下一回合。
+"Lady luck is on our side: let us use this advantage to secure our victory!"=“幸运女神站在我们这边，趁此机会拿下胜利！”
+Supplies=补给
+3 random items are added to your loadout.=你的装备库将随机获得 3 件物品。
+What do you call a shipment full of military issued T-rexes? SMALL ARMS.=一批军用霸王龙叫什么？轻武器。你看它们的胳膊多短！
+Island 2023=Island 2023 海岛
 #unset level 36
