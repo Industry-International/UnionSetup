@@ -1,0 +1,22 @@
+{
+  "build": "27380233",
+  "asset_occurrences": 1486,
+  "il_occurrences": 8188,
+  "lua_occurrences": 47,
+  "original": 5648,
+  "translated": 1160,
+  "manual": 422,
+  "community": 738,
+  "ui_total": 792,
+  "ui_translated": 769,
+  "ui_review": 0,
+  "placeholder_review": 0,
+  "patch": 335,
+  "reference_conflicts": 12,
+  "assembly_sha256": "fdbd9420658745dbe5e4b06f82c1c1ae384e94c1f6b9437a134b3be1ff4f2ad4",
+  "unity_types_missing_tree": 590,
+  "il_errors": {},
+  "ui_reviewed": 12,
+  "community_patch_overlaps_removed": 12,
+  "runtime_shop_keys": 42
+}

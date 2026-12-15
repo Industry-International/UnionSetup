@@ -1,0 +1,1160 @@
+{"id": "4bc8255d6c88fc0975b5", "en": "   ◦ and hold <i>CTRL</i> to add objects to the selection", "zh-CN": "   ◦ 按住 <i>CTRL</i> 将对象加入选区", "source": "manual"}
+{"id": "0392341b87905f2c2a01", "en": "   ◦ and hold <i>CTRL</i> to snap the selected objects to the ground", "zh-CN": "   ◦ 按住 <i>CTRL</i> 将选中的对象贴到地面", "source": "manual"}
+{"id": "79d8f677c80409ac90d2", "en": "   ◦ and hold <i>SHIFT</i> to move faster", "zh-CN": "   ◦ 按住 <i>SHIFT</i> 加快移动速度", "source": "manual"}
+{"id": "a8ae5679a39bca41f413", "en": "   ◦ and hold <i>SHIFT</i> to place another", "zh-CN": "   ◦ 按住 <i>SHIFT</i> 可继续放置一个对象", "source": "manual"}
+{"id": "0e2cb2bd837e1ef96059", "en": "   ◦ and hold <i>SHIFT</i> to snap to the grid", "zh-CN": "   ◦ 按住 <i>SHIFT</i> 吸附到网格", "source": "manual"}
+{"id": "54f5ec2fd04bc0a06e62", "en": "   ◦ It will only modify the first three layers", "zh-CN": "   ◦ 只会修改前三个图层", "source": "manual"}
+{"id": "714ace06e920d2f14a58", "en": "   ◦ It will perserve layers added by you", "zh-CN": "   ◦ 会保留你添加的图层", "source": "manual"}
+{"id": "6187e59f523acdfaaf2b", "en": " DISABLED", "zh-CN": "已禁用", "source": "main-sch.txt:34"}
+{"id": "0a0a8a07e50e038fc4e7", "en": " DONE", "zh-CN": "完成", "source": "main-sch.txt:334"}
+{"id": "0bc3cc1ce6fa3dda84b5", "en": " REINFORCEMENTS", "zh-CN": "增援", "source": "main-sch.txt:782"}
+{"id": "97284b5647bacbcd8c06", "en": " seconds to detonation...", "zh-CN": " 秒后引爆……", "source": "manual"}
+{"id": "e266c56c9213723eb9a6", "en": " Territory conquered", "zh-CN": " 领土已攻占", "source": "manual"}
+{"id": "deebf374062f69a27819", "en": " Territory defended", "zh-CN": " 领土已守住", "source": "manual"}
+{"id": "b83d867a479245cf1ae7", "en": " Territory lost", "zh-CN": " 领土已失守", "source": "manual"}
+{"id": "02be6b61ade93f19d06e", "en": " Territory recaptured", "zh-CN": " 领土已夺回", "source": "manual"}
+{"id": "dd4e3aee99ae3709740f", "en": " troops", "zh-CN": " 部队", "source": "manual"}
+{"id": "084dbe2f8afea3a33f03", "en": " using ", "zh-CN": " 使用 ", "source": "manual"}
+{"id": "f987f4d61921c4c0784f", "en": " win", "zh-CN": " 获胜", "source": "manual"}
+{"id": "b410a425be3549ede12a", "en": " • All layers are available in the Materials list", "zh-CN": " • 所有图层都列在材质列表中", "source": "manual"}
+{"id": "4e7f5c5fecbe33c7d25c", "en": " • Auto-Paint will automatically detect slopes, beaches, and flat areas, and apply the correct texture to these", "zh-CN": " • 自动绘制会识别斜坡、海滩和平地，并应用对应纹理", "source": "manual"}
+{"id": "fb515273279543a09331", "en": " • Click an object to select it", "zh-CN": " • 单击对象以选中它", "source": "manual"}
+{"id": "dae0dbde75a766943988", "en": " • Click the top toolbar to switch between the modes or select a layer to enable the paint mode", "zh-CN": " • 在顶部工具栏切换模式，或选择一个图层进入绘制模式", "source": "manual"}
+{"id": "983c8e5c632f3d539934", "en": " • Drag a circle to rotate the object along that axis", "zh-CN": " • 拖动圆环可绕对应的轴旋转对象", "source": "manual"}
+{"id": "a75459289de5d425cff8", "en": " • Drag a cube to scale the object along that axis", "zh-CN": " • 拖动立方体可沿对应的轴缩放对象", "source": "manual"}
+{"id": "54745aa9b5568cf590a0", "en": " • Drag an arrow to move the selected objects along that axis", "zh-CN": " • 拖动箭头可沿对应的轴移动选中的对象", "source": "manual"}
+{"id": "beeccc902dd3bc4ffe44", "en": " • Drag the center cube to scale the entire object", "zh-CN": " • 拖动中心立方体可整体缩放对象", "source": "manual"}
+{"id": "12768a8c5a1055e02a69", "en": " • Drag the center sphere to move the selected objects along the gound", "zh-CN": " • 拖动中心球体可沿地面移动选中的对象", "source": "manual"}
+{"id": "ebb0c1b495898cdcf470", "en": " • Enter Paint Mode by clicking one of the layers (such as \"Grass\")", "zh-CN": " • 单击任一图层（例如“草地”）进入绘制模式", "source": "manual"}
+{"id": "4b4f34979563deafc760", "en": " • Hold <i>CTRL+Left Click</i> to lower the terrain", "zh-CN": " • 按住 <i>CTRL+Left Click</i> 降低地形", "source": "manual"}
+{"id": "b64b506480c6f5fd054f", "en": " • Hold <i>Left Click</i> to paint with the selected layer", "zh-CN": " • 按住 <i>Left Click</i> 使用所选图层绘制", "source": "manual"}
+{"id": "0444cb0d20899d448e6f", "en": " • Hold <i>Left Click</i> to raise or lower the terrain to the target height", "zh-CN": " • 按住 <i>Left Click</i> 将地形升高或降低至目标高度", "source": "manual"}
+{"id": "8ea100ca17aa6acc1254", "en": " • Hold <i>Left Click</i> to raise the terrain", "zh-CN": " • 按住 <i>Left Click</i> 升高地形", "source": "manual"}
+{"id": "86654c620df12b71b6ec", "en": " • Hold <i>Left Click</i> to smooth the terrain", "zh-CN": " • 按住 <i>Left Click</i> 平滑地形", "source": "manual"}
+{"id": "049f2b356afdf56cc21c", "en": " • Hold <i>Right Click</i> to look around", "zh-CN": " • 按住 <i>Right Click</i> 环顾四周", "source": "manual"}
+{"id": "26287bc4b47d9f2c9834", "en": " • Press <i>CTRL+C</i> to copy selected objects", "zh-CN": " • 按 <i>CTRL+C</i> 复制选中的对象", "source": "manual"}
+{"id": "6667e5dcf0cacf4f732e", "en": " • Press <i>CTRL+Left Click</i> to set the target height", "zh-CN": " • 按 <i>CTRL+Left Click</i> 设置目标高度", "source": "manual"}
+{"id": "3773446789a2b590b190", "en": " • Press <i>CTRL+S</i> to save the descriptor (use the regular save menu to control whether or not to generate the nav-mesh)", "zh-CN": " • 按 <i>CTRL+S</i> 保存地图描述文件（使用常规保存菜单选择是否生成导航网格）", "source": "manual"}
+{"id": "5229dc5ebdca520ab097", "en": " • Press <i>CTRL+V</i> to paste", "zh-CN": " • 按 <i>CTRL+V</i> 粘贴", "source": "manual"}
+{"id": "01eb99028c05b0e2dcc4", "en": " • Press <i>CTRL+X</i> to cut selected objects", "zh-CN": " • 按 <i>CTRL+X</i> 剪切选中的对象", "source": "manual"}
+{"id": "a98487f413e6f10a69b9", "en": " • Press <i>CTRL+Y</i> to redo", "zh-CN": " • 按 <i>CTRL+Y</i> 重做", "source": "manual"}
+{"id": "a923271349bd632b1041", "en": " • Press <i>CTRL+Z</i> to undo", "zh-CN": " • 按 <i>CTRL+Z</i> 撤销", "source": "manual"}
+{"id": "e3bc754b8deaf98ab6cc", "en": " • Press <i>DELETE</i> to delete selected objects", "zh-CN": " • 按 <i>DELETE</i> 删除选中的对象", "source": "manual"}
+{"id": "32eb51e22868ddda1c1c", "en": " • Press <i>ESC</i> at any time to return to the SELECT tool", "zh-CN": " • 随时按 <i>ESC</i> 返回选择工具", "source": "manual"}
+{"id": "e862eae6a178c21b9567", "en": " • Press <i>Left Click</i> to place an object", "zh-CN": " • 按 <i>Left Click</i> 放置对象", "source": "manual"}
+{"id": "ba64a19da32f7e9e55de", "en": " • Press <i>WASD</i> to move", "zh-CN": " • 按 <i>WASD</i> 移动", "source": "manual"}
+{"id": "b840b82cfeeae9085622", "en": " • The grid size is adjustable in the editor settings", "zh-CN": " • 可在编辑器设置中调整网格大小", "source": "manual"}
+{"id": "548d1bbd350780640733", "en": "! MISSILE LOCK !", "zh-CN": "！导弹锁定！", "source": "manual"}
+{"id": "59ae4764f2fec8464da4", "en": "! TGT WARNING !", "zh-CN": "！目标警告！", "source": "manual"}
+{"id": "a2b25347ba8fb0a323e9", "en": "\"SHE IS FULL OF GAS AND READY TO GO SIR!\"", "zh-CN": "\"油加满了，随时可以出发，长官！\"", "source": "manual"}
+{"id": "552e423045fcbd949252", "en": "(none)", "zh-CN": "无", "source": "main-sch.txt:704"}
+{"id": "e5dea42d9c1eb60a9524", "en": "(None)", "zh-CN": "无", "source": "main-sch.txt:704"}
+{"id": "2b1c47c07cfeaa13d397", "en": "+ 1 victory point", "zh-CN": "+ 1 胜利点", "source": "manual"}
+{"id": "6a8f55c1f504b4b1c61f", "en": "+ Flight control tower", "zh-CN": "+ 航空管制塔", "source": "manual"}
+{"id": "5cb0e4a09be879ff12c1", "en": "+ Flight control tower access", "zh-CN": "+ 航空管制塔使用权限", "source": "manual"}
+{"id": "687ad17819e9a7c21212", "en": "- 1 victory point", "zh-CN": "- 1 胜利点", "source": "manual"}
+{"id": "3fdf42ddeaa499d75241", "en": "- Flight control tower access", "zh-CN": "- 航空管制塔使用权限", "source": "manual"}
+{"id": "3242d1f0b806157b6934", "en": "...\nI should never have sent them in.", "zh-CN": "...\n我真不该把他们送进去.", "source": "main_extra-sch.txt:28"}
+{"id": "ade06369401c72ba1e0d", "en": ".337 MG", "zh-CN": ".337 机枪", "source": "manual"}
+{"id": "bc8ac613b29bbe28ce92", "en": ".357 CONDOR", "zh-CN": ".357 Condor 秃鹰左轮手枪", "source": "main-sch.txt:1017"}
+{"id": "d4cd06a4d92a78c2cd09", "en": "76 EAGLE", "zh-CN": "76 Eagle 霰弹枪", "source": "main-sch.txt:1011"}
+{"id": "7e8ab56428ae79ff8d39", "en": "76 Eagle", "zh-CN": "76 Eagle 霰弹枪", "source": "main-sch.txt:1011"}
+{"id": "2aea5357e6a138a83142", "en": "<b><color=#FFFFFF>COMMON</color></b>", "zh-CN": "<b><color=#FFFFFF>普通</color></b>", "source": "manual"}
+{"id": "e29ec40af4f8bc8a56f5", "en": "<b>Camera</b>", "zh-CN": "<b>镜头</b>", "source": "manual"}
+{"id": "da5fe7b261f534db722e", "en": "<b>Introduction</b>", "zh-CN": "<b>简介</b>", "source": "manual"}
+{"id": "2fc9cbe4162c935cc8d5", "en": "<b>Move Tool</b>", "zh-CN": "<b>移动工具</b>", "source": "manual"}
+{"id": "95654b6dde5cfda2bdda", "en": "<b>Object Selection</b>", "zh-CN": "<b>选择对象</b>", "source": "manual"}
+{"id": "c0495167771fdda8e241", "en": "<b>Place Tool</b>", "zh-CN": "<b>放置工具</b>", "source": "manual"}
+{"id": "211049428084e1ced6f4", "en": "<b>Rotate Tool</b>", "zh-CN": "<b>旋转工具</b>", "source": "manual"}
+{"id": "8c7d9617edcf76b37bee", "en": "<b>Scale Tool</b>", "zh-CN": "<b>缩放工具</b>", "source": "manual"}
+{"id": "b7d7ecba8ce2e0d04e09", "en": "<b>Terrain Tool - Flatten</b>", "zh-CN": "<b>地形工具 - 整平</b>", "source": "manual"}
+{"id": "d42987d405ef8ed13e9a", "en": "<b>Terrain Tool - Paint</b>", "zh-CN": "<b>地形工具 - 绘制</b>", "source": "manual"}
+{"id": "53a623bfa96498efdf42", "en": "<b>Terrain Tool - Raise</b>", "zh-CN": "<b>地形工具 - 抬升</b>", "source": "manual"}
+{"id": "62cbde438d97f0e1955f", "en": "<b>Terrain Tool - Smooth</b>", "zh-CN": "<b>地形工具 - 平滑</b>", "source": "manual"}
+{"id": "f670bafcb11bc22d8407", "en": "<b>Terrain Tool</b>", "zh-CN": "<b>地形工具</b>", "source": "manual"}
+{"id": "cf41536a95a14968e30b", "en": "<b>Tools</b>", "zh-CN": "<b>工具</b>", "source": "manual"}
+{"id": "e65f03826faa69918426", "en": "<br>AERIAL  x", "zh-CN": "<br>空中 x", "source": "manual"}
+{"id": "c82026c5dc40009ee621", "en": "<br>AERIAL  x0", "zh-CN": "<br>空中 x0", "source": "manual"}
+{"id": "b5e813b020774a8bbda6", "en": "<br>NAVAL  x", "zh-CN": "<br>海上 x", "source": "manual"}
+{"id": "6d307667d6b4ed09e774", "en": "<br>NAVAL  x0", "zh-CN": "<br>海上 x0", "source": "manual"}
+{"id": "d90d67aa4264439575b5", "en": "<color=\"orange\">Low</color> chance of victory", "zh-CN": "获胜概率<color=\"orange\">低</color>", "source": "manual"}
+{"id": "c860f1ba6835e1cdbcef", "en": "<color=#0065FF>Eagle</color>", "zh-CN": "<color=#0065FF>雄鹰</color>", "source": "manual"}
+{"id": "02c477c1eb216ecf11d6", "en": "<color=#FF3131>Raven</color> ", "zh-CN": "<color=#FF3131>渡鸦</color> ", "source": "manual"}
+{"id": "9f8a97420de671eba02c", "en": "<i>Create New</i>", "zh-CN": "<i>新建</i>", "source": "manual"}
+{"id": "a8ee1a3725f01a85ff68", "en": "<team=teamf>, the mission is go.", "zh-CN": "<team=teamf>，任务开始。", "source": "manual"}
+{"id": "85dd4ddbf3e502c8cf6b", "en": "<team=teamf>, the mission is go. Today's operation is supported by a recon operator.", "zh-CN": "<team=teamf>，任务开始。今天的行动有侦察员支援。", "source": "manual"}
+{"id": "3dc22e4acd0b89c24eb2", "en": "<team=teamf>? Come in <team=teamf>...\nAre you still there?", "zh-CN": "<team=teamf>？请回答，<team=teamf>……\n你们还在吗？", "source": "manual"}
+{"id": "e8e29b83b2e0e871fbd9", "en": "> Hello world", "zh-CN": "> 你好，世界", "source": "manual"}
+{"id": "aa45db99a3183c520bef", "en": "A configuration with this name already exists, do you want to override this save?", "zh-CN": "已有同名配置，是否覆盖该存档？", "source": "manual"}
+{"id": "1eb788c21d22ddab70c6", "en": "A key for some sort of vehicle. It has a key chain of a little soldier with a pitchfork. How quaint.", "zh-CN": "某种载具的钥匙。钥匙扣上挂着一个拿草叉的小士兵，还挺别致。", "source": "manual"}
+{"id": "dcd548635036789dfbbf", "en": "A photo is required (snap one with the Photo tool)", "zh-CN": "需要一张照片（请使用拍照工具拍摄）", "source": "manual"}
+{"id": "fffe46087bc03a7e380b", "en": "A small seed pouch in dyed leather, held shut with a metal pin bearing some sort of emblem. If you plant the seeds in the right conditions, who knows what might grow?\r", "zh-CN": "一个用染色皮革制成的小种子袋，用一枚带有某种徽记的金属别针扣住。要是把种子种在合适的环境里，谁知道会长出什么呢？", "source": "manual"}
+{"id": "ae74b22adc29f640fe6f", "en": "A strange lantern found in the woods. Despite having no candle inside, it still emanates a warm glow.", "zh-CN": "在树林里发现的一盏奇怪提灯。里面没有蜡烛，却仍散发着温暖的光芒。", "source": "manual"}
+{"id": "265e165cbbe462f0fef7", "en": "AA-AA", "zh-CN": "AA-AA 个人防空手枪", "source": "main-sch.txt:1021"}
+{"id": "9bb563eb24dc84027a57", "en": "ACTOR", "zh-CN": "角色", "source": "manual"}
+{"id": "0ecba1370ba1753f1ec6", "en": "ADD", "zh-CN": "添加", "source": "main-sch.txt:478"}
+{"id": "7e9e5ac30f2216fd0fd6", "en": "add", "zh-CN": "添加", "source": "main-sch.txt:478"}
+{"id": "3cd31ecc7dd46c4993e0", "en": "Add blue 1", "zh-CN": "蓝队 +1", "source": "manual"}
+{"id": "6751c6363b1a0b893deb", "en": "Add blue 2", "zh-CN": "蓝队 +2", "source": "manual"}
+{"id": "2b12d39161c54b141bbc", "en": "Add blue 3", "zh-CN": "蓝队 +3", "source": "manual"}
+{"id": "82f87079c68e0b7c3309", "en": "Add Card", "zh-CN": "添加卡牌", "source": "manual"}
+{"id": "55ad9c2a0903c54867ee", "en": "Add Jeep Card", "zh-CN": "添加吉普车卡", "source": "manual"}
+{"id": "1575a94e4e847226de10", "en": "Add red 1", "zh-CN": "红队 +1", "source": "manual"}
+{"id": "644075ce0aa8dac71f19", "en": "Add red 2", "zh-CN": "红队 +2", "source": "manual"}
+{"id": "1c4129c2e9885bab99cb", "en": "Add red 3", "zh-CN": "红队 +3", "source": "manual"}
+{"id": "ce646fa4a594b832dcb6", "en": "add skip card", "zh-CN": "添加跳过卡", "source": "manual"}
+{"id": "88f6c90cbabefe10641e", "en": "Add tank card", "zh-CN": "添加坦克卡", "source": "manual"}
+{"id": "8e91afa84b30e6ad040a", "en": "Adjust the minimap camera here.", "zh-CN": "在这里调整小地图视角.", "source": "main-sch.txt:493"}
+{"id": "95957a40bbe9b3950287", "en": "ADVISOR", "zh-CN": "顾问", "source": "main_extra-sch.txt:11"}
+{"id": "2800f5104c2c3f017443", "en": "Aerial", "zh-CN": "空中", "source": "manual"}
+{"id": "e96f9fd0781bda68c8d7", "en": "AERIAL", "zh-CN": "空中", "source": "manual"}
+{"id": "97df5cc64d8badc9aa6a", "en": "Aerial Vehicles", "zh-CN": "空中载具", "source": "manual"}
+{"id": "d9784251bf04326d1117", "en": "Affirmative.", "zh-CN": "确实.", "source": "main_extra-sch.txt:51"}
+{"id": "754f254d6b03b50822b3", "en": "Aim Down Sights", "zh-CN": "瞄准", "source": "main-sch.txt:880"}
+{"id": "3cfbd7b213f5bb14565c", "en": "Aim Left/Right", "zh-CN": "准星 左/右移", "source": "main-sch.txt:878"}
+{"id": "a3e5b6e8e74c9b590307", "en": "Aim Up/Down", "zh-CN": "准星 上/下移", "source": "main-sch.txt:877"}
+{"id": "aa42ff595bdb92d66180", "en": "Air", "zh-CN": "空中", "source": "manual"}
+{"id": "422e32eb69081215387d", "en": "AIR HORN", "zh-CN": "喇叭", "source": "main-sch.txt:1046"}
+{"id": "3013ff760f06d82ba361", "en": "Airlift is touching down now!", "zh-CN": "运输直升机正在降落!", "source": "main_extra-sch.txt:72"}
+{"id": "6b2fd69ca13afe82d537", "en": "All ", "zh-CN": "所有", "source": "main-sch.txt:186"}
+{"id": "fae609a20e678f08de1c", "en": "All objectives completed!", "zh-CN": "所有目标已完成！", "source": "manual"}
+{"id": "af4fc2ca97e48d24547a", "en": "All objectives completed! We are exfiltrating on foot.", "zh-CN": "所有目标完成! 我们正在徒步撤离.", "source": "main_extra-sch.txt:70"}
+{"id": "5d266def9c01255cd091", "en": "All objectives completed, requesting Exfil!", "zh-CN": "所有目标完成，请求撤离! ", "source": "main_extra-sch.txt:71"}
+{"id": "702d36cbf75ba800b636", "en": "All targets neutralized at {0}.", "zh-CN": "{0} 的目标已全部消灭。", "source": "manual"}
+{"id": "f5bbe31666581424548d", "en": "ALL VEHICLE TYPES", "zh-CN": "所有载具", "source": "main-sch.txt:218"}
+{"id": "9c52262a0991a19a1f08", "en": "ALL VEHICLES", "zh-CN": "所有载具", "source": "main-sch.txt:217"}
+{"id": "17ee6f0b61ff4ec889f6", "en": "ALL WEAPONS", "zh-CN": "所有武器", "source": "main-sch.txt:204"}
+{"id": "8550a78eac6771fa9728", "en": "Allocated RAM", "zh-CN": "已分配内存", "source": "manual"}
+{"id": "5951743b2c2b35e4677d", "en": "Allow Joystick Binds\n", "zh-CN": "允许使用手柄", "source": "main-sch.txt:863"}
+{"id": "b1a96dd646bccaa24cef", "en": "Alpha", "zh-CN": "透明度", "source": "main-sch.txt:308"}
+{"id": "8ed3f6ad685b959ead70", "en": "alpha", "zh-CN": "透明度", "source": "main-sch.txt:308"}
+{"id": "c8b33fbc6e56a0e3ab37", "en": "ALT", "zh-CN": "高度", "source": "main-sch.txt:400"}
+{"id": "a26f2c01ce5d74a45122", "en": "ALWAYS FOLLOW PLAN", "zh-CN": "总是遵循作战计划", "source": "main-sch.txt:361"}
+{"id": "130f227bad9f63fb4661", "en": "Ambient Occlusion", "zh-CN": "AO环境光遮蔽", "source": "main-sch.txt:979"}
+{"id": "cbcb7dec618eaa61c59b", "en": "AMMO BAG", "zh-CN": "弹药包", "source": "main-sch.txt:1045"}
+{"id": "588f1bdaa0dd8b547208", "en": "An error occurred while trying to save the map icon.\r\n\r\nError:\r\n{0}: {1}", "zh-CN": "保存地图图标时出错。\r\n\r\n错误：\r\n{0}：{1}", "source": "manual"}
+{"id": "871aaf6912d91507bef5", "en": "ANTI AIR TURRET", "zh-CN": "防空炮", "source": "main-sch.txt:231"}
+{"id": "10cb6b2c15729325c40e", "en": "Anti Aliasing", "zh-CN": "抗锯齿", "source": "main-sch.txt:956"}
+{"id": "e3988991b0038f8e4769", "en": "ANTI ARMOR", "zh-CN": "反装甲武器", "source": "main-sch.txt:992"}
+{"id": "3dc7eeab3718bb54edc7", "en": "ANTI TANK TURRET", "zh-CN": "反坦克炮", "source": "main-sch.txt:230"}
+{"id": "14e5b27679701c51a0a6", "en": "Anti-tank", "zh-CN": "反坦克", "source": "manual"}
+{"id": "5900aa7a351d3c09c732", "en": "Anti-tank Weapons", "zh-CN": "反坦克武器", "source": "manual"}
+{"id": "a43915481c3b48d871d7", "en": "APC", "zh-CN": "装甲人员运输车", "source": "main-sch.txt:281"}
+{"id": "2cbf6555f21e45398b5d", "en": "APPLY", "zh-CN": "应用设置", "source": "main-sch.txt:817"}
+{"id": "201efa284e839229c41b", "en": "archipelago", "zh-CN": "Archipelago群岛", "source": "main-sch.txt:103"}
+{"id": "b7235b9eedff3b2ad862", "en": "ARE YOU SURE YOU WANT TO\nQUIT THIS GAME?", "zh-CN": "真的想退出游戏吗?", "source": "main-sch.txt:354"}
+{"id": "702dc745851882f94c4e", "en": "Are you sure? Any changes are lost.", "zh-CN": "你确定吗? 修改将不被保存.", "source": "main-sch.txt:460"}
+{"id": "700cecd825729a198dd9", "en": "Area secured.", "zh-CN": "区域清空!", "source": "main_extra-sch.txt:62"}
+{"id": "dc5520573a9f4e46a7c4", "en": "Assault", "zh-CN": "突击性武器", "source": "main-sch.txt:984"}
+{"id": "287482c65737e27654d5", "en": "ASSAULT", "zh-CN": "突击性武器", "source": "main-sch.txt:984"}
+{"id": "a5836a84bb7aeb2454ec", "en": "Assault Weapons\n", "zh-CN": "突击武器\n", "source": "manual"}
+{"id": "8a1cd1e4fa71f8640451", "en": "ASSET BROWSER", "zh-CN": "物品浏览器", "source": "main-sch.txt:634"}
+{"id": "f5476433111a9787f549", "en": "ASSETS", "zh-CN": "物品", "source": "main-sch.txt:457"}
+{"id": "301de93e8a2746a7933c", "en": "ATTACK", "zh-CN": "攻击", "source": "main_extra-sch.txt:155"}
+{"id": "fca30679635be3bbce1c", "en": "attack", "zh-CN": "攻击", "source": "main_extra-sch.txt:155"}
+{"id": "29760ed9feb3d2452dc0", "en": "ATTACK BOAT", "zh-CN": "攻击艇", "source": "main-sch.txt:228"}
+{"id": "65e04962e2b74a84eaa8", "en": "ATTACK HELI", "zh-CN": "攻击直升机", "source": "main-sch.txt:223"}
+{"id": "33c023a56be8d1bca5a4", "en": "ATTACK PLANE", "zh-CN": "攻击机", "source": "main-sch.txt:226"}
+{"id": "aaa39f01ffd4e2434083", "en": "ATTACK POINT", "zh-CN": "进攻据点", "source": "manual"}
+{"id": "e3caf3818a440ee9cbd8", "en": "ATTACK SOLDIER", "zh-CN": "攻击敌兵", "source": "main-sch.txt:375"}
+{"id": "126fc465f3c8cfc7ccca", "en": "ATTACKING ISLAND", "zh-CN": "进攻岛屿", "source": "manual"}
+{"id": "9a58ea20b073ca2619af", "en": "Audio Output Mix", "zh-CN": "音频输出混合", "source": "main-sch.txt:831"}
+{"id": "a375c3298280991098ee", "en": "AUTO BATTLE", "zh-CN": "自动战斗", "source": "manual"}
+{"id": "e3ee2305fb5fb84a1412", "en": "AUTO HOVER", "zh-CN": "自动悬停启用", "source": "main-sch.txt:397"}
+{"id": "255ac39901abfd8e2b10", "en": "Auto Load Vehicle Mod", "zh-CN": "测试模式下自动选择载具模组", "source": "main-sch.txt:854"}
+{"id": "81b599754bdea9b2669b", "en": "Auto Reload", "zh-CN": "无弹药时自动装填", "source": "main-sch.txt:852"}
+{"id": "7c74c6722f77a42c2efb", "en": "AUTO RESOLVE", "zh-CN": "自动战斗", "source": "main_extra-sch.txt:158"}
+{"id": "9db1b46adbaef41ce064", "en": "AUTO-PAINT", "zh-CN": "自动绘制贴图", "source": "main-sch.txt:751"}
+{"id": "7f15ac02a1097c74bd7c", "en": "AUTOMATIC", "zh-CN": "自动", "source": "manual"}
+{"id": "4a63530b1d6e43e3d82c", "en": "AUTOMATICO", "zh-CN": "Automatico 冲锋枪", "source": "main-sch.txt:1022"}
+{"id": "131e1f8f88a38b23c5d2", "en": "AUTOMATICO AKIMBO", "zh-CN": "双持 Automatico 冲锋枪", "source": "main-sch.txt:1012"}
+{"id": "7d0ab2c14e8dfdf11b77", "en": "Autosave Interval (0 = disable)", "zh-CN": "自动保存间隔（0 = 禁用）", "source": "manual"}
+{"id": "71308a27cc4eeef7cea4", "en": "Avoidance Box", "zh-CN": "避障箱", "source": "main-sch.txt:656"}
+{"id": "639807a2e01886a2236b", "en": "BACK", "zh-CN": "返回", "source": "main-sch.txt:816"}
+{"id": "76900f1bfd16c8d4dd3d", "en": "Back", "zh-CN": "返回", "source": "main-sch.txt:60"}
+{"id": "7d0af6d853226ca88c5d", "en": "BACK TO EDITOR", "zh-CN": "返回地图编辑器", "source": "main-sch.txt:352"}
+{"id": "d05e07b7c14e596a5fe0", "en": "Balance", "zh-CN": "双方队伍人数平衡", "source": "main-sch.txt:81"}
+{"id": "7b47361aad19bb483aea", "en": "Base", "zh-CN": "基地", "source": "main-sch.txt:530"}
+{"id": "1b18ebbc3f490c845c2e", "en": "Battle", "zh-CN": "BATTLE战争模式", "source": "main-sch.txt:119"}
+{"id": "abdad3609e33ec53bb32", "en": "BATTLE", "zh-CN": "BATTLE战争模式", "source": "main-sch.txt:118"}
+{"id": "6509ce2fa79a35293e8c", "en": "Battle Advantage\n", "zh-CN": "战斗优势\n", "source": "manual"}
+{"id": "a1fe99170bd80f3eddb8", "en": "BATTLE PLAN", "zh-CN": "作战计划", "source": "main-sch.txt:357"}
+{"id": "10a53e2ab8c47c115986", "en": "Benchmark Results", "zh-CN": "基准测试结果", "source": "manual"}
+{"id": "d3d2b720357f5f97ecc5", "en": "BETA BRANCH INFO", "zh-CN": "测试分支说明", "source": "manual"}
+{"id": "e3bc8307be2a1e90065d", "en": "Biome", "zh-CN": "风格", "source": "main-sch.txt:416"}
+{"id": "d5b61392ca7aca09d70f", "en": "Blackbird", "zh-CN": "黑鸟", "source": "manual"}
+{"id": "bda6a6c5d5be39663f3e", "en": "Blood Splats", "zh-CN": "血液效果", "source": "main-sch.txt:842"}
+{"id": "fe689170440f99034280", "en": "Bloom", "zh-CN": "光影", "source": "main-sch.txt:980"}
+{"id": "ec7d56a01607001e6401", "en": "Blue", "zh-CN": "EAGLE", "source": "main-sch.txt:728"}
+{"id": "7dc6ca123088943a42bf", "en": "BOMBER - 500M", "zh-CN": "轰炸机 - 500 米", "source": "manual"}
+{"id": "59f07fb64c76511eb2bb", "en": "BOMBER PLANE", "zh-CN": "轰炸机", "source": "main-sch.txt:225"}
+{"id": "59462a309a34771617ff", "en": "Bonus loot", "zh-CN": "额外战利品", "source": "manual"}
+{"id": "6e4b947de2b8b0201d06", "en": "BOT AMOUNT: ", "zh-CN": "机器人数量：", "source": "manual"}
+{"id": "a9a0e862298fa4670cd7", "en": "Bot amount: Eagle", "zh-CN": "EAGLE队伍 Bot数量", "source": "main-sch.txt:92"}
+{"id": "351edf23c39a8729f489", "en": "Bot amount: Raven", "zh-CN": "RAVEN队伍 Bot数量", "source": "main-sch.txt:93"}
+{"id": "640eab0429b30d632078", "en": "Bot Names", "zh-CN": "Bot名称来源", "source": "main-sch.txt:824"}
+{"id": "8bcf4c19ef2def0b96b4", "en": "BRAKE", "zh-CN": "刹车", "source": "manual"}
+{"id": "3227aa9666253f7a7365", "en": "Browse", "zh-CN": "浏览联机列表", "source": "ravenm-sch.txt:49"}
+{"id": "799489e2f383683a8745", "en": "BROWSE WORKSHOP", "zh-CN": "浏览Steam创意工坊", "source": "main-sch.txt:30"}
+{"id": "b87637c0dcd8164188b3", "en": "Brush intensity", "zh-CN": "画笔力度", "source": "main-sch.txt:748"}
+{"id": "da6f847e1715b04d1627", "en": "Brush size", "zh-CN": "画笔大小", "source": "main-sch.txt:747"}
+{"id": "642ae0c77e013f6349a8", "en": "Build Info", "zh-CN": "构建信息", "source": "manual"}
+{"id": "367dd60f103099eb6d6a", "en": "Built-in Types", "zh-CN": "必备物体", "source": "main-sch.txt:638"}
+{"id": "4a1ce01c207ba387289a", "en": "BUNDLE O' BUSS", "zh-CN": "Bundle O' Buss 手铳", "source": "main-sch.txt:1018"}
+{"id": "9e9f23ca031cab55d8f6", "en": "BUTTON", "zh-CN": "按钮", "source": "manual"}
+{"id": "64e3cb0e4960ba692988", "en": "Buy", "zh-CN": "购买", "source": "main-sch.txt:788"}
+{"id": "d9af1a8284a08c971023", "en": "BUY", "zh-CN": "购买", "source": "main-sch.txt:788"}
+{"id": "6a985a5c3ce3a99f04b7", "en": "By submitting this item, you agree to the workshop", "zh-CN": "上传即表示您同意工坊用户协议: ", "source": "main-sch.txt:624"}
+{"id": "5ea7e0df233179b7d0ef", "en": "CAMPAIGN DEBUG", "zh-CN": "战役调试", "source": "manual"}
+{"id": "ceae12cf54827f5934c9", "en": "CAMPAIGN MAPS", "zh-CN": "战役地图", "source": "manual"}
+{"id": "0d534e1f1aa5b4e96537", "en": "CAMPAIGN RESULTS", "zh-CN": "战役结算", "source": "manual"}
+{"id": "fa93a8d8fde90cd7a700", "en": "CAMPAIGNS", "zh-CN": "战役模式", "source": "main-sch.txt:40"}
+{"id": "30e9a089397b25b0b835", "en": "Campaigns", "zh-CN": "战役模式", "source": "main-sch.txt:48"}
+{"id": "19766ed6ccb2f4a32778", "en": "Cancel", "zh-CN": "取消", "source": "manual"}
+{"id": "ad8d698573fcb090121f", "en": "CANCEL", "zh-CN": "返回", "source": "main-sch.txt:432"}
+{"id": "ff2a8a3987ef4645f85d", "en": "canyon", "zh-CN": "Canyon峡谷", "source": "main-sch.txt:104"}
+{"id": "6412c79e46372729a270", "en": "Capture Point", "zh-CN": "据点", "source": "main-sch.txt:657"}
+{"id": "1c0d3a3a646a99cf5c25", "en": "CAR", "zh-CN": "吉普车", "source": "main-sch.txt:219"}
+{"id": "a5cdf07dbbc15892dcb6", "en": "Car", "zh-CN": "吉普车", "source": "main-sch.txt:291"}
+{"id": "1e68d6cc572aca1204f3", "en": "CAR MG", "zh-CN": "武装吉普车", "source": "main-sch.txt:220"}
+{"id": "a16eb2d9edfa2b63ef7b", "en": "Car+Boat Forward/Reverse", "zh-CN": "车&船只 前进 / 后退 ", "source": "main-sch.txt:908"}
+{"id": "f7b37ae5b80951c3aea2", "en": "Car+Boat Left/Right", "zh-CN": "车&船只 左 / 右转", "source": "main-sch.txt:909"}
+{"id": "824c127d7d92c7d4657c", "en": "CARD", "zh-CN": "卡牌", "source": "manual"}
+{"id": "a52fcbbc33644d315e78", "en": "Cards", "zh-CN": "卡牌", "source": "manual"}
+{"id": "4123583810cba3f85b9a", "en": "CASH\nBACK!", "zh-CN": "现金\n返还！", "source": "manual"}
+{"id": "2215b79651c369c9c941", "en": "CENTER", "zh-CN": "归位中心", "source": "main-sch.txt:495"}
+{"id": "a8d5cccb1d01da73dce4", "en": "CENTER OBJECTS", "zh-CN": "以物体为中心", "source": "main-sch.txt:497"}
+{"id": "7fcc40821f9b0d5c11dc", "en": "CENTER TERRAIN", "zh-CN": "以地形为中心", "source": "main-sch.txt:496"}
+{"id": "7315b4ed74b789238074", "en": "Change Fire Mode", "zh-CN": "切换开火模式", "source": "main-sch.txt:385"}
+{"id": "abd425a54a425e5bacff", "en": "Change GUID to WARNING-TESTING-MODE-89a27d9e2fcb", "zh-CN": "强制将用户标识ID改为WARNING-TESTING-MODE-89a27d9e2fcb", "source": "ravenm-sch.txt:22"}
+{"id": "de9eb2e628e26748bf75", "en": "Change Scope", "zh-CN": "切换瞄具", "source": "main-sch.txt:386"}
+{"id": "3c8bf13de6b9ff67eae5", "en": "Changelog (optional)", "zh-CN": "更新日志 (可选)", "source": "main-sch.txt:616"}
+{"id": "524614d553b8292701de", "en": "CLEAR FILTERS", "zh-CN": "清空筛选条件", "source": "main-sch.txt:213"}
+{"id": "6327d53c128941c498b3", "en": "Clear!", "zh-CN": "据点清空!", "source": "main_extra-sch.txt:63"}
+{"id": "f13a1ed0cf3c4197ec8f", "en": "CLOSE", "zh-CN": "关闭", "source": "main-sch.txt:373"}
+{"id": "310ff200149b44a32f12", "en": "close", "zh-CN": "关闭", "source": "main-sch.txt:373"}
+{"id": "d8db855ede1ac98c25ff", "en": "CLOSE QUARTERS", "zh-CN": "近战武器", "source": "main-sch.txt:986"}
+{"id": "50fd6a12834ef76d305f", "en": "Cloth Physics\n", "zh-CN": "旗帜物理效果", "source": "main-sch.txt:976"}
+{"id": "0dffa3b5d008608bef81", "en": "coastline", "zh-CN": "Coastline海岸线", "source": "main-sch.txt:106"}
+{"id": "6b73191a0a4b67420e61", "en": "Color", "zh-CN": "颜色", "source": "main-sch.txt:170"}
+{"id": "74284d9dcbcc09928ca5", "en": "color", "zh-CN": "颜色", "source": "main-sch.txt:170"}
+{"id": "965c020227d6dad767e9", "en": "Color ", "zh-CN": "颜色", "source": "main-sch.txt:170"}
+{"id": "be3eaabccb2fb392fd23", "en": "Color Correction", "zh-CN": "色彩校正", "source": "main-sch.txt:978"}
+{"id": "171f2c37fa40c4fb7171", "en": "Color picker", "zh-CN": "拾色器", "source": "main-sch.txt:554"}
+{"id": "49fcf2c78b506b3e3211", "en": "Combat", "zh-CN": "战斗", "source": "manual"}
+{"id": "5da7cc44a6ca595700ec", "en": "Combat cards", "zh-CN": "战斗卡", "source": "manual"}
+{"id": "faa03f99097c3822656a", "en": "COMBAT LOG", "zh-CN": "战斗结算", "source": "main-sch.txt:796"}
+{"id": "84d6ce29f4be29ca7b53", "en": "Combat Log", "zh-CN": "战斗结算", "source": "main-sch.txt:796"}
+{"id": "713166971d730f81fcf8", "en": "Command", "zh-CN": "指挥", "source": "manual"}
+{"id": "79663c1d3b43ceaf9ee7", "en": "COMMIT", "zh-CN": "提交", "source": "manual"}
+{"id": "b7bdb84f49cf8953a9ba", "en": "CONFIG", "zh-CN": "配置", "source": "main-sch.txt:72"}
+{"id": "b79606fb3afea5bd1609", "en": "config", "zh-CN": "配置", "source": "main-sch.txt:72"}
+{"id": "4cff5c7053961df34e4b", "en": "CONFIGURATION SAVED!", "zh-CN": "已保存", "source": "main-sch.txt:145"}
+{"id": "3178fe5c2e2bfedc08c4", "en": "CONFIGURE FLAGS", "zh-CN": "自定义初始据点", "source": "main-sch.txt:90"}
+{"id": "c3529417320f11e87e70", "en": "CONFIGURE GAME", "zh-CN": "配置游戏", "source": "main-sch.txt:61"}
+{"id": "8ab80fd25e71254b40ba", "en": "CONFIGURING {0}", "zh-CN": "正在配置 {0}", "source": "manual"}
+{"id": "5bb4dc6f47d4c0409844", "en": "CONNECT", "zh-CN": "连接", "source": "main-sch.txt:603"}
+{"id": "31fbef162594de01bab0", "en": "Continue", "zh-CN": "继续", "source": "main-sch.txt:51"}
+{"id": "628db0c7598820b10176", "en": "CONTINUE", "zh-CN": "继续上次存档", "source": "main-sch.txt:45"}
+{"id": "650cafc490a0d57f3f09", "en": "Continue from save: ", "zh-CN": "从存档继续：", "source": "manual"}
+{"id": "ee7c52e5a4c5aab1c49b", "en": "Cool game", "zh-CN": "好玩的游戏", "source": "manual"}
+{"id": "3c9bf3763d877bc65cd6", "en": "Copied to \nother team", "zh-CN": "已复制到\n另一支队伍", "source": "manual"}
+{"id": "a9fa23ea648818e6ea86", "en": "Copy to other team", "zh-CN": "复制到另一支队伍", "source": "manual"}
+{"id": "204a5eb2cd28bcfdf3be", "en": "Cost", "zh-CN": "消耗", "source": "manual"}
+{"id": "fde9c5013bf506100d19", "en": "CREATE", "zh-CN": "新建", "source": "main-sch.txt:609"}
+{"id": "4759498ac2a719c619e2", "en": "Create", "zh-CN": "新建", "source": "main-sch.txt:609"}
+{"id": "fa8847b0c33183273f59", "en": "create", "zh-CN": "新建", "source": "main-sch.txt:609"}
+{"id": "b1fd37856e0b39344bf1", "en": "Create a new Workshop item or update an old", "zh-CN": "新建或更新已有物品", "source": "main-sch.txt:606"}
+{"id": "6061182f9dfbb677c293", "en": "CREATE NEW", "zh-CN": "新建地图", "source": "main-sch.txt:407"}
+{"id": "b97f2dcbf9579563ce12", "en": "Crouch", "zh-CN": "半蹲", "source": "main-sch.txt:869"}
+{"id": "39d6238be69e2a415a83", "en": "crouch", "zh-CN": "半蹲", "source": "main-sch.txt:869"}
+{"id": "06853b897b4d81d6503b", "en": "Crouch\n", "zh-CN": "半蹲", "source": "main-sch.txt:869"}
+{"id": "416e6c4c733798ff9e00", "en": "Crunching numbers...", "zh-CN": "使用随机种子生成中...", "source": "main-sch.txt:422"}
+{"id": "7cedd59e95b0c38d04d1", "en": "Cur FPS", "zh-CN": "当前帧率", "source": "manual"}
+{"id": "351f1a5814e5136837ac", "en": "Current tab header", "zh-CN": "当前标签页标题", "source": "manual"}
+{"id": "dfd4f802b385e0f65999", "en": "CUTSCENE MISSING!!!\n(Don't worry, it just hasn't been added yet!)", "zh-CN": "信号丢失!!!\n(别担心, 只是这部分还没做好!)", "source": "main_extra-sch.txt:144"}
+{"id": "b9b5b5d0625c22ec01ec", "en": "DAGGER", "zh-CN": "Dagger 火箭筒", "source": "main-sch.txt:1025"}
+{"id": "60fc6de807ac64ad68ee", "en": "Day Fog Color", "zh-CN": "白天雾色", "source": "main-sch.txt:550"}
+{"id": "2aa889f34b9c34326b93", "en": "Day Fog Density", "zh-CN": "白天雾密度", "source": "main-sch.txt:552"}
+{"id": "9b5052543f6d01fd008d", "en": "Day Ground Color", "zh-CN": "白天地面色调", "source": "main-sch.txt:574"}
+{"id": "4bef283abec7e90e3aab", "en": "Day Light Above\n", "zh-CN": "白天高光", "source": "main-sch.txt:544"}
+{"id": "87ec41d3494dc826e219", "en": "Day Light Below", "zh-CN": "白天底光", "source": "main-sch.txt:548"}
+{"id": "5a008da09e989b295bec", "en": "Day Light Side", "zh-CN": "白天侧光", "source": "main-sch.txt:546"}
+{"id": "90d3f07fb9dd434d478a", "en": "Day Sky Exposure", "zh-CN": "白天天空通透率", "source": "main-sch.txt:569"}
+{"id": "f6365fe3a6f2b822ecfa", "en": "Day Sky Thickness", "zh-CN": "白天天空厚重度", "source": "main-sch.txt:567"}
+{"id": "194ddcef6f8934f85d57", "en": "Day Sky Tint", "zh-CN": "白天天空色调", "source": "main-sch.txt:573"}
+{"id": "aac470ea5a5f61908d90", "en": "Debug menu", "zh-CN": "调试菜单", "source": "manual"}
+{"id": "7d79580b7669b1470d86", "en": "Decorator", "zh-CN": "主菜单预览背景风格", "source": "main-sch.txt:525"}
+{"id": "21b111cbfe6e8fca2d18", "en": "Default", "zh-CN": "原版", "source": "main-sch.txt:257"}
+{"id": "89dbf71048801678ca4a", "en": "DEFAULT", "zh-CN": "原版", "source": "main-sch.txt:177"}
+{"id": "f81f02ebfca20b5fb401", "en": "DEFAULT (MODIFIED)", "zh-CN": "默认（已修改）", "source": "manual"}
+{"id": "2a041322d67570118010", "en": "Default teams cannot be linked to game config\n\nEdit team to create link\r", "zh-CN": "默认队伍无法关联到游戏配置\n\n编辑队伍以建立关联", "source": "manual"}
+{"id": "054dda0f8dd7ba69b2b0", "en": "DEFEAT", "zh-CN": "战败", "source": "main-sch.txt:382"}
+{"id": "b2540a5d8e62bcb5ed18", "en": "DEFEND POINT", "zh-CN": "防卫据点", "source": "main-sch.txt:377"}
+{"id": "65daeb378bdec35d9022", "en": "DELETE", "zh-CN": "删除", "source": "main-sch.txt:479"}
+{"id": "0cd291828b7dc19591a1", "en": "DEPLOY", "zh-CN": "部署", "source": "main-sch.txt:359"}
+{"id": "a3406f5013d9423009a9", "en": "DEPLOYABLE VEHICLES", "zh-CN": "可部署载具", "source": "main-sch.txt:793"}
+{"id": "feb892b2eb3172760d38", "en": "DEPLOYMENT", "zh-CN": "出生地点", "source": "main-sch.txt:358"}
+{"id": "8e5b5f0bdd9aca6bc424", "en": "Describe any changes you've made to the level...", "zh-CN": "描述你的修改...", "source": "main-sch.txt:617"}
+{"id": "beb98def5436556c29be", "en": "Describe what makes this level unique...", "zh-CN": "描述为什么这个地图如此特别...", "source": "main-sch.txt:615"}
+{"id": "e16dbd5709ed36668177", "en": "Describe your level (blank fields are not updated)", "zh-CN": "描述你的地图 (留空处不会更新)", "source": "main-sch.txt:612"}
+{"id": "9cc358405149db607ff8", "en": "DESCRIPTION", "zh-CN": "简介", "source": "main-sch.txt:614"}
+{"id": "526e0087cc3f254d9f86", "en": "Description", "zh-CN": "简介", "source": "main-sch.txt:614"}
+{"id": "c14fcd326922da88c1bf", "en": "desert hill", "zh-CN": "Desert Hill荒漠", "source": "main-sch.txt:102"}
+{"id": "fb5f27d5457c46410228", "en": "Detail", "zh-CN": "细节", "source": "main-sch.txt:639"}
+{"id": "6c696c6b96548e407af8", "en": "DETECTIVE BADGE", "zh-CN": "侦探徽章", "source": "manual"}
+{"id": "be44133ed57f9e44f829", "en": "Difficulty", "zh-CN": "游戏难度", "source": "main-sch.txt:821"}
+{"id": "c8f84c3c5378b920b0ec", "en": "Directory", "zh-CN": "目录", "source": "ravenm-sch.txt:17"}
+{"id": "c42d5c495a677b56d4d7", "en": "Directory ", "zh-CN": "目录", "source": "ravenm-sch.txt:17"}
+{"id": "0fb87bd2b75d233cc2e4", "en": "DISABLE", "zh-CN": "禁用此模组", "source": "main-sch.txt:33"}
+{"id": "b7e3e4aa4257b9a11a82", "en": "Disable", "zh-CN": "禁用此模组", "source": "main-sch.txt:33"}
+{"id": "0c7ef33e451eadb5c230", "en": "DISABLED", "zh-CN": "已禁用", "source": "main-sch.txt:34"}
+{"id": "17eb3c0168d0d7b21ede", "en": "disabled", "zh-CN": "已禁用", "source": "main-sch.txt:34"}
+{"id": "cfbe65dd5b7161d041ab", "en": "DISABLED ", "zh-CN": "已禁用", "source": "main-sch.txt:34"}
+{"id": "18d67c992b71ce69eb92", "en": "Display Name", "zh-CN": "显示名称", "source": "main-sch.txt:507"}
+{"id": "3d3c4a8117c978e4de40", "en": "Do the thing", "zh-CN": "开始行动", "source": "manual"}
+{"id": "ef62f88903cc48cb104d", "en": "Domination", "zh-CN": "DOMINATION兵力对抗模式", "source": "main-sch.txt:123"}
+{"id": "0ebfcdd92172f5edf1b0", "en": "domination", "zh-CN": "DOMINATION兵力对抗模式", "source": "main-sch.txt:123"}
+{"id": "c11ef2d5e399400c1107", "en": "DOMINATION", "zh-CN": "DOMINATION兵力对抗模式", "source": "main-sch.txt:123"}
+{"id": "11a6767d5674c7e45f7e", "en": "Done", "zh-CN": "完成", "source": "main-sch.txt:334"}
+{"id": "e7b78a328dc7fddb6868", "en": "Draw Distance", "zh-CN": "渲染范围", "source": "main-sch.txt:963"}
+{"id": "e1b09c3161ed07c67a09", "en": "dustbowl", "zh-CN": "Dustbowl沙漠基地", "source": "main-sch.txt:105"}
+{"id": "6d0edcb3e21f08cc46f9", "en": "Dustbowl", "zh-CN": "Dustbowl沙漠基地", "source": "main-sch.txt:105"}
+{"id": "d44f1e6c2b9b03caca66", "en": "EAGLE", "zh-CN": "EAGLE", "source": "main-sch.txt:313"}
+{"id": "9bebadf8653f1e2895c2", "en": "Eagle", "zh-CN": "雄鹰", "source": "manual"}
+{"id": "da5206be13e95f8c43ee", "en": "EAGLE Win\n", "zh-CN": "雄鹰获胜\n", "source": "manual"}
+{"id": "99c9eba52880e9d2d742", "en": "EARLY ACCESS BUILD", "zh-CN": "抢先体验版本", "source": "manual"}
+{"id": "d6915875decb6e43dbf1", "en": "Easy", "zh-CN": "简单", "source": "main-sch.txt:822"}
+{"id": "27e88b861fa91ee1c64b", "en": "EASY", "zh-CN": "简单", "source": "main-sch.txt:822"}
+{"id": "18a0c098c7fb0098093f", "en": "EDIT", "zh-CN": "编辑", "source": "main-sch.txt:750"}
+{"id": "464c4ffd019e1e9691dc", "en": "Edit", "zh-CN": "编辑", "source": "main-sch.txt:750"}
+{"id": "c683d8439dd0953fb447", "en": "EDIT ", "zh-CN": "编辑", "source": "main-sch.txt:750"}
+{"id": "3389c3782a18fb829d5d", "en": "EDIT EAGLE", "zh-CN": "编辑 EAGLE队伍", "source": "main-sch.txt:151"}
+{"id": "3efdee70c5eeb1cd7dee", "en": "EDIT EAGLE TEAM\n", "zh-CN": "编辑雄鹰队\n", "source": "manual"}
+{"id": "b8f438a4ac70d36e00ad", "en": "EDIT RAVEN", "zh-CN": "编辑 RAVEN队伍", "source": "main-sch.txt:152"}
+{"id": "7a05586c48339339bb3b", "en": "EDIT RAVEN TEAM\n", "zh-CN": "编辑渡鸦队\n", "source": "manual"}
+{"id": "5ea6db414726db360900", "en": "Edit Soldiers", "zh-CN": "编辑士兵", "source": "manual"}
+{"id": "ba2cbd4d2d0c0575480e", "en": "EDITOR", "zh-CN": "编辑器", "source": "manual"}
+{"id": "6762541ba5f00f002d16", "en": "Enable Custom Build In Mutators", "zh-CN": "启用内建Mutators", "source": "ravenm-sch.txt:19"}
+{"id": "1bb8c1f6d67552d7905e", "en": "Enable Dev Mode", "zh-CN": "开发模式", "source": "ravenm-sch.txt:21"}
+{"id": "616f73fbace961415d3c", "en": "ENABLED", "zh-CN": "已启用项目", "source": "main-sch.txt:205"}
+{"id": "8a03e75d7bca6c9990aa", "en": "END GAME", "zh-CN": "结束游戏", "source": "manual"}
+{"id": "bb24fb52090792931bd0", "en": "END TURN", "zh-CN": "结束回合", "source": "main_extra-sch.txt:154"}
+{"id": "a3bdcb4f7245879b1768", "en": "Endless Instant Action", "zh-CN": "游戏胜利时不自动结束", "source": "main-sch.txt:853"}
+{"id": "1691c52d7ded8b6f0a25", "en": "Enemy Man, 200 meters, front!", "zh-CN": "正前方 200 米，发现敌方步兵！", "source": "manual"}
+{"id": "a000901ae68df98fe832", "en": "Enemy patrol has been neutralized!", "zh-CN": "巡逻队已歼灭!", "source": "main_extra-sch.txt:65"}
+{"id": "72b14f94edc09e7d490a", "en": "Enemy patrol is no more.", "zh-CN": "巡逻队已歼灭!", "source": "main_extra-sch.txt:66"}
+{"id": "e465e35606c71c7a772a", "en": "Enter a memorable name for this level...", "zh-CN": "输入一个令人难忘的名字...", "source": "main-sch.txt:613"}
+{"id": "a753883f3c2d7ae66c2d", "en": "Enter number...", "zh-CN": "输入数字……", "source": "manual"}
+{"id": "a462b8c590652563cb55", "en": "Enter text...", "zh-CN": "输入文件名...", "source": "main-sch.txt:429"}
+{"id": "0d9c1e353f5ce87bdb77", "en": "ENTER VEHICLE", "zh-CN": "进入载具", "source": "manual"}
+{"id": "9c1bc9516ab0e7ce02b8", "en": "EQUIPMENT", "zh-CN": "装备", "source": "main-sch.txt:993"}
+{"id": "fe082e80fd2154f2ed58", "en": "EQUIPMENT DROP", "zh-CN": "投放装备", "source": "main-sch.txt:780"}
+{"id": "d98ee0e5f9399db93810", "en": "ERROR", "zh-CN": "错误", "source": "main-sch.txt:433"}
+{"id": "54a0e8c17ebb21a11f8a", "en": "Error", "zh-CN": "错误", "source": "main-sch.txt:433"}
+{"id": "ca00fccfb408989eddc4", "en": "error", "zh-CN": "错误", "source": "main-sch.txt:433"}
+{"id": "1374b921906e87118f22", "en": "ERROR LOADING CONTENT", "zh-CN": "内容加载失败", "source": "manual"}
+{"id": "a3d946214dc7faa6da67", "en": "Excellent work <team=teamf>!", "zh-CN": "干得漂亮，<team=teamf>！", "source": "manual"}
+{"id": "de9b78f121d6d6b1a335", "en": "Excellent work <team=teamf>, stand by for exfil!", "zh-CN": "干得漂亮，<team=teamf>，待命撤离！", "source": "manual"}
+{"id": "c374803d20973d5a9b49", "en": "Exfiltrate", "zh-CN": "撤离战区", "source": "main_extra-sch.txt:82"}
+{"id": "3a0931580d18a6e0308c", "en": "EXIT", "zh-CN": "返回主菜单", "source": "main-sch.txt:408"}
+{"id": "d9b942dbac272cfafbed", "en": "EXIT GAME", "zh-CN": "退出游戏", "source": "manual"}
+{"id": "cd08f3d4de1fbcaab597", "en": "EXIT TO MENU", "zh-CN": "返回主菜单", "source": "manual"}
+{"id": "5dbe02b222d1d278418d", "en": "Explosive planted, get clear!", "zh-CN": "炸弹已经部署,快离开!", "source": "main_extra-sch.txt:29"}
+{"id": "0dfe76e6578feacef7f6", "en": "EYES", "zh-CN": "鹰眼", "source": "main_extra-sch.txt:12"}
+{"id": "aab47d02a6a6c591cc48", "en": "Eyes on enemy patrol heading your way.", "zh-CN": "注意朝你们走来的巡逻队. .", "source": "main_extra-sch.txt:38"}
+{"id": "182aa5ee0c44a153b708", "en": "Eyes on targets, {0}.", "zh-CN": "{0} 的目标已进入视野。", "source": "manual"}
+{"id": "c03aa34b8a98e45f9b77", "en": "Eyes open, a nearby {0} is patrolling the area.", "zh-CN": "注意，一辆 {0} 正在附近巡逻。", "source": "manual"}
+{"id": "9e8620507f2a64617d41", "en": "EYES, do you read?", "zh-CN": "鹰眼，你听到了吗?", "source": "main_extra-sch.txt:18"}
+{"id": "8e22973456ac3eb573a5", "en": "Face off on the battlefield", "zh-CN": "在战场上正面交锋", "source": "manual"}
+{"id": "7ef7a92e55a79eba7fe9", "en": "Fastest", "zh-CN": "最流畅", "source": "main-sch.txt:946"}
+{"id": "163568cc815b8d8536be", "en": "Field Label", "zh-CN": "字段标签", "source": "manual"}
+{"id": "4c20ae062f9a4c32a64a", "en": "Field Of View", "zh-CN": "FOV视角广度", "source": "main-sch.txt:841"}
+{"id": "1e367f240be1b68c21cf", "en": "FIGHT", "zh-CN": "出战", "source": "manual"}
+{"id": "0a56276488cf282ed6e7", "en": "FILE NAME", "zh-CN": "文件名", "source": "main-sch.txt:158"}
+{"id": "3efed3de9d4b5170f223", "en": "File name", "zh-CN": "文件名", "source": "main-sch.txt:428"}
+{"id": "638e249f4a15ebb84957", "en": "Filter", "zh-CN": "筛选", "source": "main-sch.txt:185"}
+{"id": "faeb1c882207b9be73af", "en": "FILTER", "zh-CN": "筛选", "source": "main-sch.txt:185"}
+{"id": "dfc51bda57bcd08a3c32", "en": "Filter by author", "zh-CN": "按Mod作者筛选", "source": "main-sch.txt:239"}
+{"id": "0326345090ef47641852", "en": "Filter by creator", "zh-CN": "按作者筛选", "source": "manual"}
+{"id": "a5cf37fa8e582935438e", "en": "Filter by mod", "zh-CN": "按Mod包筛选", "source": "main-sch.txt:240"}
+{"id": "17c56f8a69a61717ece9", "en": "Filter by Mod", "zh-CN": "按Mod包筛选", "source": "main-sch.txt:240"}
+{"id": "24242b57dec98be6037b", "en": "Find more mods here!", "zh-CN": "在这里找到更多模组！", "source": "main-sch.txt:29"}
+{"id": "747a2115464e8ff82b03", "en": "Finding Map", "zh-CN": "检索地图...", "source": "main-sch.txt:341"}
+{"id": "dc9f28b12dd1818ee42f", "en": "fire", "zh-CN": "开火", "source": "main-sch.txt:879"}
+{"id": "c141faa80e43a11909f5", "en": "Fire", "zh-CN": "开火", "source": "main-sch.txt:879"}
+{"id": "8d4eb6f66c09fa9cd725", "en": "Fire\n", "zh-CN": "开火", "source": "main-sch.txt:879"}
+{"id": "d6d69faee58c169e8a6d", "en": "Fire Mode", "zh-CN": "切换开火模式(副武器)", "source": "main-sch.txt:894"}
+{"id": "6a1e963371a64b32aff3", "en": "FLAG", "zh-CN": "旗帜", "source": "manual"}
+{"id": "aaa86fd2243ac94c2009", "en": "FLARE RDY", "zh-CN": "干扰弹 就绪", "source": "main-sch.txt:396"}
+{"id": "32de9140e6c13303977d", "en": "FLARE WAIT", "zh-CN": "热诱饵冷却中", "source": "manual"}
+{"id": "7a5bf745bdf306ef8c2b", "en": "FLATTEN", "zh-CN": "削低", "source": "main-sch.txt:745"}
+{"id": "1bed1f0009eb38e8ce01", "en": "FOOTER", "zh-CN": "页脚", "source": "manual"}
+{"id": "56b464e139382f18ac73", "en": "FORCES LOST", "zh-CN": "损失兵力", "source": "main-sch.txt:797"}
+{"id": "5608c2a19433a83e78e4", "en": "FOV", "zh-CN": "视角范围FOV", "source": "main-sch.txt:494"}
+{"id": "4233cece34fcf68206a7", "en": "FRAG", "zh-CN": "手雷", "source": "main-sch.txt:1035"}
+{"id": "f024d23702d28653d933", "en": "Full Screen", "zh-CN": "窗口全屏", "source": "main-sch.txt:953"}
+{"id": "1fd5f5a768d30b9b6651", "en": "GAME", "zh-CN": "游戏", "source": "main-sch.txt:812"}
+{"id": "85701d525cf2801e58f9", "en": "GAME\n", "zh-CN": "游戏", "source": "main-sch.txt:812"}
+{"id": "5ea7b964a0091f8a8ad2", "en": "Game config ", "zh-CN": "游戏配置 ", "source": "manual"}
+{"id": "d48ced34f0de995045ab", "en": "GAME CONFIGURATION", "zh-CN": "游戏配置", "source": "main-sch.txt:82"}
+{"id": "ca94f0fb02a661d2a56f", "en": "GAME LENGTH", "zh-CN": "游戏长度", "source": "main-sch.txt:79"}
+{"id": "503a5e93fbab4158ea1a", "en": "GAME MODE", "zh-CN": "游戏模式", "source": "main-sch.txt:77"}
+{"id": "2813534d4c483a66072f", "en": "GAME MODES", "zh-CN": "游戏模式", "source": "main-sch.txt:89"}
+{"id": "3609625f8c8a7ee9b617", "en": "GAME OBJECTS", "zh-CN": "游戏对象", "source": "manual"}
+{"id": "b63731899a8267812cdb", "en": "Gamestate", "zh-CN": "游戏状态", "source": "manual"}
+{"id": "c4e66160b49d2d900cee", "en": "GEAR", "zh-CN": "挡位", "source": "main-sch.txt:394"}
+{"id": "d6eaec65e74285ce669c", "en": "Gear", "zh-CN": "挡位", "source": "main-sch.txt:394"}
+{"id": "623a834206a2f5bb16bf", "en": "Gear 1", "zh-CN": "装备栏 1", "source": "manual"}
+{"id": "4dcd4ccbbbc46ba25f32", "en": "Gear 2", "zh-CN": "装备栏 2", "source": "manual"}
+{"id": "e694637f57753d31999a", "en": "Gear 3", "zh-CN": "装备栏 3", "source": "manual"}
+{"id": "6baa5a83bea166196257", "en": "GEARS", "zh-CN": "装备", "source": "manual"}
+{"id": "2add6740a30807c0207e", "en": "General.BuildInMutators", "zh-CN": "内建Mutators", "source": "ravenm-sch.txt:15"}
+{"id": "98640b07f531ae1a3c8c", "en": "General.Toggles", "zh-CN": "选项", "source": "ravenm-sch.txt:18"}
+{"id": "1cd35aa5fd5b53e1d8a4", "en": "GENERATE", "zh-CN": "生成", "source": "main-sch.txt:420"}
+{"id": "e8bb7cb20c78265b96a4", "en": "Generate ", "zh-CN": "生成", "source": "main-sch.txt:420"}
+{"id": "cb3b087fe07e4739a121", "en": "GENERATE MAP", "zh-CN": "创建地图", "source": "main-sch.txt:411"}
+{"id": "0d7bc23b1d8fb21c11bb", "en": "GENERATING MAP", "zh-CN": "生成地图", "source": "main-sch.txt:421"}
+{"id": "b06a331a39d48bc64288", "en": "GENERATING NAV-MESH", "zh-CN": "扫描并构建寻路NAV-MESH", "source": "main-sch.txt:472"}
+{"id": "bca5fa9ae09523b369fc", "en": "Get out of there it's gonna blow!", "zh-CN": "快离开，要爆炸了!", "source": "main_extra-sch.txt:31"}
+{"id": "7938b84a70034b0968ae", "en": "Get ready for some fireworks!", "zh-CN": "准备放烟花吧！", "source": "main_extra-sch.txt:30"}
+{"id": "9293c40d98442412e5c7", "en": "Get to cover, you've got an incoming enemy patrol.", "zh-CN": "快找掩护，巡逻队来了.", "source": "main_extra-sch.txt:41"}
+{"id": "4dfca717e72b12d8d413", "en": "Give Level Bonus", "zh-CN": "发放关卡奖励", "source": "manual"}
+{"id": "dee3de496fe53c5e5dc0", "en": "Give money 100", "zh-CN": "增加 100 金币", "source": "manual"}
+{"id": "9149a4a2c2c78eacd782", "en": "glacier", "zh-CN": "Glacier冰川", "source": "main-sch.txt:101"}
+{"id": "e7440dd384f12056f486", "en": "GLOBAL", "zh-CN": "全局", "source": "manual"}
+{"id": "2b64b679c75526f1fa08", "en": "GO TO", "zh-CN": "前往", "source": "main-sch.txt:371"}
+{"id": "ac4485f5bf89b7cf84b5", "en": "Good luck team!", "zh-CN": "祝任务顺利!", "source": "main_extra-sch.txt:22"}
+{"id": "84573c57ccfd9f917927", "en": "Grass", "zh-CN": "草原", "source": "main-sch.txt:513"}
+{"id": "791dc01236161bfdd7c5", "en": "GREASER", "zh-CN": "Greaser M3式冲锋枪", "source": "main-sch.txt:997"}
+{"id": "36ef53ee9f548b8dfd0e", "en": "Great job, keep it up!", "zh-CN": "干得漂亮，继续保持!", "source": "main_extra-sch.txt:47"}
+{"id": "97ccdfc0e7170d31137e", "en": "Great!\nEYES will be relaying enemy movement.", "zh-CN": "很好!\n鹰眼将传递敌人的动向给你们.", "source": "main_extra-sch.txt:20"}
+{"id": "d486dfbd5fb578340bcc", "en": "Green", "zh-CN": "绿色", "source": "manual"}
+{"id": "9987f2e1cff2cc950884", "en": "GRENADES", "zh-CN": "手榴弹", "source": "main-sch.txt:991"}
+{"id": "151bf493947164c723a9", "en": "Ground", "zh-CN": "地面", "source": "manual"}
+{"id": "7e89f666fea2b0f75ea5", "en": "Ground Vehicles", "zh-CN": "地面载具", "source": "manual"}
+{"id": "b79129be52b4bb69774e", "en": "H-SPD", "zh-CN": "水平速度", "source": "main-sch.txt:398"}
+{"id": "fe431394fe8a3cb7ee05", "en": "HANDGUNS", "zh-CN": "手枪", "source": "main-sch.txt:988"}
+{"id": "0e24076baf990d55aa15", "en": "HARD", "zh-CN": "困难", "source": "main-sch.txt:823"}
+{"id": "86423f4e9e911f965e2b", "en": "Haunted", "zh-CN": "HAUNTED亡灵模式", "source": "main-sch.txt:120"}
+{"id": "940d7b58d1a93a3ac44a", "en": "haunted", "zh-CN": "HAUNTED亡灵模式", "source": "main-sch.txt:120"}
+{"id": "61cb7bc5f6735d5a7463", "en": "HAUNTED", "zh-CN": "HAUNTED亡灵模式", "source": "main-sch.txt:120"}
+{"id": "bff476660bf1d5daa91a", "en": "HE SHELL", "zh-CN": "高爆弹", "source": "manual"}
+{"id": "f7e99605443cbff450a3", "en": "HEADER", "zh-CN": "页眉", "source": "manual"}
+{"id": "373b4fa7256d662cbb2e", "en": "Heads up, that flare attracted multiple patrols!", "zh-CN": "注意，信号弹吸引了多支巡逻队!", "source": "main_extra-sch.txt:40"}
+{"id": "77185ae172fa20f4c6cd", "en": "Heads up, you have an incoming {0}.", "zh-CN": "当心，{0} 正在接近。", "source": "manual"}
+{"id": "000fd4015b902ed54bec", "en": "HEAT SHELL", "zh-CN": "破甲弹", "source": "manual"}
+{"id": "bfe2eca401797325bc26", "en": "Height", "zh-CN": "高度", "source": "main-sch.txt:735"}
+{"id": "39e0f5efdc39ec109928", "en": "height", "zh-CN": "高度", "source": "main-sch.txt:735"}
+{"id": "de0619ebe65467358a9e", "en": "Heli Auto Hover", "zh-CN": "直升机自动悬停", "source": "main-sch.txt:915"}
+{"id": "b715fb641f5e5254c48d", "en": "Heli Pitch Forward/Back", "zh-CN": "直升机水平 前进 / 后退", "source": "main-sch.txt:912"}
+{"id": "29488a44b682bb0d9a6a", "en": "Heli Roll Left/Right", "zh-CN": "直升机 左 / 右翻滚", "source": "main-sch.txt:914"}
+{"id": "7732fdc959d2232e8fb2", "en": "Heli Sensitivity", "zh-CN": "直升机操作灵敏度", "source": "main-sch.txt:910"}
+{"id": "9c7609f5798c6c44c5f6", "en": "Heli Throttle Up/Down", "zh-CN": "直升机油门 上升 / 下降", "source": "main-sch.txt:911"}
+{"id": "8fbb2fa32ffdf70e67e6", "en": "Heli Turn Left/Right", "zh-CN": "直升机 左 / 右转", "source": "main-sch.txt:913"}
+{"id": "787ec76dcafd20c1908e", "en": "HELLO WORLD", "zh-CN": "你好，世界", "source": "manual"}
+{"id": "37a6760fa43caf5b1ea0", "en": "HELP", "zh-CN": "帮助", "source": "main-sch.txt:459"}
+{"id": "106a5842fc5fce6f6631", "en": "help", "zh-CN": "帮助", "source": "main-sch.txt:459"}
+{"id": "4d4a964e0320d8e1d1da", "en": "HEX", "zh-CN": "HEX值", "source": "main-sch.txt:556"}
+{"id": "5af458ad3ee9a1f34e62", "en": "HIERARCHY", "zh-CN": "场景层级", "source": "main-sch.txt:477"}
+{"id": "ebfcf406cf8f936fe2ab", "en": "High Dynamic Range\n", "zh-CN": "高动态范围", "source": "main-sch.txt:955"}
+{"id": "0dde914b02649818531e", "en": "Hitmarkers", "zh-CN": "命中指示", "source": "main-sch.txt:846"}
+{"id": "2aa1dc1e00a3e89b2b30", "en": "HMG", "zh-CN": "HMG 机枪", "source": "main-sch.txt:1003"}
+{"id": "22e3a85199826b68e26f", "en": "Hold Button + Scroll to change sight", "zh-CN": "瞄具切换键+鼠标滚轮 来切换瞄具", "source": "main-sch.txt:898"}
+{"id": "4a823118b9ba8baa2f47", "en": "Host", "zh-CN": "创建房间", "source": "ravenm-sch.txt:34"}
+{"id": "5113c276c278b50226b8", "en": "HQ copies all.", "zh-CN": "总部已全部收到。", "source": "manual"}
+{"id": "6112219f8825c4468c9c", "en": "HQ, <team=teamf> is on board. Leaving the danger zone now!", "zh-CN": "总部，<team=teamf> 已登机。正在撤离危险区域！", "source": "manual"}
+{"id": "ec96f4cfd28c381277b7", "en": "HYDRA", "zh-CN": "Hydra 九头蛇制导导弹", "source": "main-sch.txt:1028"}
+{"id": "2020f02e3bb789b028ae", "en": "I see enemy soldier leaving {0}, they are looking for you.", "zh-CN": "我看到敌军正离开 {0}，他们在找你们。", "source": "manual"}
+{"id": "e215d2848e3eb37804bf", "en": "I see targets at {0}.", "zh-CN": "我在 {0} 看到了目标。", "source": "manual"}
+{"id": "9953dc57bdce0ddd6c3c", "en": "I'm in position with eyes on <team=teamf>.", "zh-CN": "我已就位，看得到 <team=teamf>。", "source": "manual"}
+{"id": "66a6ef4a85ae846c841f", "en": "I'm seeing an inbound {0}. Better stay out of it's search area!", "zh-CN": "我看到 {0} 正在接近。避开它的搜索范围！", "source": "manual"}
+{"id": "4137fd3a5d2367d81786", "en": "I've got movement over at {0}.", "zh-CN": "{0} 那边有动静。", "source": "manual"}
+{"id": "2c5a133def82a7c87e76", "en": "INCOMING\nTRANSMISSION\nFROM HQ", "zh-CN": "收到\n总部\n通讯", "source": "manual"}
+{"id": "15a96ed030b0dd26e6cc", "en": "Incoming {0}, looks like it's heading for that flare!", "zh-CN": "{0} 正在接近，看来它是冲着那枚信号弹来的！", "source": "manual"}
+{"id": "f4262548cb993257ce84", "en": "INPUT", "zh-CN": "操作", "source": "main-sch.txt:814"}
+{"id": "36ecb4f8669133ce744c", "en": "Input", "zh-CN": "操作", "source": "main-sch.txt:814"}
+{"id": "c96c6d5be8d08a12e7b5", "en": "input", "zh-CN": "操作", "source": "main-sch.txt:814"}
+{"id": "972de0acb73e9d39cb09", "en": "INSTANT ACTION", "zh-CN": "即时战斗模式", "source": "main-sch.txt:38"}
+{"id": "e4b76c9bde3aac4a01ca", "en": "INSTANT ACTION INFO", "zh-CN": "即时行动模式信息", "source": "main-sch.txt:506"}
+{"id": "a6d01dcff3bfd333edf9", "en": "Intensity", "zh-CN": "色彩浓烈程度", "source": "main-sch.txt:555"}
+{"id": "d0854ad1c7e25944fb52", "en": "intensity", "zh-CN": "色彩浓烈程度", "source": "main-sch.txt:555"}
+{"id": "633c26ccc5b4eb6e8bb9", "en": "ISLAND", "zh-CN": "Island海岛", "source": "main-sch.txt:98"}
+{"id": "28cd2c5c15d13978a6bc", "en": "island", "zh-CN": "Island海岛", "source": "main-sch.txt:98"}
+{"id": "2906cbb349c996b20b33", "en": "ISSUE ORDER", "zh-CN": "下达命令", "source": "manual"}
+{"id": "b21386eef7763c66e052", "en": "It's really cool!", "zh-CN": "真的很好玩！", "source": "manual"}
+{"id": "7379cb2cb0d3195d50ca", "en": "ITEM NAME", "zh-CN": "物品名称", "source": "manual"}
+{"id": "fd30fe681b4b2d9e55f8", "en": "Join", "zh-CN": "加入房间", "source": "ravenm-sch.txt:35"}
+{"id": "b6d258541a7c7ec5b6c6", "en": "Joystick Deadzone", "zh-CN": "手柄操作死区", "source": "main-sch.txt:864"}
+{"id": "9ee0ca3e24d60ea0b6a3", "en": "Jump", "zh-CN": "跳跃", "source": "main-sch.txt:868"}
+{"id": "6bdaf554e42029bd0dbe", "en": "jump", "zh-CN": "跳跃", "source": "main-sch.txt:868"}
+{"id": "1cbb67c2d67639015958", "en": "Keep it up, <team=teamf>!", "zh-CN": "继续加油，<team=teamf>！", "source": "manual"}
+{"id": "1d6f099964722a57e6c4", "en": "Keep your heads down!", "zh-CN": "保持警惕!", "source": "main_extra-sch.txt:42"}
+{"id": "65e4e3e6699b5cb62460", "en": "KEYCARD", "zh-CN": "门禁卡", "source": "manual"}
+{"id": "37ca3cfb5d8522c2e1ab", "en": "Kick", "zh-CN": "踢", "source": "main-sch.txt:872"}
+{"id": "0db10f2c2f332cd27cf1", "en": "kick", "zh-CN": "踢", "source": "main-sch.txt:872"}
+{"id": "1eaa62770955a580fd54", "en": "Kill Indicators", "zh-CN": "击杀指示", "source": "main-sch.txt:847"}
+{"id": "e74992171b299acae792", "en": "KILLED <color=red>STEEL</color>", "zh-CN": "击杀了 <color=red>STEEL</color>", "source": "manual"}
+{"id": "a17821949e5c86661f50", "en": "KILLED BY STEEL\t", "zh-CN": "被 STEEL 击杀", "source": "manual"}
+{"id": "b3e7c95c753bf71ab65e", "en": "KILLS", "zh-CN": "击杀", "source": "manual"}
+{"id": "292997c74ed4aabecb5f", "en": "KILLS x", "zh-CN": "击杀 x", "source": "manual"}
+{"id": "8f9760d9befd19e350a6", "en": "KILLS x0", "zh-CN": "击杀 x0", "source": "manual"}
+{"id": "7cc2f91976f97b820d68", "en": "KILLS x22", "zh-CN": "击杀 x22", "source": "manual"}
+{"id": "df0663641d3ef583bb62", "en": "Ladder", "zh-CN": "梯子", "source": "main-sch.txt:659"}
+{"id": "b6baff9358ddd8f760a5", "en": "Land", "zh-CN": "陆路可通", "source": "main-sch.txt:486"}
+{"id": "27cf72e0cf1af013e24c", "en": "LANTERN", "zh-CN": "提灯", "source": "manual"}
+{"id": "4f7ccb5f68b2ed962c9c", "en": "LARGE", "zh-CN": "巨大", "source": "main-sch.txt:415"}
+{"id": "7a5cca9cf4ee70b33e59", "en": "Lay low, you've got an incoming patrol.", "zh-CN": "低调，巡逻队临近.", "source": "main_extra-sch.txt:37"}
+{"id": "0bcd66e677f4ee728854", "en": "Layers", "zh-CN": "地形贴图层级", "source": "main-sch.txt:749"}
+{"id": "3ac1a3eea4deb92f3d8c", "en": "Lean Left/Right", "zh-CN": "左/右侧头", "source": "main-sch.txt:867"}
+{"id": "b738c3d44048e4a5e52b", "en": "LEFT/RIGHT", "zh-CN": "左／右", "source": "manual"}
+{"id": "ee2df11075412be5b41f", "en": "Let's make sure there are not problems with this level", "zh-CN": "检查地图是否满足可游玩要求", "source": "main-sch.txt:600"}
+{"id": "1709305c9fa966d14f56", "en": "Level", "zh-CN": "补给箱&水", "source": "main-sch.txt:642"}
+{"id": "7509bf89c56e3eb647b4", "en": "LEVEL DETAILS", "zh-CN": "地图配置", "source": "main-sch.txt:442"}
+{"id": "b1b34db9b9210137c703", "en": "LEVEL INFO", "zh-CN": "地图信息", "source": "main-sch.txt:511"}
+{"id": "2a233528976235556866", "en": "Level Name", "zh-CN": "关卡名称", "source": "manual"}
+{"id": "dbcd5e7bb7a0f538810d", "en": "Light", "zh-CN": "光", "source": "main-sch.txt:660"}
+{"id": "73294e5f29e8b3dbb0b6", "en": "Link to team configs", "zh-CN": "关联单个对应队伍配置", "source": "main-sch.txt:159"}
+{"id": "1490ad9638e815e51feb", "en": "Linked to game config", "zh-CN": "已关联到游戏配置", "source": "manual"}
+{"id": "8a6bdb6b18da586fe7f2", "en": "Load", "zh-CN": "载入", "source": "main-sch.txt:50"}
+{"id": "d438686e54df812d53df", "en": "LOAD", "zh-CN": "加载", "source": "main-sch.txt:431"}
+{"id": "3f16071207af374993f6", "en": "Load an existing map or create something new!", "zh-CN": "加载已有地图或创建新地图！", "source": "manual"}
+{"id": "30e9cb1581b4196e1368", "en": "LOAD MAP", "zh-CN": "加载地图", "source": "main-sch.txt:406"}
+{"id": "1a1219838e36b52bab6b", "en": "Load Preset", "zh-CN": "加载预设...", "source": "main-sch.txt:857"}
+{"id": "26b251b2d67aebe4c329", "en": "LOAD SAVE", "zh-CN": "读取存档", "source": "manual"}
+{"id": "2ad47199f7d67ba14e7e", "en": "Load Skin", "zh-CN": "只加载皮肤", "source": "main-sch.txt:180"}
+{"id": "2ba105a9fbf1bcde7b92", "en": "Load Vehicles", "zh-CN": "只加载载具", "source": "main-sch.txt:182"}
+{"id": "ad9fc29391fd8bb81684", "en": "Load Weapons", "zh-CN": "只加载武器", "source": "main-sch.txt:181"}
+{"id": "ba0eebf379567c645b1e", "en": "LOADING", "zh-CN": "加载中", "source": "main-sch.txt:333"}
+{"id": "a13ce9f49887d804cdba", "en": "LOADING ", "zh-CN": "加载中", "source": "main-sch.txt:333"}
+{"id": "4cdbe347f40188d0b063", "en": "LOADING CUSTOM CONTENT", "zh-CN": "正在加载模组...", "source": "main-sch.txt:18"}
+{"id": "c09893c83761d0640edd", "en": "LOADING FILE", "zh-CN": "正在加载文件", "source": "manual"}
+{"id": "3b92fb87075043c725b3", "en": "Loading materials", "zh-CN": "加载材质...", "source": "main-sch.txt:337"}
+{"id": "78a7edd0ca6b93ef9e8a", "en": "LOADING MENU...", "zh-CN": "正在加载游戏...", "source": "main-sch.txt:11"}
+{"id": "00f4bc293a233d24b680", "en": "Loading prefabs", "zh-CN": "加载预制件...", "source": "main-sch.txt:339"}
+{"id": "55b7fbb7ac37fde2fb75", "en": "Loading terrain", "zh-CN": "加载地形...", "source": "main-sch.txt:336"}
+{"id": "8e63068f75a9e4cba67f", "en": "Lobby View", "zh-CN": "查看房间", "source": "manual"}
+{"id": "b16e533e262744dcd728", "en": "LONGEST KILLSTREAK x", "zh-CN": "最高连杀 x", "source": "manual"}
+{"id": "1135ae97211ba0dd4eb1", "en": "LONGEST KILLSTREAK x0", "zh-CN": "最高连杀 x0", "source": "manual"}
+{"id": "3fe6513c6f3cbd16401c", "en": "LONGEST KILLSTREAK x16", "zh-CN": "最高连杀 x16", "source": "manual"}
+{"id": "343cc40b7ef963115c1f", "en": "Looking at {0}, got multiple targets.", "zh-CN": "正在观察 {0}，发现多个目标。", "source": "manual"}
+{"id": "975e63ca86da71844a15", "en": "Lose game", "zh-CN": "判负", "source": "manual"}
+{"id": "b81f518f4ca8779faa3d", "en": "Lose Game", "zh-CN": "判负", "source": "manual"}
+{"id": "50bd5278dfde16d8d3d7", "en": "Lose money 100", "zh-CN": "扣除 100 金币", "source": "manual"}
+{"id": "f793de205ead5ac302c4", "en": "Low", "zh-CN": "低", "source": "main-sch.txt:967"}
+{"id": "8c6fb1e9e37a1aea1d30", "en": "lower", "zh-CN": "偏低", "source": "main-sch.txt:690"}
+{"id": "cc4b70417867254b0fe3", "en": "M1 GARRET", "zh-CN": "M-1 Garrett 加兰德步枪", "source": "main-sch.txt:1008"}
+{"id": "95832d038fbf7e6529e6", "en": "MAIN", "zh-CN": "主要", "source": "main-sch.txt:71"}
+{"id": "eb814be3ca3b78c0734c", "en": "Main", "zh-CN": "主要", "source": "main-sch.txt:71"}
+{"id": "cb2a495822a6dd4c079c", "en": "MAIN MENU", "zh-CN": "主菜单", "source": "main-sch.txt:438"}
+{"id": "29a1163420be8d09e51e", "en": "Main Texture", "zh-CN": "主贴图", "source": "main-sch.txt:757"}
+{"id": "81f879eaea93c9798029", "en": "Make public", "zh-CN": "使物品公开", "source": "main-sch.txt:623"}
+{"id": "bcd895f9e13d363362da", "en": "Make sure Steam is running on your computer", "zh-CN": "确保Steam正在运行", "source": "main-sch.txt:602"}
+{"id": "60be9861750facbfad87", "en": "map", "zh-CN": "地图", "source": "main-sch.txt:75"}
+{"id": "d7549f804688966985d6", "en": "MAP DETAILS", "zh-CN": "地图详情", "source": "manual"}
+{"id": "37d66bd6c714b926f8b7", "en": "MAP EDITOR", "zh-CN": "地图编辑器", "source": "main-sch.txt:24"}
+{"id": "485779079a365a2f06f9", "en": "Map icon was saved", "zh-CN": "地图封面已保存", "source": "main-sch.txt:465"}
+{"id": "78d567ffbfd2b0256f31", "en": "MAP NAME", "zh-CN": "地图名称", "source": "manual"}
+{"id": "7c4bc53b169274b19edb", "en": "MAP POOL SELECT", "zh-CN": "选择地图", "source": "main-sch.txt:63"}
+{"id": "5539380ce3cff973683f", "en": "Map Size", "zh-CN": "地图大小", "source": "main-sch.txt:412"}
+{"id": "3cadcc694b8014a8d342", "en": "MAPS", "zh-CN": "地图", "source": "main-sch.txt:252"}
+{"id": "119e66d117ae8f0cfaf4", "en": "Maps", "zh-CN": "地图", "source": "main-sch.txt:252"}
+{"id": "99c6436a707987476740", "en": "MARKSMAN", "zh-CN": "远程武器", "source": "main-sch.txt:985"}
+{"id": "cef2cef1b2c71fe1501c", "en": "marksman rifle\ncommon", "zh-CN": "精确射手步枪\n普通", "source": "manual"}
+{"id": "616cb218a65b982f61fd", "en": "Material", "zh-CN": "材质", "source": "manual"}
+{"id": "b7e7ef749a27d66e7fd2", "en": "MATERIAL PROPERTIES", "zh-CN": "贴图属性", "source": "main-sch.txt:756"}
+{"id": "64b5791a58e5eb9f2a28", "en": "MATERIALS", "zh-CN": "地形材质", "source": "main-sch.txt:458"}
+{"id": "afba1a0ce1c8af744d19", "en": "materials", "zh-CN": "地形材质", "source": "main-sch.txt:458"}
+{"id": "fd111e970ae136673790", "en": "Max Audio Sources", "zh-CN": "音频同时输出数上限", "source": "main-sch.txt:838"}
+{"id": "648e0be9062d7d8cc0c5", "en": "Max FPS", "zh-CN": "最高帧率", "source": "manual"}
+{"id": "368563ee1477bec88abf", "en": "Mean FPS", "zh-CN": "平均帧率", "source": "manual"}
+{"id": "fd5df5db6f6364e441ab", "en": "MEDIC BAG", "zh-CN": "医疗包", "source": "main-sch.txt:1044"}
+{"id": "7c48dd672a68098c3a9d", "en": "MEDIUM", "zh-CN": "中等", "source": "main-sch.txt:414"}
+{"id": "ab530a13e45914982b79", "en": "message", "zh-CN": "消息", "source": "manual"}
+{"id": "02f2313df53edbf1fa08", "en": "Metadata Editor", "zh-CN": "元数据编辑器", "source": "manual"}
+{"id": "851b81b4abab9ae240f0", "en": "MG TURRET", "zh-CN": "固定机枪", "source": "main-sch.txt:229"}
+{"id": "b9eea11aeb0855273553", "en": "Min FPS", "zh-CN": "最低帧率", "source": "manual"}
+{"id": "4bad6cff07d217818c51", "en": "Minimap", "zh-CN": "小地图", "source": "main-sch.txt:492"}
+{"id": "310620a9007b4652fa6a", "en": "MISSILE LOCK", "zh-CN": "导弹锁定", "source": "manual"}
+{"id": "a4d1abed0b2be4c494d8", "en": "MOD", "zh-CN": "模组", "source": "main-sch.txt:187"}
+{"id": "c5d2fbba9f06235230a7", "en": "Mod description", "zh-CN": "模组描述", "source": "manual"}
+{"id": "97b2b2a69e6d8e7e04e9", "en": "Mod Title\n", "zh-CN": "模组标题\n", "source": "manual"}
+{"id": "5e2c614c23f02239bc03", "en": "Model", "zh-CN": "型号", "source": "manual"}
+{"id": "ffed52b0865f7a269a19", "en": "MODS", "zh-CN": "模组", "source": "main-sch.txt:23"}
+{"id": "695073cb6649c0a43675", "en": "mods", "zh-CN": "模组", "source": "main-sch.txt:23"}
+{"id": "e2010d7a3e1a317fb102", "en": "Moon Direction", "zh-CN": "月亮方向(角度)", "source": "main-sch.txt:541"}
+{"id": "ae381a7f9db6527fa930", "en": "Moon Pitch", "zh-CN": "月亮高度", "source": "main-sch.txt:543"}
+{"id": "465a23e015bd3a9949e9", "en": "Moon Size", "zh-CN": "月亮大小", "source": "main-sch.txt:572"}
+{"id": "83d7afdeb03a07620561", "en": "Moonlight Color", "zh-CN": "月光颜色", "source": "main-sch.txt:539"}
+{"id": "5e23d5356b6462d0b236", "en": "mountains", "zh-CN": "群山", "source": "main-sch.txt:521"}
+{"id": "4571896d8a4d41629ac3", "en": "Mouse Sensitivity", "zh-CN": "鼠标灵敏度", "source": "main-sch.txt:876"}
+{"id": "fa865b0f430f4527dfb6", "en": "MOVE", "zh-CN": "移动", "source": "main-sch.txt:451"}
+{"id": "683a62ce15fbabb1ac86", "en": "move", "zh-CN": "移动", "source": "main-sch.txt:451"}
+{"id": "6ecc3df6bffdd06c58cd", "en": "Move", "zh-CN": "移动", "source": "main-sch.txt:451"}
+{"id": "744fe499a502d41b2854", "en": "Move Front/Back", "zh-CN": "前/后移动", "source": "main-sch.txt:865"}
+{"id": "9c822d00c115378f575e", "en": "Move Left/Right", "zh-CN": "左/右移动", "source": "main-sch.txt:866"}
+{"id": "ffb07a142b46ccdb6a38", "en": "Move Missile Target", "zh-CN": "移动导弹瞄准点", "source": "manual"}
+{"id": "c4874245964137bdaec4", "en": "Move swiftly and quietly.", "zh-CN": "小声，动作快点.", "source": "main_extra-sch.txt:24"}
+{"id": "d71b62ca03f580d9478e", "en": "MOVE TO", "zh-CN": "前往", "source": "main-sch.txt:374"}
+{"id": "310f6d8af0abc56a0748", "en": "MOVE YOUR TROOPS, FROM ONE SPACE, AN ADDITIONAL SPACE.", "zh-CN": "将你的部队额外移动一格。", "source": "manual"}
+{"id": "dcf4da357ab0c78bfcff", "en": "Music Sting Volume", "zh-CN": "刺耳音乐音量", "source": "main-sch.txt:828"}
+{"id": "b3f848c2a09aa9edaeeb", "en": "Music Volume", "zh-CN": "背景音乐音量", "source": "main-sch.txt:829"}
+{"id": "d8137060111130a45d57", "en": "MUTATOR CONFIG", "zh-CN": "脚本配置", "source": "main-sch.txt:153"}
+{"id": "e19e181faef287ce4fa0", "en": "MUTATORS", "zh-CN": "脚本模组页面", "source": "main-sch.txt:86"}
+{"id": "c47174fe58889bccb63f", "en": "Mutators", "zh-CN": "脚本模组页面", "source": "main-sch.txt:86"}
+{"id": "d53c13f20cd15c348188", "en": "mutators", "zh-CN": "脚本模组页面", "source": "main-sch.txt:86"}
+{"id": "699ea8f5b381ef680ccd", "en": "MUTE", "zh-CN": "静音", "source": "main-sch.txt:445"}
+{"id": "ab45e94164c9eaae3a7c", "en": "Muzzle Flash Light\n", "zh-CN": "枪口闪光", "source": "main-sch.txt:973"}
+{"id": "0650a21d0bdd1a64346b", "en": "My Cool Campaign", "zh-CN": "我的超酷战役", "source": "manual"}
+{"id": "c35055e74df32976f947", "en": "my map", "zh-CN": "我的地图", "source": "manual"}
+{"id": "dcd1d5223f73b3a965c0", "en": "Name", "zh-CN": "名称", "source": "main-sch.txt:673"}
+{"id": "82a3537ff0dbce7eec35", "en": "name", "zh-CN": "名称", "source": "main-sch.txt:143"}
+{"id": "f80b1fa820d95a87cf48", "en": "name\n", "zh-CN": "名称", "source": "main-sch.txt:143"}
+{"id": "ef484095ece334722a68", "en": "nameTags", "zh-CN": "昵称标签", "source": "ravenm-sch.txt:42"}
+{"id": "dc7b7e6a1afb3c1c0656", "en": "NAV-MESH", "zh-CN": "寻路预览", "source": "main-sch.txt:444"}
+{"id": "e86ad8c989c18c53035e", "en": "Naval", "zh-CN": "海上", "source": "manual"}
+{"id": "8d8978e526bc31172b63", "en": "NAVAL", "zh-CN": "海上", "source": "manual"}
+{"id": "a7cc5641ade4ab260455", "en": "Naval Vehicles", "zh-CN": "海上载具", "source": "manual"}
+{"id": "e1eb193599d46892b6e0", "en": "Negative, explosives are already planted!", "zh-CN": "不行，炸弹已经部署!", "source": "main_extra-sch.txt:23"}
+{"id": "1918d4ecccdf35066076", "en": "NEIGHBOURS", "zh-CN": "临近据点关联", "source": "main-sch.txt:484"}
+{"id": "4cd2988b6677e0fb6e5f", "en": "Neutralize Boat Patrol", "zh-CN": "歼灭水上巡逻队", "source": "main_extra-sch.txt:79"}
+{"id": "0e0246e21d8e8b03d9df", "en": "Neutralize Comm. Officer", "zh-CN": "刺杀敌军通信指挥员", "source": "main_extra-sch.txt:81"}
+{"id": "216c585743da1d1d2c32", "en": "Neutralize Infantry Patrol", "zh-CN": "歼灭步兵巡逻队", "source": "main_extra-sch.txt:78"}
+{"id": "5529714612a008fad8af", "en": "Neutralize Vehicle Patrol", "zh-CN": "歼灭载具巡逻队", "source": "main_extra-sch.txt:80"}
+{"id": "a253ff09c5a8678e1fd1", "en": "NEW", "zh-CN": "新存档", "source": "main-sch.txt:44"}
+{"id": "11507a0e2f5e69d5dfa4", "en": "new", "zh-CN": "新存档", "source": "main-sch.txt:44"}
+{"id": "f478f696a3f6cd9b1979", "en": "New Text", "zh-CN": "新建文本", "source": "manual"}
+{"id": "759f1dbf47fcbcb614b3", "en": "New Text\nNew Text\nNew Text", "zh-CN": "新建文本\n新建文本\n新建文本", "source": "manual"}
+{"id": "18b80800f9a65f440f90", "en": "NEW VEHICLE", "zh-CN": "新载具", "source": "main-sch.txt:781"}
+{"id": "6b0adf264a3cf034b786", "en": "Next Scope / Zero Up", "zh-CN": "切换下一个瞄具", "source": "main-sch.txt:895"}
+{"id": "42ca6ab6943d735ad244", "en": "Next Weapon", "zh-CN": "下一个武器", "source": "main-sch.txt:892"}
+{"id": "9cc9eff016adbf021f4d", "en": "Nice one team!", "zh-CN": "干得好队员们!", "source": "main_extra-sch.txt:45"}
+{"id": "4e9f8db8242b57e72e00", "en": "Night", "zh-CN": "夜晚模式", "source": "main-sch.txt:265"}
+{"id": "79162683cc418a417a1e", "en": "NIGHT", "zh-CN": "夜晚视图", "source": "main-sch.txt:446"}
+{"id": "9ed245659c7280da7612", "en": "Night Atmosphere", "zh-CN": "夜间氛围", "source": "manual"}
+{"id": "66e4a283d09a8d79c85f", "en": "Night Fog Color", "zh-CN": "夜晚雾色", "source": "main-sch.txt:551"}
+{"id": "2c595c4e2bfcce37ac93", "en": "Night Fog Density", "zh-CN": "夜晚雾密度", "source": "main-sch.txt:553"}
+{"id": "fe4164e4b9a2729d5995", "en": "Night Ground Color", "zh-CN": "夜晚地面色调", "source": "main-sch.txt:576"}
+{"id": "fcdbd84880abfffd9f57", "en": "Night Light Above", "zh-CN": "夜晚高光", "source": "main-sch.txt:545"}
+{"id": "482c72ce57aee64f815b", "en": "Night Light Below", "zh-CN": "夜晚侧光", "source": "main-sch.txt:549"}
+{"id": "f4b4738b3ba3bc9218de", "en": "Night Light Side", "zh-CN": "夜晚侧光", "source": "main-sch.txt:547"}
+{"id": "6dc7d962583df3129125", "en": "Night Sky Exposure", "zh-CN": "夜晚天空通透率", "source": "main-sch.txt:570"}
+{"id": "291475e9772961239031", "en": "Night Sky Thickness", "zh-CN": "夜晚天空厚重度", "source": "main-sch.txt:568"}
+{"id": "8a245404ba26bd728162", "en": "Night Sky Tint", "zh-CN": "夜晚天空色调", "source": "main-sch.txt:575"}
+{"id": "81f3762f80894bb5e369", "en": "NIGHT VISION", "zh-CN": "夜视", "source": "manual"}
+{"id": "23794d91c53ae875c8e2", "en": "NO", "zh-CN": "否", "source": "main-sch.txt:462"}
+{"id": "9390298f3fb0c5b16049", "en": "no", "zh-CN": "否", "source": "main-sch.txt:462"}
+{"id": "cf9ba95bd815e9accbd6", "en": "No campaigns found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "没有符合筛选条件的战役 :(\n\n你可以在 Steam 创意工坊查找并下载更多战役！", "source": "manual"}
+{"id": "2714953a81ccccc3f44e", "en": "No game modes found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "没有符合筛选条件的游戏模式 :(\n\n你可以在 Steam 创意工坊查找并下载更多游戏模式！", "source": "manual"}
+{"id": "e47b61a03133ac191eae", "en": "No maps found with these filters :(\n\nYou can find and download maps on Steam Workshop!", "zh-CN": "找不到目标地图", "source": "main-sch.txt:254"}
+{"id": "cbdae3acd87c1a245ff4", "en": "No mutators found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "没有符合筛选条件的变异模组 :(\n\n你可以在 Steam 创意工坊查找并下载更多变异模组！", "source": "manual"}
+{"id": "ea849a97f1964ef51e76", "en": "No problems found!", "zh-CN": "没有问题需要修正", "source": "main-sch.txt:593"}
+{"id": "359ee61a00682995b358", "en": "No skins found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "找不到目标皮肤", "source": "main-sch.txt:200"}
+{"id": "ef6dfe88937c69dbcc80", "en": "No vehicles found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "找不到目标载具", "source": "main-sch.txt:236"}
+{"id": "82611d0faef11679e130", "en": "No weapons found with these filters :(\n\nYou can find and download more on Steam Workshop!", "zh-CN": "找不到目标皮肤", "source": "main-sch.txt:212"}
+{"id": "a8e04ff4d251e59bbf9e", "en": "No... Dammit!\nFall back <team=teamf>, we need to regroup!", "zh-CN": "不……该死！\n<team=teamf>，撤退！我们需要重新集结！", "source": "manual"}
+{"id": "dc937b59892604f5a86a", "en": "None", "zh-CN": "无", "source": "main-sch.txt:273"}
+{"id": "140bedbf9c3f6d56a984", "en": "none", "zh-CN": "无", "source": "main-sch.txt:273"}
+{"id": "c627c09c14e58e44bc51", "en": "NONE", "zh-CN": "无", "source": "main-sch.txt:274"}
+{"id": "db2cb3fe28e2c54fce50", "en": "NORMAL", "zh-CN": "标准", "source": "main-sch.txt:132"}
+{"id": "317b32c143692b9939c1", "en": "normal", "zh-CN": "标准", "source": "main-sch.txt:132"}
+{"id": "bd06afa8a1c9fff37ce7", "en": "Normal Texture", "zh-CN": "底色贴图", "source": "main-sch.txt:758"}
+{"id": "45741c5d7aac19dfdaf9", "en": "Not connected to Steam", "zh-CN": "未连接", "source": "main-sch.txt:604"}
+{"id": "67e1bca0889ba21ce995", "en": "Nothing", "zh-CN": "无", "source": "main-sch.txt:524"}
+{"id": "46ea8ad0a953e9632d9e", "en": "NOTHING", "zh-CN": "无", "source": "main-sch.txt:524"}
+{"id": "aec4f5a040fc09c21614", "en": "Number of problems: 0", "zh-CN": "问题数：0", "source": "manual"}
+{"id": "3f8152da90f14deac4d1", "en": "OBJECTIVES", "zh-CN": "任务目标\t", "source": "main_extra-sch.txt:77"}
+{"id": "ca7981b46ecf2c1787b6", "en": "Off", "zh-CN": "关闭", "source": "main-sch.txt:845"}
+{"id": "b4dc66dde806261bdda8", "en": "off", "zh-CN": "关闭", "source": "main-sch.txt:845"}
+{"id": "6896191a14f6c66534ba", "en": "official", "zh-CN": "原版", "source": "main-sch.txt:189"}
+{"id": "a38a692a7654e3ba2c1d", "en": "OFFICIAL", "zh-CN": "原版", "source": "main-sch.txt:189"}
+{"id": "c409c66f71f2750e0262", "en": "Official", "zh-CN": "原版", "source": "main-sch.txt:189"}
+{"id": "d353ad01eada6a3e96a0", "en": "Official Vehicles", "zh-CN": "官方(Official)载具", "source": "main-sch.txt:275"}
+{"id": "565339bc4d33d72817b5", "en": "OK", "zh-CN": "确定", "source": "main-sch.txt:423"}
+{"id": "b8d31e852725afb1e26d", "en": "on", "zh-CN": "打开", "source": "main-sch.txt:958"}
+{"id": "6dddc6bbab82863b5cd7", "en": "On the top bar there is a selection of several tools. Click on any tool to activate it. Some of the available tools are SELECT, MOVE, and ROTATE.", "zh-CN": "顶部工具栏提供多种工具。单击某个工具即可启用，例如选择、移动和旋转。", "source": "manual"}
+{"id": "aea89e14a741049dbc37", "en": "One or more subscribed mods require you to run the latest test version of the game, which is available on the beta branch. These mods will not work as intended unless you switch to the beta branch.\n\nThe beta branch is available to anyone, but may be way more buggy than the stable branch (believe it or not!). Please click the button below for information on how to switch to the beta branch.", "zh-CN": "你订阅的一个或多个模组要求使用测试分支上的最新测试版。切换到测试分支后，这些模组才能正常运行。\n\n任何玩家都可以加入测试分支，但遇到的问题可能比稳定版更多。点击下方按钮，查看切换方法。", "source": "manual"}
+{"id": "b18567ea52e4cd5d851d", "en": "One way", "zh-CN": "单向路线", "source": "main-sch.txt:488"}
+{"id": "fd258812a3e25aa1e308", "en": "Oops, wrong team chat :(", "zh-CN": "糟糕，发错队伍频道了 :(", "source": "manual"}
+{"id": "1fd5b1fc5fd12b7b2dcc", "en": "OOPSIE...", "zh-CN": "意外阵亡", "source": "main-sch.txt:380"}
+{"id": "6e10953f3e4ca159285c", "en": "OPEN", "zh-CN": "打开", "source": "main-sch.txt:440"}
+{"id": "2348f998744212575d85", "en": "open", "zh-CN": "打开", "source": "main-sch.txt:440"}
+{"id": "5b33961e8fc2d95ac387", "en": "Open item's workshop page", "zh-CN": "> 打开物品的工坊界面", "source": "main-sch.txt:610"}
+{"id": "b95bfb71c23d9ae12af8", "en": "Open Loadout\n", "zh-CN": "打开武器菜单", "source": "main-sch.txt:884"}
+{"id": "e8e2eb3df0935a90002b", "en": "Open Squad Leader Kit", "zh-CN": "打开小队指挥面板", "source": "main-sch.txt:874"}
+{"id": "ae1aceae2bd2b9efcfa8", "en": "Option A", "zh-CN": "选项 A", "source": "manual"}
+{"id": "d0b1a869600d21076a3f", "en": "OPTIONS", "zh-CN": "设置", "source": "main-sch.txt:25"}
+{"id": "d0db8b5e364b6989e4b8", "en": "Options", "zh-CN": "选项", "source": "manual"}
+{"id": "e23ff46eb5e683b55b8a", "en": "OPTIONS APPLIED!", "zh-CN": "已保存", "source": "main-sch.txt:818"}
+{"id": "4dfdd5e4a0df0ebe58f6", "en": "OVERLAY TEXT", "zh-CN": "叠加文本", "source": "manual"}
+{"id": "da49b7ce0b578a8b5419", "en": "Override save", "zh-CN": "保存并覆盖", "source": "main-sch.txt:161"}
+{"id": "b24963ea2cbc74b97321", "en": "Overwrite", "zh-CN": "覆盖", "source": "main-sch.txt:470"}
+{"id": "f06251e17392652bc5aa", "en": "Overwrite binds with...", "zh-CN": "覆盖键位预设", "source": "main-sch.txt:862"}
+{"id": "fd5136b3108415c261c7", "en": "Overwrite existing file?", "zh-CN": "覆盖已有的地图吗(也许是自己)?", "source": "main-sch.txt:471"}
+{"id": "4c1029697ee358715d3a", "en": "owner", "zh-CN": "初始所有队伍", "source": "main-sch.txt:725"}
+{"id": "5dc65da15a4d52abb58c", "en": "PAINT ALL", "zh-CN": "全部应用稀有度", "source": "main-sch.txt:237"}
+{"id": "74e01505f7560d0c7913", "en": "Paint all in tag", "zh-CN": "本槽位全部应用", "source": "main-sch.txt:241"}
+{"id": "3626c9cda5037e7bffe7", "en": "PATRIOT", "zh-CN": "Patriot 爱国者突击步枪", "source": "main-sch.txt:1000"}
+{"id": "ab618830ec317222a098", "en": "PATRIOT GL", "zh-CN": "Patriot GL 爱国者突击步枪 (榴弹)", "source": "main-sch.txt:1001"}
+{"id": "f8832a8312f37489f101", "en": "PATRIOT TAC", "zh-CN": "Patriot TAC 爱国者突击步枪 (消音)", "source": "main-sch.txt:1002"}
+{"id": "7f90609ce2fe34dca14f", "en": "PDW", "zh-CN": "个人自卫武器", "source": "main-sch.txt:989"}
+{"id": "183514034b5bc90a17c2", "en": "PHOTO", "zh-CN": "封面", "source": "main-sch.txt:456"}
+{"id": "6070a3c8505d85ed7dcd", "en": "PICK YOUR BATTLE", "zh-CN": "选择进攻点", "source": "main-sch.txt:792"}
+{"id": "a7c7a12889c0f677d3eb", "en": "PILOT", "zh-CN": "飞行员", "source": "main_extra-sch.txt:13"}
+{"id": "068853f9278bb1599213", "en": "PLACE", "zh-CN": "物品", "source": "main-sch.txt:455"}
+{"id": "977ca1f75e0c53a29d65", "en": "Plane Pitch Forward/Back", "zh-CN": "飞机水平 前进 / 后退", "source": "main-sch.txt:917"}
+{"id": "cca1cd02dd4bca636b36", "en": "Plane Roll Left/Right", "zh-CN": "翻滚 左 / 右翻滚", "source": "main-sch.txt:919"}
+{"id": "edaf513c1b73a0561242", "en": "Plane Sensitivity", "zh-CN": "飞机操作灵敏度", "source": "main-sch.txt:920"}
+{"id": "06b6b5d6f7f9f8c90bb1", "en": "Plane Throttle Up/Down", "zh-CN": "飞机油门 上升 / 下降", "source": "main-sch.txt:916"}
+{"id": "05f86a3abcad3e57c042", "en": "Plane Turn Left/Right", "zh-CN": "飞机 左 / 右转", "source": "main-sch.txt:918"}
+{"id": "40bbab2ab195f37d4c1b", "en": "Plant Timed Explosive (30s)", "zh-CN": "部署定时引爆 (30秒)", "source": "main-sch.txt:387"}
+{"id": "436e61016e26fcb773b9", "en": "Play", "zh-CN": "开始游戏", "source": "main-sch.txt:94"}
+{"id": "f53a7ab988e2f4624beb", "en": "PLAY", "zh-CN": "开始游戏", "source": "main-sch.txt:22"}
+{"id": "4d0ab7613ee20e5b605e", "en": "PLAYER NAME", "zh-CN": "玩家名称", "source": "manual"}
+{"id": "1c079a887ae9e3bffd06", "en": "PLAYER ONLY", "zh-CN": "仅限玩家", "source": "manual"}
+{"id": "84ac802a5fb2886f30fd", "en": "PLAYER TEAM", "zh-CN": "玩家队伍", "source": "main-sch.txt:78"}
+{"id": "16bdd643db98d23f98e2", "en": "Please fix the following problems:", "zh-CN": "以下问题需要修正:", "source": "main-sch.txt:592"}
+{"id": "afa2db43ec2cd0ae075c", "en": "PLEASE SAVE YOUR MAP BEFORE TAKING PHOTO", "zh-CN": "请先保存地图再拍照", "source": "manual"}
+{"id": "4dc6ceb535c355281962", "en": "Point Match", "zh-CN": "POINT MATCH据点征服模式", "source": "main-sch.txt:121"}
+{"id": "8c459cd251e6dbeb4f6a", "en": "POINTS CONTROLLED ", "zh-CN": "控制据点 ", "source": "manual"}
+{"id": "ff5d8dcb84d6c24b5870", "en": "POINTS CONTROLLED 0/0", "zh-CN": "控制据点 0/0", "source": "manual"}
+{"id": "97427f991538b2cdfb5d", "en": "POINTS CONTROLLED 4/20", "zh-CN": "控制据点 4/20", "source": "manual"}
+{"id": "6d031af10da7a25e554b", "en": "Position", "zh-CN": "位置", "source": "main-sch.txt:670"}
+{"id": "90ce1f9ffd37121bf812", "en": "POST PROCESSING", "zh-CN": "画面后处理", "source": "main-sch.txt:977"}
+{"id": "8fcbc283e9d3148c3b2b", "en": "Post Processing Preset", "zh-CN": "后处理预设", "source": "main-sch.txt:577"}
+{"id": "cd656a5505bed5cd32b1", "en": "PRESS ANY BUTTON", "zh-CN": "按下任意键以继续", "source": "main-sch.txt:21"}
+{"id": "9274b03f487501b9c6e0", "en": "PRESS F1 TO BRING UP CAMPAIGN DEBUG MENU", "zh-CN": "按 F1 打开战役调试菜单", "source": "manual"}
+{"id": "7542940337d5313cceb5", "en": "Press I for image effects, Ctrl+I to disable image effects. Hide the UI with Home/End", "zh-CN": "按I键启用景深(Ctrl+I 关闭), 按Home/End键隐藏UI,按空格键启用摄像机平滑", "source": "main-sch.txt:364"}
+{"id": "149d0c2fa1cd7294f743", "en": "PRESS SPACE TO TAKE PHOTO", "zh-CN": "按下 空格键 来拍摄地图封面", "source": "main-sch.txt:464"}
+{"id": "190571956ca008e8e12b", "en": "Preview image", "zh-CN": "封面预览", "source": "main-sch.txt:618"}
+{"id": "73b2aeede993daacd207", "en": "Previous Scope / Zero Down\n", "zh-CN": "切换上一个瞄具", "source": "main-sch.txt:896"}
+{"id": "6711bd65796b79f5badb", "en": "Previous Weapon", "zh-CN": "上一个武器", "source": "main-sch.txt:893"}
+{"id": "efe10c80ec8a9f38624c", "en": "Primary", "zh-CN": "主武器", "source": "manual"}
+{"id": "4d99dff1fb964110812e", "en": "Prone", "zh-CN": "下趴", "source": "main-sch.txt:870"}
+{"id": "c785119f1d81abf56e11", "en": "prone", "zh-CN": "下趴", "source": "main-sch.txt:870"}
+{"id": "e50c2a53bd2aa45193a6", "en": "PROPERTIES", "zh-CN": "物体属性", "source": "main-sch.txt:669"}
+{"id": "61f89af83afb00ba62cf", "en": "PUBLISH", "zh-CN": "上传", "source": "main-sch.txt:625"}
+{"id": "a4638d9b5c75d65b2d3c", "en": "QUADBIKE", "zh-CN": "四轮摩托", "source": "main-sch.txt:221"}
+{"id": "93b4c272ccb7ee793a85", "en": "Quality Level", "zh-CN": "画质", "source": "main-sch.txt:945"}
+{"id": "05abd02eb9cae0d74421", "en": "QUICKSILVER", "zh-CN": "Quicksilver 冲锋枪", "source": "main-sch.txt:999"}
+{"id": "a872f67384948f79440e", "en": "QUIT", "zh-CN": "退出", "source": "main-sch.txt:26"}
+{"id": "3fd8ea07e9b704e1c9a1", "en": "QUIT GAME", "zh-CN": "退出游戏", "source": "manual"}
+{"id": "73c461d2aac74c9a5666", "en": "QUIT TO MENU", "zh-CN": "回到主页面", "source": "main-sch.txt:350"}
+{"id": "6fe145e61e1a4a1e0447", "en": "R.RATE", "zh-CN": "刷新率", "source": "main-sch.txt:391"}
+{"id": "7333f5cfd912c1d5acef", "en": "rafts", "zh-CN": "Rafts木筏", "source": "main-sch.txt:100"}
+{"id": "b7faa483cb47000e9824", "en": "Rafts", "zh-CN": "Rafts木筏", "source": "main-sch.txt:100"}
+{"id": "a47cb4967170c9ed80e1", "en": "Railgun", "zh-CN": "电磁炮", "source": "main-sch.txt:1030"}
+{"id": "b25e4f3027088a658fa9", "en": "RAILGUN", "zh-CN": "电磁炮", "source": "main-sch.txt:1030"}
+{"id": "b2bd32f12c613594134f", "en": "Railgun (Unpowered)", "zh-CN": "电磁炮(未充能)", "source": "main-sch.txt:1029"}
+{"id": "95c8f569827c4aed5a76", "en": "RAILGUN (UNPOWERED)", "zh-CN": "电磁炮(未充能)", "source": "main-sch.txt:1029"}
+{"id": "a5fdcbc2de7f697ccd87", "en": "RAISE", "zh-CN": "抬高", "source": "main-sch.txt:744"}
+{"id": "5de74a81b192304c10bf", "en": "Range", "zh-CN": "范围", "source": "main-sch.txt:739"}
+{"id": "2269c0be009b610cfdbb", "en": "range", "zh-CN": "范围", "source": "main-sch.txt:739"}
+{"id": "96390d79e507b2f18ae4", "en": "RARITY", "zh-CN": "稀有度", "source": "main-sch.txt:207"}
+{"id": "f23f3cd535e2aa19dffb", "en": "RAVEN", "zh-CN": "RAVEN", "source": "main-sch.txt:314"}
+{"id": "b07e5ed5192982da6443", "en": "RAVEN Win\n", "zh-CN": "渡鸦获胜\n", "source": "manual"}
+{"id": "84ac3359279cd14ad516", "en": "Ravenfield 2016", "zh-CN": "方块人版本(RF 2016)", "source": "main-sch.txt:258"}
+{"id": "3ed9290b3af3b973044d", "en": "Ravenfield is not connected to Steam - No Steam Workshop mods available", "zh-CN": "游戏未连接Steam - Steam工坊模组不可用", "source": "main-sch.txt:31"}
+{"id": "5295e8f05819cae355a9", "en": "RavenM", "zh-CN": "RavenM 联机大厅", "source": "ravenm-sch.txt:33"}
+{"id": "662857c63a8d03605218", "en": "Ravenscript Development", "zh-CN": "RS开发", "source": "main-sch.txt:921"}
+{"id": "53ce91cc37c44e120f8f", "en": "RAZORBACK", "zh-CN": "剃刀背", "source": "manual"}
+{"id": "7fbc36f2a5337df6dd9c", "en": "RDY", "zh-CN": "就绪", "source": "main-sch.txt:395"}
+{"id": "bc09b2dab60a1f0bb46a", "en": "Recommended Bot Count", "zh-CN": "建议的Bot数量", "source": "main-sch.txt:509"}
+{"id": "a496c108eff093e83922", "en": "RECON LRR", "zh-CN": "Recon LRR 射手步枪", "source": "main-sch.txt:1007"}
+{"id": "d77bb9126c7ab34f8d99", "en": "RECRUIT", "zh-CN": "生成兵力", "source": "main_extra-sch.txt:153"}
+{"id": "3803d5d84b49f4d89171", "en": "Recruit", "zh-CN": "生成兵力", "source": "main_extra-sch.txt:153"}
+{"id": "0b8bbe308a86a63f1910", "en": "Recruits:", "zh-CN": "新兵：", "source": "manual"}
+{"id": "ba19e9c3d5f49882ddaa", "en": "Red", "zh-CN": "RAVEN", "source": "main-sch.txt:727"}
+{"id": "9f96285d77b99e9cbda1", "en": "Reduced", "zh-CN": "少量的", "source": "main-sch.txt:843"}
+{"id": "1c3108ccf1f5accf30cc", "en": "REFRESH", "zh-CN": "刷新", "source": "main-sch.txt:608"}
+{"id": "5ce1a27f3fd052220b38", "en": "REGROUP", "zh-CN": "集合", "source": "main-sch.txt:372"}
+{"id": "9c111ea2f3efcb623548", "en": "regroup", "zh-CN": "集合", "source": "main-sch.txt:372"}
+{"id": "4a8ae2a4582e001fb8ec", "en": "REINFORCEMENTS", "zh-CN": "增援", "source": "main-sch.txt:782"}
+{"id": "43cc8e90fb23f4e7edd8", "en": "Reinforcements:", "zh-CN": "增援：", "source": "manual"}
+{"id": "8229c4ee6826f88ecacc", "en": "RELOAD", "zh-CN": "重新载入", "source": "main-sch.txt:620"}
+{"id": "bdc090ec61e3fcfc65f4", "en": "Reload", "zh-CN": "武器重装填", "source": "main-sch.txt:881"}
+{"id": "bb5a460117a58c08ef2d", "en": "RELOAD MOD CONTENT", "zh-CN": "重新加载模组", "source": "main-sch.txt:35"}
+{"id": "7643b60360f38ed2ceae", "en": "Reload Scripts (Test Mode only)", "zh-CN": "重载脚本(仅在测试模式下可用)", "source": "main-sch.txt:923"}
+{"id": "3f14246c9ee89647e51b", "en": "Remaining Armies", "zh-CN": "剩余部队", "source": "manual"}
+{"id": "5fdf0b2bbe277cf410d7", "en": "REMOVE", "zh-CN": "移除", "source": "main-sch.txt:759"}
+{"id": "7e5608ab610017afe6c1", "en": "remove", "zh-CN": "移除", "source": "main-sch.txt:759"}
+{"id": "3948c41775c96ef5468e", "en": "Remove Units", "zh-CN": "移除单位", "source": "manual"}
+{"id": "5db570de5d5fc953a8e9", "en": "RENAME", "zh-CN": "重命名", "source": "main-sch.txt:480"}
+{"id": "9e84869d369b2a5336f6", "en": "rename", "zh-CN": "重命名", "source": "main-sch.txt:480"}
+{"id": "25e2b6b106523880e277", "en": "repeat", "zh-CN": "重复", "source": "main-sch.txt:327"}
+{"id": "a72e2ce4728e775c3086", "en": "Required map count: ", "zh-CN": "所需地图数量：", "source": "manual"}
+{"id": "6f958357956056397b27", "en": "Requires at least: 10 active maps", "zh-CN": "至少需要 10 张启用的地图", "source": "manual"}
+{"id": "3ee07814c0617533ae58", "en": "Requires at least: {0} active maps", "zh-CN": "至少需要 {0} 张启用的地图", "source": "manual"}
+{"id": "166b3e205e489f416dbf", "en": "REROLL", "zh-CN": "另一批", "source": "main-sch.txt:783"}
+{"id": "a3f5a9d619b3407b22c4", "en": "REROLL ", "zh-CN": "刷新 ", "source": "manual"}
+{"id": "67edeae355dd6e4aa343", "en": "REROLL 10<sprite=0>", "zh-CN": "刷新 10<sprite=0>", "source": "manual"}
+{"id": "7ef2fad58d1f2f12f5d7", "en": "RESET", "zh-CN": "重置", "source": "manual"}
+{"id": "ae8735f4e3228cdddf03", "en": "RESISTANCE SWORD", "zh-CN": "<color=#FF0000>圣剑</color>", "source": "main-sch.txt:1043"}
+{"id": "d4055fafa3794fa88b1e", "en": "Resolution", "zh-CN": "分辨率", "source": "main-sch.txt:952"}
+{"id": "625686547d15e0a2d83c", "en": "RESPAWN", "zh-CN": "重生并应用", "source": "main-sch.txt:360"}
+{"id": "6764e3761d1dbd7037fb", "en": "Respawn", "zh-CN": "重生", "source": "main-sch.txt:695"}
+{"id": "6bdfabde9457c8e7229d", "en": "RESPAWN TIME", "zh-CN": "重生间隔", "source": "main-sch.txt:91"}
+{"id": "0ce770318c438ba39fa6", "en": "RESTART", "zh-CN": "重新开始", "source": "main-sch.txt:348"}
+{"id": "3ace60b0a0c1b6c9345e", "en": "restart", "zh-CN": "重新开始", "source": "main-sch.txt:348"}
+{"id": "a67d2a6c9087c1bcb7e7", "en": "RESULT", "zh-CN": "结果", "source": "manual"}
+{"id": "0747c96a23dbfa586507", "en": "RESUME", "zh-CN": "继续游戏", "source": "main-sch.txt:347"}
+{"id": "a83a31320d921b888a48", "en": "resume", "zh-CN": "继续游戏", "source": "main-sch.txt:347"}
+{"id": "5657d804355a308c0f90", "en": "Resupply", "zh-CN": "补给包", "source": "main_extra-sch.txt:165"}
+{"id": "27bed1691706535fdde1", "en": "REVERSE", "zh-CN": "反转", "source": "main-sch.txt:489"}
+{"id": "b2d7f24e833051d5fc29", "en": "reverse", "zh-CN": "反转", "source": "main-sch.txt:489"}
+{"id": "2b5dfbe6fab775ddd876", "en": "RHINO", "zh-CN": "犀牛", "source": "manual"}
+{"id": "5f5a8ed8f139be6df7cf", "en": "river", "zh-CN": "河", "source": "main-sch.txt:648"}
+{"id": "43d329060a9ff7823bbb", "en": "RK-44", "zh-CN": "RK-44 突击步枪", "source": "main-sch.txt:996"}
+{"id": "a4040e01289753e6dc5f", "en": "RNG", "zh-CN": "测距", "source": "manual"}
+{"id": "020784845889124b4338", "en": "ROADMAP", "zh-CN": "开发路线图", "source": "manual"}
+{"id": "728aa724653c7d322f25", "en": "Roger.", "zh-CN": "收到.", "source": "main_extra-sch.txt:52"}
+{"id": "e5e86f0f7fce93ab8940", "en": "ROTATE", "zh-CN": "旋转", "source": "main-sch.txt:452"}
+{"id": "c3613b1704f54c8bd389", "en": "Rotate", "zh-CN": "旋转", "source": "main-sch.txt:452"}
+{"id": "57b5e2fc1bba18bb4f54", "en": "Rotation", "zh-CN": "旋转", "source": "main-sch.txt:671"}
+{"id": "42165b23b5e906c288f0", "en": "ROUND %i", "zh-CN": "第 %i 回合", "source": "manual"}
+{"id": "43adcb7f3161a9d664fa", "en": "ROUND 1", "zh-CN": "第1局", "source": "main-sch.txt:769"}
+{"id": "1b114f0c5502f5a55a0c", "en": "S-IND7", "zh-CN": "S-IND7 半自动手枪", "source": "main-sch.txt:1015"}
+{"id": "e0d360db7abd646d9a66", "en": "S-IND7 [SUP]", "zh-CN": "S-IND7 半自动手枪 (消音)", "source": "main-sch.txt:1016"}
+{"id": "68b211a5da90034ac407", "en": "SABRE", "zh-CN": "军刀", "source": "main-sch.txt:1041"}
+{"id": "1509f561f2416598629b", "en": "Save", "zh-CN": "保存", "source": "main-sch.txt:149"}
+{"id": "c210bfdf28cec3d9edb6", "en": "SAVE", "zh-CN": "保存", "source": "main-sch.txt:144"}
+{"id": "14d470acbaf376242038", "en": "Save & Quit", "zh-CN": "保存并退出", "source": "manual"}
+{"id": "c70a462808140f2bcaf8", "en": "SAVE & UPLOAD", "zh-CN": "保存并上传", "source": "manual"}
+{"id": "96a9df13fac50ce2ef10", "en": "SAVE AS NEW", "zh-CN": "创建并保存", "source": "main-sch.txt:162"}
+{"id": "84b113d12d0c87d7ed16", "en": "Save as new", "zh-CN": "创建并保存", "source": "main-sch.txt:162"}
+{"id": "bd948766ebe806561ad8", "en": "Save before play", "zh-CN": "游玩前保存", "source": "manual"}
+{"id": "03f48862a230a7e7a120", "en": "SAVE CONFIGURATIONS", "zh-CN": "保存配置", "source": "manual"}
+{"id": "5b88616e61c263ecee62", "en": "SAVE GAME CONFIG", "zh-CN": "保存配置", "source": "main-sch.txt:155"}
+{"id": "6a3c0cd87338b4a7e85b", "en": "SAVE GAME CONFIGURATION", "zh-CN": "保存游戏配置", "source": "manual"}
+{"id": "e374503c13c1411c9642", "en": "Save map? Changes are lost otherwise.", "zh-CN": "要保存地图吗？未保存的更改将丢失。", "source": "manual"}
+{"id": "f93c949579a78a058454", "en": "Save Name", "zh-CN": "存档名称", "source": "manual"}
+{"id": "9abd3f3aba9ac5293ba1", "en": "Save or load active team configs to use", "zh-CN": "仅于单独在队伍配置页面里保存配置可用", "source": "main-sch.txt:160"}
+{"id": "f8d4c586a9daeb87cf01", "en": "Save pathfinding graph", "zh-CN": "一并保存寻路NAV-MESH", "source": "main-sch.txt:468"}
+{"id": "96aca2c7c88f20301fb7", "en": "Save progress", "zh-CN": "保存进度", "source": "manual"}
+{"id": "e38d58331313a8adb4f8", "en": "SAVE TEAM", "zh-CN": "保存", "source": "main-sch.txt:150"}
+{"id": "58902ad129b4e2830a25", "en": "SAVE TEAM CONFIG", "zh-CN": "保存配置", "source": "main-sch.txt:156"}
+{"id": "ec43d5347abd85f27fe1", "en": "Save the game config to link team", "zh-CN": "保存游戏配置后即可关联队伍", "source": "manual"}
+{"id": "b5c120b316c237a0deab", "en": "Saved", "zh-CN": "地图已保存", "source": "main-sch.txt:466"}
+{"id": "e9f105a80abcb03b8fd8", "en": "Saved configs", "zh-CN": "已保存的配置", "source": "main-sch.txt:157"}
+{"id": "ea4bee9597b89d394e5c", "en": "SCALE", "zh-CN": "缩放", "source": "main-sch.txt:453"}
+{"id": "f102986b39effb31080a", "en": "Scale", "zh-CN": "缩放", "source": "main-sch.txt:672"}
+{"id": "c013d16c69db4225c619", "en": "SCALPEL", "zh-CN": "Scalpel 制导导弹", "source": "main-sch.txt:1027"}
+{"id": "7b91ca373e02afb0fdd5", "en": "Scenery Camera", "zh-CN": "背景相机", "source": "main-sch.txt:500"}
+{"id": "f79d97af1a5de1ed26ac", "en": "Scope Scroll Modifier", "zh-CN": "瞄具切换键", "source": "main-sch.txt:897"}
+{"id": "9632959f8f4c43e91487", "en": "SCRIPTED MISSION", "zh-CN": "脚本故事模式", "source": "main-sch.txt:117"}
+{"id": "7f55382219f0202c1b4f", "en": "Search...", "zh-CN": "搜索...", "source": "main-sch.txt:193"}
+{"id": "62f2ccfffcc5103eabb1", "en": "Secondary", "zh-CN": "副武器", "source": "manual"}
+{"id": "ed26e96090ce29ca901f", "en": "See Help.txt", "zh-CN": "参见 Help.txt", "source": "manual"}
+{"id": "b1c6774bfb4fe7f65999", "en": "SEED POUCH", "zh-CN": "种子袋", "source": "manual"}
+{"id": "6e4261695ad1aa36aac7", "en": "SELECT", "zh-CN": "选择", "source": "main-sch.txt:450"}
+{"id": "2a78025de6aae5e7ff88", "en": "Select", "zh-CN": "选择", "source": "main-sch.txt:450"}
+{"id": "b1a36d25d9633ed2ac04", "en": "select", "zh-CN": "选择", "source": "main-sch.txt:450"}
+{"id": "c261ae1f632a5d4470d9", "en": "Select an item", "zh-CN": "<b>选择一项工坊物品</b>", "source": "main-sch.txt:607"}
+{"id": "ea3feb4982360044afc0", "en": "SELECT CAMERA", "zh-CN": "定位相机", "source": "main-sch.txt:502"}
+{"id": "b742ad6de0c28e4617ea", "en": "Select Campaign\n", "zh-CN": "选择模式", "source": "main-sch.txt:49"}
+{"id": "d5023e73ecc52a163dcb", "en": "Select the scenery camera in the hierarchy.", "zh-CN": "在这里生成和定位进入地图时显示背景画面的相机的位置", "source": "main-sch.txt:501"}
+{"id": "02f6ea12816a9e7b8ce8", "en": "SETTINGS", "zh-CN": "编辑器设置", "source": "main-sch.txt:443"}
+{"id": "fe7a222aa9556f91bff5", "en": "SFX Volume", "zh-CN": "特效音效音量", "source": "main-sch.txt:830"}
+{"id": "1ed8f0748b4186f626eb", "en": "SHOP", "zh-CN": "商店", "source": "manual"}
+{"id": "d00aae6b7fbf77a4566d", "en": "Shop", "zh-CN": "商店", "source": "manual"}
+{"id": "a2e41642c904e437652b", "en": "Shop stuff", "zh-CN": "商店物品", "source": "manual"}
+{"id": "f5d61ead3eefbf5c0bff", "en": "Short", "zh-CN": "短小", "source": "main-sch.txt:133"}
+{"id": "044acdca1c06eb0c67ff", "en": "SHOW ALL", "zh-CN": "所有", "source": "main-sch.txt:232"}
+{"id": "98f7e9d029da36ebe4d6", "en": "Show autosaves", "zh-CN": "显示自动存档", "source": "main-sch.txt:430"}
+{"id": "59f422bd8eb541fc0b58", "en": "Show Control Hints", "zh-CN": "显示按键提示", "source": "main-sch.txt:848"}
+{"id": "256ef5daad9b45e3c622", "en": "SHUTDOWN", "zh-CN": "关闭游戏", "source": "main-sch.txt:351"}
+{"id": "5fa2dda5ed6137230de7", "en": "SIGNAL DMR", "zh-CN": "Signal DMR 射手步枪", "source": "main-sch.txt:998"}
+{"id": "1fc91201eedbfcb784e0", "en": "Skin", "zh-CN": "皮肤", "source": "main-sch.txt:171"}
+{"id": "2a0070d014bc41cb1fb0", "en": "skin", "zh-CN": "皮肤", "source": "main-sch.txt:171"}
+{"id": "74c46f59b6fdb43ce103", "en": "Skin Select", "zh-CN": "选择皮肤", "source": "main-sch.txt:174"}
+{"id": "dbea42796c6fa98fd3af", "en": "SKINS", "zh-CN": "皮肤", "source": "main-sch.txt:199"}
+{"id": "6ad446059a8bb8d8722e", "en": "SKIP", "zh-CN": "跳过", "source": "main_extra-sch.txt:141"}
+{"id": "42e93b9bb77d8a73e841", "en": "skip", "zh-CN": "跳过", "source": "main_extra-sch.txt:141"}
+{"id": "b148766a6ee96d83fd57", "en": "Skirmish", "zh-CN": "SKIRMISH死斗模式", "source": "main-sch.txt:122"}
+{"id": "a860c790aab0596e543d", "en": "SKIRMISH", "zh-CN": "SKIRMISH死斗模式", "source": "main-sch.txt:122"}
+{"id": "d9e45b480e46c6960720", "en": "SL-DEFENDER", "zh-CN": "SL-Defender 阻击步枪", "source": "main-sch.txt:1006"}
+{"id": "d4a5715560061aaffc0c", "en": "SLAM-R", "zh-CN": "Slam-R 榴弹发射器", "source": "main-sch.txt:1026"}
+{"id": "4bba7b80b82aa626cd8c", "en": "Slow Motion", "zh-CN": "子弹时间", "source": "main-sch.txt:883"}
+{"id": "74dc4b485158ef973dd7", "en": "SMALL", "zh-CN": "迷你", "source": "main-sch.txt:413"}
+{"id": "8dcdbfd3cdc611d8cc73", "en": "SMOKE", "zh-CN": "烟雾弹", "source": "main-sch.txt:390"}
+{"id": "04d588cb41b8022d1233", "en": "smoke", "zh-CN": "烟雾弹", "source": "main-sch.txt:390"}
+{"id": "25bd205e3aa02fad4f28", "en": "SMOKE GRENADE", "zh-CN": "烟雾弹", "source": "main-sch.txt:1034"}
+{"id": "7b29f4d3d29e3d6c0b8c", "en": "SMOOTH", "zh-CN": "平滑", "source": "main-sch.txt:746"}
+{"id": "da51938777726566b44a", "en": "Smooth", "zh-CN": "平滑", "source": "main-sch.txt:746"}
+{"id": "547fc8c58a18ebd66fee", "en": "Snap to Grid Size", "zh-CN": "?网格捕捉大小", "source": "main-sch.txt:562"}
+{"id": "acd5c2d6f0a5ce1334d2", "en": "Sniper Multiplier", "zh-CN": "狙击手倍率", "source": "manual"}
+{"id": "52844487eeaa8effea19", "en": "SOLD OUT", "zh-CN": "已售罄", "source": "manual"}
+{"id": "e81879f1fb7ab42fca8a", "en": "Some content could not be loaded:", "zh-CN": "以下内容无法加载：", "source": "manual"}
+{"id": "5bf8f1f0fa58a407ffec", "en": "Some settings can only be changed in the main menu!", "zh-CN": "某些设置只能在主菜单修改!", "source": "main-sch.txt:944"}
+{"id": "3bb80bd9e14997c2fb29", "en": "Some vehicle spawners are not inside the protection ring of any capture point", "zh-CN": "部分载具生成点未处于任何据点的保护范围内", "source": "manual"}
+{"id": "50115880e38c07682e5a", "en": "SPAWN", "zh-CN": "部署", "source": "manual"}
+{"id": "3693462991c2dc36ac61", "en": "Spawn Point", "zh-CN": "出生点", "source": "main-sch.txt:663"}
+{"id": "1261efa4bd64f3e04aad", "en": "SPAWNING IN", "zh-CN": "即将部署", "source": "manual"}
+{"id": "94424ddcbe29778d37a0", "en": "SPD", "zh-CN": "速度", "source": "main-sch.txt:393"}
+{"id": "de9704eeb7dc7d667903", "en": "SPEARHEAD", "zh-CN": "Spearhead 眩晕手榴弹", "source": "main-sch.txt:1033"}
+{"id": "52125b7753494541c3b9", "en": "Spec Ops", "zh-CN": "SPEC OPS特别行动模式", "source": "main-sch.txt:124"}
+{"id": "5c2c0f9db8d454d421b7", "en": "SPEC OPS", "zh-CN": "SPEC OPS特别行动模式", "source": "main-sch.txt:124"}
+{"id": "997c544f1be0a2dde15c", "en": "Special", "zh-CN": "特殊", "source": "manual"}
+{"id": "5b0ab9019cd7105b8f1a", "en": "Special Weapons", "zh-CN": "特殊武器", "source": "manual"}
+{"id": "6129de1e7508b8d412be", "en": "SPEED", "zh-CN": "速度", "source": "main-sch.txt:392"}
+{"id": "bbccb9c002d5ed599478", "en": "speed", "zh-CN": "速度", "source": "main-sch.txt:392"}
+{"id": "63309c5d580668fa778f", "en": "Splendid, that seems to be everything taken care of.", "zh-CN": "漂亮! 看来一切都解决了.", "source": "main_extra-sch.txt:55"}
+{"id": "037419e5a6fa8196d56a", "en": "Splendid.", "zh-CN": "精彩!", "source": "main_extra-sch.txt:53"}
+{"id": "17309a311021a39c1d2b", "en": "Splendid. Maybe I should give you a promotion...", "zh-CN": "棒极了! 也许我应该给你升职...", "source": "main_extra-sch.txt:25"}
+{"id": "fd04788626e5f87b3b22", "en": "Sprint", "zh-CN": "冲刺", "source": "main-sch.txt:871"}
+{"id": "fb9afa84739c3239a0f5", "en": "sprint", "zh-CN": "冲刺", "source": "main-sch.txt:871"}
+{"id": "ff5b4a1c381f367c27f2", "en": "Sprint\n", "zh-CN": "冲刺", "source": "main-sch.txt:871"}
+{"id": "9b168239c06621f3da9f", "en": "SQUAD - FOLLOW", "zh-CN": "小队状态 - 跟随中", "source": "main-sch.txt:367"}
+{"id": "4ec002fac2134f208c2f", "en": "SQUAD - GO TO", "zh-CN": "小队状态 - 前往目的地", "source": "main-sch.txt:368"}
+{"id": "2a6c4b650fdb2c4f73d7", "en": "SQUAD - HOLD", "zh-CN": "小队状态 - 待命", "source": "main-sch.txt:369"}
+{"id": "cc10863716129dc7abca", "en": "SQUAD LEADER KIT", "zh-CN": "小队战术望远镜", "source": "main-sch.txt:1042"}
+{"id": "5c6ee6b633a2206b2917", "en": "Squad Orders", "zh-CN": "小队面板", "source": "main-sch.txt:873"}
+{"id": "b4b8ed0ccdefe136be25", "en": "Stand by for exfil...", "zh-CN": "准备撤离...", "source": "main_extra-sch.txt:26"}
+{"id": "f6db4a368c052e1aa61b", "en": "Stand your ground soldiers, we need to finish this fight.", "zh-CN": "坚守阵地，战士们，我们必须结束这场战争.", "source": "main_extra-sch.txt:33"}
+{"id": "e4bb9f1ece9af9264a3b", "en": "Start", "zh-CN": "开始", "source": "main-sch.txt:59"}
+{"id": "39f17ec6ebcf3cec37a0", "en": "START", "zh-CN": "开始", "source": "main_extra-sch.txt:159"}
+{"id": "cced28c6dc3f99c2396a", "en": "start", "zh-CN": "开始", "source": "main-sch.txt:59"}
+{"id": "edc89c635497a0f357f0", "en": "START GAME", "zh-CN": "开始游戏", "source": "manual"}
+{"id": "db94bcc6459c98a60bb3", "en": "Start new", "zh-CN": "新建存档", "source": "main-sch.txt:52"}
+{"id": "611ea1dc5828bb52fa80", "en": "Starting Map", "zh-CN": "进入地图...", "source": "main-sch.txt:335"}
+{"id": "6a802bb1262dc0484d4e", "en": "STARTS IN 60", "zh-CN": "60 秒后开始", "source": "manual"}
+{"id": "920e413c7d411b61ef3e", "en": "Status", "zh-CN": "状态", "source": "manual"}
+{"id": "562cfc6a86ba29bd4437", "en": "Status...", "zh-CN": "状态……", "source": "manual"}
+{"id": "faf1e2e39a8e48bf7999", "en": "Stay low, eyes on incoming {0}.", "zh-CN": "压低身形，注意正在接近的 {0}。", "source": "manual"}
+{"id": "a1ccf89477b664499045", "en": "STEALTH", "zh-CN": "消音武器", "source": "main-sch.txt:987"}
+{"id": "3cf97a2877f2aba3a74f", "en": "Steam Workshop Uploader", "zh-CN": "Steam 创意工坊上传工具", "source": "manual"}
+{"id": "e1d687cfc987203554bd", "en": "Step 1. Validate", "zh-CN": "<b>第一步 可玩性检查</b>", "source": "main-sch.txt:599"}
+{"id": "76d3ef7111c19c3d5f5f", "en": "Step 2. Connect to Steam", "zh-CN": "<b>第二步 连接Steam</b>", "source": "main-sch.txt:601"}
+{"id": "65c6198ebcd11a19d304", "en": "Step 3. Create or select a Workshop item", "zh-CN": "<b>第三步 创建或选择工坊物品</b>", "source": "main-sch.txt:605"}
+{"id": "b09ac20e1480abfef2ce", "en": "Step 4. Enter item details", "zh-CN": "<b>第四步 创建或选择工坊物品</b>", "source": "main-sch.txt:611"}
+{"id": "56c0192de29f935e1e97", "en": "Step 5. Publish to Steam Workshop", "zh-CN": "<b>第五步 发布</b>", "source": "main-sch.txt:621"}
+{"id": "14f0f9082358a5c95c91", "en": "Stereo", "zh-CN": "立体声", "source": "main-sch.txt:832"}
+{"id": "6b27710dfaafdcec2b06", "en": "Strategy", "zh-CN": "策略", "source": "manual"}
+{"id": "7bd65d6253732781e903", "en": "Strategy cards", "zh-CN": "策略卡", "source": "manual"}
+{"id": "f44f9a8ccdcf5fc83f58", "en": "Subcategory", "zh-CN": "子类别", "source": "manual"}
+{"id": "c88a0b907419a70c27ab", "en": "Success", "zh-CN": "成功", "source": "main-sch.txt:629"}
+{"id": "a38639f4ddf7eea05201", "en": "Suggested map count: ", "zh-CN": "建议地图数量：", "source": "manual"}
+{"id": "7227ff284ce047c3a50b", "en": "Sun Direction", "zh-CN": "太阳方向(角度)", "source": "main-sch.txt:540"}
+{"id": "23dfbe68be618b57bdbf", "en": "Sun Pitch", "zh-CN": "太阳高度", "source": "main-sch.txt:542"}
+{"id": "1a40c3b58c7fba76659f", "en": "Sun Size", "zh-CN": "太阳大小", "source": "main-sch.txt:571"}
+{"id": "68632a7e671b38dcacc9", "en": "Sunlight Color", "zh-CN": "太阳光颜色", "source": "main-sch.txt:538"}
+{"id": "a42b8352b4c79f604f3c", "en": "SUPPORT", "zh-CN": "支援", "source": "main-sch.txt:990"}
+{"id": "be91940b79f469101df9", "en": "Support", "zh-CN": "支援", "source": "main-sch.txt:990"}
+{"id": "bed37ce0c7aa23d8d2b1", "en": "SURRENDER", "zh-CN": "投降", "source": "main-sch.txt:353"}
+{"id": "b7af4265c77cb616490a", "en": "Switch team", "zh-CN": "切换队伍", "source": "main-sch.txt:154"}
+{"id": "a1a1f85fb23302d0c1d4", "en": "SWITCH TEAM", "zh-CN": "切换队伍", "source": "main-sch.txt:238"}
+{"id": "67365f575fb9b0c1f2cc", "en": "Switch Team\nLoad Specific\n", "zh-CN": "切换队伍\n加载特定预设项", "source": "main-sch.txt:179"}
+{"id": "35df94b91d818ff3e0bc", "en": "Switch Team\nSwitch Slot\nPaint \nExtra Options\nCopy to Other Team\nChange Paint Option\nPaint All", "zh-CN": "切换队伍\n切换类型\n\n涂抹稀有度\n拓展菜单\n复制配置到隔壁\n\n选择稀有度 \n全部应用", "source": "main-sch.txt:195"}
+{"id": "6725e7bbcd28f3a8a586", "en": "System", "zh-CN": "系统", "source": "manual"}
+{"id": "8e5a3143184d6912bdd1", "en": "System Message", "zh-CN": "系统消息", "source": "manual"}
+{"id": "a54e2a6fd764041bdbd3", "en": "Tab\nA/D or </>\nLMB + Drag \nRMB on Image\nRMB on \"Switch Team\"\n1-4\nShift + 1-4", "zh-CN": "Tab键\nA和D或<和>\n鼠标左键图标并拖动 \n右键图标\n右键`切换队伍`按钮\n1-4\nShift键 + 1到4", "source": "main-sch.txt:194"}
+{"id": "ad64464bb04bbcdc5c18", "en": "Tab / Scroll\nRMB on Load Team", "zh-CN": "Tab键或滚轮\n右键预设列表的选项", "source": "main-sch.txt:178"}
+{"id": "18be3a982d05d90868e8", "en": "TALON team plants explosives on the airstrip platform, but just when they are done they are attacked.\n\nMeanwhile the Eagle soldiers are waiting for the platform to detonate, unable to communicate with TALON. Suddenly, a big explosion tears the airstrip in two and assault force starts their attack on the citadel...", "zh-CN": "鹰爪小队在简易机场平台上放置了炸药, 但就在完成时, 他们遭到了袭击.\n\n与此同时, Eagle士兵正在等待平台引爆, 无法与鹰爪通信. 突然, 一场大爆炸将简易机场炸成两半, 突击队开始对城堡发动袭击... (下面还有!)", "source": "main_extra-sch.txt:145"}
+{"id": "83fffecd812d65c2a180", "en": "TALON? Come in TALON...\nTAAAALOOOOOOOOOON!", "zh-CN": "鹰爪? 有人能听到吗...\n鹰爪!!!", "source": "main_extra-sch.txt:27"}
+{"id": "110c59ad10063cf0964b", "en": "TANK", "zh-CN": "坦克", "source": "main-sch.txt:222"}
+{"id": "534120007afb3fa802ab", "en": "Targets spotted at {0}.", "zh-CN": "在 {0} 发现目标。", "source": "manual"}
+{"id": "217537849a497b5b4d65", "en": "TEAM\n", "zh-CN": "队伍\n", "source": "manual"}
+{"id": "f6ca022e492e43bc1c7b", "en": "TEAM CONFIG", "zh-CN": "队伍配置", "source": "main-sch.txt:148"}
+{"id": "c13ef2c0520f9e08b405", "en": "team config 1", "zh-CN": "队伍配置 1", "source": "manual"}
+{"id": "ae4e4c87db651ead7a9a", "en": "team config 2", "zh-CN": "队伍配置 2", "source": "manual"}
+{"id": "720e41b220b10b06fd83", "en": "TEAM CONFIGURATION", "zh-CN": "队伍配置", "source": "main-sch.txt:166"}
+{"id": "c8bf921cdeca102d43f0", "en": "TEAM EAGLE", "zh-CN": "雄鹰队", "source": "manual"}
+{"id": "f665400284814d5d0f91", "en": "TEAM HAS UNSAVED CHANGES!", "zh-CN": "队伍有未保存的更改！", "source": "manual"}
+{"id": "082336d3fee144540c97", "en": "Team is on board, returning to base!", "zh-CN": "小队已登机, 准备返回!", "source": "main_extra-sch.txt:74"}
+{"id": "c7507a5de9fbc99e840a", "en": "TEAM NAME", "zh-CN": "队伍名", "source": "main-sch.txt:169"}
+{"id": "d64b93651433df8cb029", "en": "TEAM RAVEN", "zh-CN": "渡鸦队", "source": "manual"}
+{"id": "fa42e169c3507b0977d5", "en": "TELEPORT", "zh-CN": "传送", "source": "manual"}
+{"id": "67425801bf1a60fe7ca3", "en": "temple", "zh-CN": "Temple雪地神庙", "source": "main-sch.txt:107"}
+{"id": "529f0e5f4761eca45b90", "en": "terms of service", "zh-CN": "服务条款", "source": "manual"}
+{"id": "5dd6e0396c9df27d3535", "en": "Terrain", "zh-CN": "地形", "source": "main-sch.txt:518"}
+{"id": "d83311e42a584c230a57", "en": "TERRAIN", "zh-CN": "地形", "source": "main-sch.txt:454"}
+{"id": "84088805e145b555f349", "en": "terrain", "zh-CN": "地形", "source": "main-sch.txt:454"}
+{"id": "b86e7b1c441f815d758b", "en": "Terrain ", "zh-CN": "地形", "source": "main-sch.txt:454"}
+{"id": "9e5617f35c38bef2b36e", "en": "Terrain Quality", "zh-CN": "地形质量", "source": "main-sch.txt:966"}
+{"id": "67d64827ba957fde6c01", "en": "TERRAIN TOOL", "zh-CN": "地形绘制", "source": "main-sch.txt:743"}
+{"id": "71988c4d8e0803ba4519", "en": "Text", "zh-CN": "文本", "source": "manual"}
+{"id": "e4ba216b53e675d3ce45", "en": "TEXT", "zh-CN": "文本", "source": "manual"}
+{"id": "a3ccd47ed1a084c825c6", "en": "Texture Name", "zh-CN": "纹理名称", "source": "manual"}
+{"id": "52769c947dd942aad901", "en": "That flare attracted a nearby patrol.", "zh-CN": "这颗信号弹吸引了附近的巡逻队.", "source": "main_extra-sch.txt:39"}
+{"id": "f4ad801c06b7ddb2990c", "en": "That should give you an edge today.", "zh-CN": "这应该会给你们带来优势.", "source": "main_extra-sch.txt:21"}
+{"id": "1dca6c2ac2882bfed8f0", "en": "That's the target officer.", "zh-CN": "那是目标指挥官.", "source": "main_extra-sch.txt:36"}
+{"id": "b6a669493ddd23798d2b", "en": "The area is clear!", "zh-CN": "区域已清空!", "source": "main_extra-sch.txt:61"}
+{"id": "84d8ce3e09496edb1584", "en": "The bots will move from capture point to capture point in the order set on this page.\n\nThis is also where you decide if capture points are accessable by boat and land vehicles.", "zh-CN": "Bot将按照此页面设置的顺序在据点之间移动.\n\n这也决定每个据点之间,Bot是否可由船只和陆地载具进入.", "source": "main-sch.txt:485"}
+{"id": "7d9e22acedd6056b5053", "en": "The enemy squad at {0} are leaving their posts.", "zh-CN": "{0} 的敌方小队正在离开岗位。", "source": "manual"}
+{"id": "494f303051fdccde4e30", "en": "The game must be restarted for Audio changes to take effect!", "zh-CN": "重启游戏来应用音频输出更改!", "source": "main-sch.txt:837"}
+{"id": "8fbecb28eea407d238db", "en": "The mutators in the folder will be added automatically as Build In Mutators, this is for testing mutators without having to start the game with mods.", "zh-CN": "此目录下的MODS会自动作为内建Mutators加载, 用于测试模式时的无模组启动模式.", "source": "ravenm-sch.txt:16"}
+{"id": "d63324d4650cfd359878", "en": "The pathfinding graph is necessary to play the map. But it can be slow to generate. You can leave the option disabled while building your map to speed up the saving process. Remember to save with pathfinding enabled from time to time.", "zh-CN": "NAV-MESH对bot是必须的, 你可以暂时关闭该选项或者直接按 Ctrl+S 来加快保存速度, 但最后导出时一定要记得打开!", "source": "main-sch.txt:469"}
+{"id": "e58b5f8e1feb83bf334a", "en": "The soldiers approach the rubble at the far end of the hangar. What do they find??? You'll have to wait until the cutscene is done :)\n\nThanks for trying out this mission! It's still a WIP so expect things to be polished up over time!", "zh-CN": "Eagle士兵们走近机库尽头的土堆. 他们发现了什么??? 你必须等待过场动画结束 :)\n\n感谢你尝试了这个故事模式! 它依旧相当早期, 所以敬请期待更好的下一版本(或篇章)!\n(此时可以手动结束游戏)", "source": "main_extra-sch.txt:146"}
+{"id": "1df3129f778aa09aa812", "en": "This build is for testing custom vehicles - this feature is still a work in progress and may be buggy!\n\nPLEASE NOTE: To use modded vehicles, click the Vehicle Switch button in the Instant Action menu, then load an installed vehicle mod preset!\n\nYou can always switch to the game's stable branch for a less buggy experience!\n\nThank you!", "zh-CN": "此版本用于测试自定义载具。该功能仍在开发中，可能会遇到问题！\n\n使用载具模组时，请在即时战斗菜单点击载具切换按钮，再加载已安装的载具模组预设。\n\n你可以随时切回稳定分支，减少遇到问题的机会。\n\n谢谢！", "source": "manual"}
+{"id": "0bc17b04b34663e6b657", "en": "This game config has unsaved changes", "zh-CN": "此游戏配置有未保存的更改", "source": "manual"}
+{"id": "9526d36e7c75e7e7c5c0", "en": "This image shows up in the Workshop and on the level select screen.", "zh-CN": "这个图片将作为物品和主菜单地图选择处的封面", "source": "main-sch.txt:619"}
+{"id": "5e348a1805e73908607d", "en": "This Lobby Has Password", "zh-CN": "此房间设有密码", "source": "manual"}
+{"id": "cdc610644cb5b44a4121", "en": "This peculiar key card must lead to somewhere...\nOnly question is where to?", "zh-CN": "这张古怪的门禁卡一定能打开某处的门……\n问题是，在哪儿呢？", "source": "manual"}
+{"id": "9bd5976c33a931c1eadf", "en": "This team has unsaved changes.", "zh-CN": "这支队伍有未保存的更改。", "source": "manual"}
+{"id": "dc4deaa30c0abf26db90", "en": "This team is part of a game config. Saving the team will change the associated game config", "zh-CN": "该队伍属于一个游戏配置。保存队伍会修改关联的游戏配置", "source": "manual"}
+{"id": "1f43e58ff2f016f417ca", "en": "THUMPER", "zh-CN": "Thumper 榴弹发射器", "source": "main-sch.txt:1037"}
+{"id": "5d106b1ed4249f057bd2", "en": "TITLE", "zh-CN": "标题", "source": "manual"}
+{"id": "e05e29012b70da26353e", "en": "To change names, edit the botnames.txt file found in ", "zh-CN": "要更改名称，请编辑位于以下路径的 botnames.txt 文件：", "source": "manual"}
+{"id": "3d03a1dea561d0dbeadf", "en": "Toggle", "zh-CN": "切换", "source": "manual"}
+{"id": "ba219879766638119481", "en": "Toggle Aim", "zh-CN": "单击瞄准(原为长按保持冲刺)", "source": "main-sch.txt:851"}
+{"id": "365323ca8b73161e4ca4", "en": "TOGGLE ALL", "zh-CN": "全选", "source": "main-sch.txt:269"}
+{"id": "c1470f5f49819abf427b", "en": "Toggle Console", "zh-CN": "打开控制台", "source": "main-sch.txt:922"}
+{"id": "dad85efadc424784587f", "en": "Toggle Crouch", "zh-CN": "单击切换半蹲(原为长按保持半蹲)", "source": "main-sch.txt:849"}
+{"id": "75bfb5d23ad90a050dec", "en": "Toggle Night Vision", "zh-CN": "夜视仪", "source": "main-sch.txt:875"}
+{"id": "a8b27b15e08f56b08979", "en": "Toggle Sprint", "zh-CN": "单击冲刺(原为长按保持冲刺)", "source": "main-sch.txt:850"}
+{"id": "91b097d7d4c6a45d9fbe", "en": "TOOL", "zh-CN": "工具", "source": "manual"}
+{"id": "e91415df4b3413ee0074", "en": "Total bots", "zh-CN": "机器人总数", "source": "manual"}
+{"id": "89b73a9c91b4d24bec6a", "en": "TOTAL EARNINGS", "zh-CN": "共", "source": "main-sch.txt:806"}
+{"id": "2427b21990ab3eb4b445", "en": "TRACK WARNING", "zh-CN": "追踪警告", "source": "manual"}
+{"id": "127d8c7df27ba4cc9da1", "en": "TRACTOR KEYS", "zh-CN": "拖拉机钥匙", "source": "manual"}
+{"id": "afd49557e6a7de03d17b", "en": "TRANSPORT BOAT", "zh-CN": "运输艇", "source": "main-sch.txt:227"}
+{"id": "8de852b48d5b44a03f6c", "en": "TRANSPORT HELI", "zh-CN": "运输直升机", "source": "main-sch.txt:224"}
+{"id": "109d6f455ed8c31a4919", "en": "Trees", "zh-CN": "树", "source": "main-sch.txt:652"}
+{"id": "94a35fdc30df7d129a44", "en": "tunnel", "zh-CN": "Tunnel隧道", "source": "main-sch.txt:111"}
+{"id": "0fac0ce3d81b3f9444a1", "en": "Turn Log", "zh-CN": "回合日志", "source": "manual"}
+{"id": "77adc2611e01d2df94e0", "en": "TURRET", "zh-CN": "炮塔", "source": "manual"}
+{"id": "c42fa6d500b53c1d7e34", "en": "twin islands", "zh-CN": "Twin Islands双子岛", "source": "main-sch.txt:110"}
+{"id": "a90bab6ff81b3d09accd", "en": "TYPE", "zh-CN": "类型", "source": "main-sch.txt:233"}
+{"id": "baaddf70fb5d432b8bd9", "en": "Type", "zh-CN": "类型", "source": "main-sch.txt:233"}
+{"id": "1303c06b0b014d0ce7b9", "en": "type", "zh-CN": "类型", "source": "main-sch.txt:233"}
+{"id": "23759997b3c59884dc4c", "en": "UNKNOWN", "zh-CN": "未知", "source": "main-sch.txt:512"}
+{"id": "b764cdc0eab713746721", "en": "Unknown", "zh-CN": "未知", "source": "main-sch.txt:512"}
+{"id": "b23a6a8439c0dde55158", "en": "unknown", "zh-CN": "未知", "source": "main-sch.txt:512"}
+{"id": "1bdeaa4f9eb189ef307a", "en": "Unknown map", "zh-CN": "未知地图", "source": "manual"}
+{"id": "09911d6fa2916d466125", "en": "UNLOCK", "zh-CN": "解锁", "source": "manual"}
+{"id": "78619abf27ba660ceac8", "en": "Unlock aerial", "zh-CN": "解锁空中载具", "source": "manual"}
+{"id": "e25c8023ff1563294da6", "en": "Unlock Anti tank", "zh-CN": "解锁反坦克武器", "source": "manual"}
+{"id": "e8cbbc03fd73676a41e1", "en": "Unlock Assault", "zh-CN": "解锁突击武器", "source": "manual"}
+{"id": "95001d095b5a5bfd3b01", "en": "Unlock ground", "zh-CN": "解锁地面载具", "source": "manual"}
+{"id": "58ce4247a66a031e0cff", "en": "Unlock Naval", "zh-CN": "解锁海上载具", "source": "manual"}
+{"id": "01328b0f6322be9b3444", "en": "Unlock Special", "zh-CN": "解锁特殊武器", "source": "manual"}
+{"id": "7891fb010be91b0d9084", "en": "Unlock Utility", "zh-CN": "解锁辅助武器", "source": "manual"}
+{"id": "82ecc018e001847bf193", "en": "Unlocked ground vehicles in shop", "zh-CN": "商店已解锁地面载具", "source": "manual"}
+{"id": "936db458731fd4c510be", "en": "Unpacking Data", "zh-CN": "解读数据...", "source": "main-sch.txt:340"}
+{"id": "13a05868312e6711011f", "en": "UP/DOWN", "zh-CN": "上／下", "source": "manual"}
+{"id": "33b9996f352f858f1381", "en": "Upload the level and publish it on the Steam Workshop. Take a moment to verify that everything is correctly entered. Blank fields are not updated (they will use their previous value if one exists on the Steam Workshop.)", "zh-CN": "上传此地图到工坊, 记得检查是不是东西都填对了 (留空处不会更新)", "source": "main-sch.txt:622"}
+{"id": "77cfbe9f0bee79e794ae", "en": "Upload this level to the Steam Workshop", "zh-CN": "发布地图到创意工坊", "source": "main-sch.txt:598"}
+{"id": "20707067cdd8eca34554", "en": "UPLOAD TO", "zh-CN": "上传至", "source": "manual"}
+{"id": "fe75b147bd239d7d62a9", "en": "UPLOAD TO WORKSHOP", "zh-CN": "上传到创意工坊", "source": "manual"}
+{"id": "b79591b71931aef5b643", "en": "UPLOADING", "zh-CN": "上传中", "source": "main-sch.txt:628"}
+{"id": "2adb6dd3b0ead949acaf", "en": "Uploading item to Steam Workshop", "zh-CN": "上传中", "source": "main-sch.txt:627"}
+{"id": "c36d819e7bc6d2b7da51", "en": "Use", "zh-CN": "与物品交互", "source": "main-sch.txt:882"}
+{"id": "e89c4086f367878574a0", "en": "Usually 40 to 60 depending on level size", "zh-CN": "通常为 40 至 60，具体取决于地图大小", "source": "manual"}
+{"id": "9450d833fa7707c73e6a", "en": "Utility", "zh-CN": "辅助", "source": "manual"}
+{"id": "4ccfd2824e534842830f", "en": "Utility Weapons", "zh-CN": "辅助武器", "source": "manual"}
+{"id": "2379820000884d258e7b", "en": "V Sync", "zh-CN": "垂直同步", "source": "main-sch.txt:954"}
+{"id": "d9f1eddaa5173087bf97", "en": "V-SPD", "zh-CN": "垂直速度", "source": "main-sch.txt:399"}
+{"id": "a6d1d6887f9f70e93f00", "en": "Validate this map prior to publication", "zh-CN": "检查地图是否满足可游玩要求", "source": "main-sch.txt:591"}
+{"id": "b154fe89f7f9a78bff7a", "en": "Vegetation Density\n", "zh-CN": "植被密度", "source": "main-sch.txt:970"}
+{"id": "e6d15db3bd31278b0120", "en": "Vegetation Draw Distance\n", "zh-CN": "植被渲染范围", "source": "main-sch.txt:972"}
+{"id": "a62394ba4acc97cd00f7", "en": "Vehicle", "zh-CN": "载具", "source": "main-sch.txt:674"}
+{"id": "2ebd7ba49a638c7db085", "en": "VEHICLE", "zh-CN": "载具", "source": "main-sch.txt:674"}
+{"id": "2db3c52990688341d5fe", "en": "Vehicle ", "zh-CN": "载具", "source": "main-sch.txt:674"}
+{"id": "7ee24bded1e720c2e5c6", "en": "Vehicle Camera", "zh-CN": "载具第三人称视角", "source": "main-sch.txt:899"}
+{"id": "8b96b2bbc3334d8747a6", "en": "Vehicle Countermeasures", "zh-CN": "载具热诱弹", "source": "main-sch.txt:900"}
+{"id": "aa7f1c1bfac9536d6e76", "en": "Vehicle Seat 1", "zh-CN": "武器座位1", "source": "main-sch.txt:901"}
+{"id": "0ea77812f27be9fe546f", "en": "Vehicle Seat 2", "zh-CN": "武器座位2", "source": "main-sch.txt:902"}
+{"id": "820e416681fd6b67b1e9", "en": "Vehicle Seat 3", "zh-CN": "武器座位3", "source": "main-sch.txt:903"}
+{"id": "7ff34b594388190b1212", "en": "Vehicle Seat 4", "zh-CN": "武器座位4", "source": "main-sch.txt:904"}
+{"id": "cea515f96409d636a8a1", "en": "Vehicle Seat 5", "zh-CN": "武器座位5", "source": "main-sch.txt:905"}
+{"id": "f28619374a7c79f4d7a0", "en": "Vehicle Seat 6", "zh-CN": "武器座位6", "source": "main-sch.txt:906"}
+{"id": "8192a8ee266f9b9c5e96", "en": "Vehicle Seat 7", "zh-CN": "武器座位7", "source": "main-sch.txt:907"}
+{"id": "0569400e5d266df8fdef", "en": "Vehicle Select", "zh-CN": "选择载具", "source": "main-sch.txt:176"}
+{"id": "e3ed01b00b9efdfe92c5", "en": "VEHICLE SLOT:", "zh-CN": "载具", "source": "main-sch.txt:216"}
+{"id": "5e2a9605178851062edb", "en": "Vehicle Spawner", "zh-CN": "载具生成器", "source": "main-sch.txt:665"}
+{"id": "6be1afc4b151a261a5ec", "en": "Vehicle Spawns:", "zh-CN": "载具生成点：", "source": "manual"}
+{"id": "4d0c62898132438e1785", "en": "vehicle testing", "zh-CN": "Vehicle Testing载具测试地图", "source": "main-sch.txt:112"}
+{"id": "585046b1492b422d1d90", "en": "Vehicle transport", "zh-CN": "载具运输", "source": "manual"}
+{"id": "b85bda910235dcbfcefd", "en": "VEHICLES", "zh-CN": "载具", "source": "main-sch.txt:173"}
+{"id": "9113796a52c0df37c55b", "en": "Vehicles", "zh-CN": "载具", "source": "main-sch.txt:173"}
+{"id": "2eb638f9c486fb4979f4", "en": "VEHICLES DESTROYED:\nGROUND x6\nNAVAL x3\nAERIAL x2", "zh-CN": "摧毁载具：\n地面 x6\n海上 x3\n空中 x2", "source": "manual"}
+{"id": "bd674a3a2aa23dcd8e81", "en": "VEHICLES DESTROYED: <br>GROUND  x", "zh-CN": "摧毁载具：<br>地面 x", "source": "manual"}
+{"id": "d587e34e6065d2f114de", "en": "VEHICLES DESTROYED: <br>GROUND  x0", "zh-CN": "摧毁载具：<br>地面 x0", "source": "manual"}
+{"id": "b9480f97d5d45330b6f1", "en": "VERSION INFO", "zh-CN": "版本信息", "source": "manual"}
+{"id": "29cc6f0a0f6a132e446a", "en": "VICTORY", "zh-CN": "胜利", "source": "main-sch.txt:381"}
+{"id": "65b2f9ec331fc7267fd3", "en": "VIDEO", "zh-CN": "视频输出", "source": "main-sch.txt:815"}
+{"id": "9eb9f61a34fd25520fff", "en": "View Map\n", "zh-CN": "查看小地图", "source": "main-sch.txt:885"}
+{"id": "ac57b3a5f8645b878bd3", "en": "View Scoreboard\n", "zh-CN": "查看计分板", "source": "main-sch.txt:886"}
+{"id": "b5e8735ee36c31a8e39d", "en": "Virtual Cores", "zh-CN": "逻辑核心数", "source": "manual"}
+{"id": "62d7a6b1211d627650e2", "en": "volume", "zh-CN": "音量", "source": "main-sch.txt:722"}
+{"id": "de956947095b0d2d6b37", "en": "VRAM", "zh-CN": "显存", "source": "manual"}
+{"id": "8db1a2e199a2464612e8", "en": "VS", "zh-CN": "对阵", "source": "manual"}
+{"id": "4f618185f2ea52536359", "en": "WAIT", "zh-CN": "等待", "source": "manual"}
+{"id": "5ac01fbf8584ad8f9baf", "en": "WAOW", "zh-CN": "哇哦", "source": "manual"}
+{"id": "ad9625ce87e4b0cb0483", "en": "WARNING: MOD CONTENT LOADED", "zh-CN": "警告：已加载模组内容", "source": "manual"}
+{"id": "7ca7dea906800f87091b", "en": "Water", "zh-CN": "水路可通", "source": "main-sch.txt:487"}
+{"id": "f7d918a69844f5d012bd", "en": "Water Level", "zh-CN": "海平面高度", "source": "main-sch.txt:534"}
+{"id": "893f28780d99767b118e", "en": "WAVE 1: 1/20", "zh-CN": "第 1 波：1/20", "source": "manual"}
+{"id": "a588551626dd7ab1c0de", "en": "WAVES CLEARED - 0/7\n\nSKELETONS PURGED - 777\nPURGED BY YOU - 20\n\n\n\nPRESS ENTER TO TRY AGAIN!", "zh-CN": "已完成波次 - 0/7\n\n已消灭骷髅 - 777\n你消灭的数量 - 20\n\n\n\n按回车键重试！", "source": "manual"}
+{"id": "4e6fab3b389baeed1182", "en": "We are taking fire!", "zh-CN": "我们遭到了攻击！", "source": "main_extra-sch.txt:58"}
+{"id": "f244f8e02f34629302b5", "en": "We neutralized an enemy patrol.", "zh-CN": "我们歼灭了巡逻队!", "source": "main_extra-sch.txt:67"}
+{"id": "e4660197ede8282b5141", "en": "We neutralized the target officer!", "zh-CN": "我们刺杀了目标通讯指挥员!", "source": "main_extra-sch.txt:59"}
+{"id": "673091be3b1e0c7c3f8b", "en": "We took out the target vehicle!", "zh-CN": "我们了摧毁目标载具!", "source": "main_extra-sch.txt:60"}
+{"id": "ae75b2880b5b5e401de3", "en": "WEAPON", "zh-CN": "武器", "source": "manual"}
+{"id": "c68fef1abac63a835383", "en": "weapon", "zh-CN": "武器", "source": "manual"}
+{"id": "b6f7a2bfc8f5a043400f", "en": "Weapon 1", "zh-CN": "武器槽1", "source": "main-sch.txt:887"}
+{"id": "bee9b2b8088c0fe5e330", "en": "Weapon 2", "zh-CN": "武器槽2", "source": "main-sch.txt:888"}
+{"id": "63a735f34549ed34e00a", "en": "Weapon 3", "zh-CN": "武器槽3", "source": "main-sch.txt:889"}
+{"id": "9aab8d8f5b7ba4aff2e3", "en": "Weapon 4", "zh-CN": "武器槽4", "source": "main-sch.txt:890"}
+{"id": "e61bafd6ddd5e558260a", "en": "Weapon 5", "zh-CN": "武器槽5", "source": "main-sch.txt:891"}
+{"id": "6b62993fce893839a05d", "en": "Weapon Select", "zh-CN": "选择武器", "source": "main-sch.txt:175"}
+{"id": "1660035786eb5a573ce8", "en": "Weapon slot:", "zh-CN": "武器", "source": "main-sch.txt:203"}
+{"id": "e8144b1fafeed56bf5a7", "en": "WEAPONS", "zh-CN": "武器", "source": "main-sch.txt:172"}
+{"id": "aafc7b0e9b9e48bdd9f8", "en": "Weapons", "zh-CN": "武器", "source": "main-sch.txt:172"}
+{"id": "167a79b5d437ac9ac3df", "en": "weapons", "zh-CN": "武器", "source": "main-sch.txt:172"}
+{"id": "c57cafe4a4f16545a637", "en": "Weather Effects", "zh-CN": "天气效果", "source": "main-sch.txt:975"}
+{"id": "0f92be0c4b13ce9b1adc", "en": "WIN", "zh-CN": "战利品", "source": "main-sch.txt:798"}
+{"id": "145006b90bafb06db107", "en": "Win Game", "zh-CN": "判胜", "source": "manual"}
+{"id": "78ae647dc5544d227130", "en": "World", "zh-CN": "世界环境", "source": "main-sch.txt:533"}
+{"id": "22290a0d93af28ba0b13", "en": "World cards", "zh-CN": "战略地图卡", "source": "manual"}
+{"id": "7c40cb784e29bea5288c", "en": "WRENCH", "zh-CN": "扳手", "source": "main-sch.txt:1040"}
+{"id": "f9171164593756e56fb1", "en": "YES", "zh-CN": "是", "source": "main-sch.txt:461"}
+{"id": "8a798890fe93817163b1", "en": "yes", "zh-CN": "是", "source": "main-sch.txt:461"}
+{"id": "927580bf287560d4a26a", "en": "Yes\n", "zh-CN": "是", "source": "main-sch.txt:461"}
+{"id": "f15431b30d68b82fd69b", "en": "You can do it, <team=teamf>!", "zh-CN": "你们能行，<team=teamf>！", "source": "manual"}
+{"id": "e74cc553b82df10a0bc8", "en": "YOU DIED", "zh-CN": "你阵亡了", "source": "manual"}
+{"id": "630f22ce22fe83f05324", "en": "You have an inbound {0}.", "zh-CN": "有一辆 {0} 正向你们接近。", "source": "manual"}
+{"id": "d755c14b2a93f4d69383", "en": "You're about to delete a save file.", "zh-CN": "即将删除一个存档。", "source": "manual"}
+{"id": "e7545a461bb2f150a444", "en": "Your level name", "zh-CN": "你地图的名字", "source": "main-sch.txt:508"}
+{"id": "0e1708b3597998d9aa12", "en": "Your level was successfully published on the Steam Workshop!\r\n\r\nPlease visit the workshop page and verify the submited values. A browser window should open automatically.", "zh-CN": "已上传!\n\n请访问工坊并检查, Steam窗口应该已经打开", "source": "main-sch.txt:630"}
+{"id": "e4bcacf633a24bc23ce0", "en": "YOUR TURN", "zh-CN": "你的回合", "source": "manual"}
+{"id": "2a47150b4c6497bdfffc", "en": "Your very own military detective badge!\n\nUse it to show your authority to others and make them speak, they might have some valuable info.", "zh-CN": "属于你的军事侦探徽章！\n\n亮出徽章表明身份，让别人开口，他们或许知道些有用的消息。", "source": "manual"}
+{"id": "b842a849cdda253cb5b9", "en": "ZOOM", "zh-CN": "缩放", "source": "manual"}
+{"id": "1e2736dc12840bbb5581", "en": "{0} is clear!", "zh-CN": "{0} 安全！", "source": "manual"}
+{"id": "ca264fe0d7cea85098cf", "en": "{0}: PLANT EXPLOSIVE ({1}s)", "zh-CN": "{0}：安放炸药（{1} 秒）", "source": "manual"}
+{"id": "bc7ee4eda89f58e7fa3b", "en": "​Search Results", "zh-CN": "搜索结果", "source": "main-sch.txt:636"}
+{"id": "2f723f83dfb8107fa3ab", "en": "EARLY ACCESS BUILD 41", "zh-CN": "抢先体验版本 41", "source": "manual"}
+{"id": "1927e126c6dfa8ca8236", "en": "Conquest", "zh-CN": "战役模式", "source": "main-sch.txt:39（运行时大小写变体）"}
+{"id": "7c05a648322df7740124", "en": "Play cards to gain the upper hand and face off against your enemy in battle. Strategically deploy and move your army to conquer the world!", "zh-CN": "打出卡牌抢占先机，在战场上与敌军交锋。部署和调动部队，征服世界！", "source": "manual"}
+{"id": "bbe40cf16204f7e8b23c", "en": "Become part of something bigger than yourself. ", "zh-CN": "为比个人更远大的目标而战。", "source": "manual"}
+{"id": "b357c80c5d024fd02f19", "en": "+5 recruit points this turn. ", "zh-CN": "本回合获得 5 点招募点数。", "source": "manual"}
+{"id": "d7b0bbea3a935222c419", "en": "WORLD", "zh-CN": "世界", "source": "manual"}
+{"id": "1edc399d968c58faff6c", "en": "Recruitment Drive", "zh-CN": "征兵动员", "source": "manual"}
+{"id": "f760caf4322a87afbf2f", "en": "Marching toward a common goal.", "zh-CN": "向着共同的目标进军。", "source": "manual"}
+{"id": "e741bfa23a7177138bb9", "en": "Your troops get +1 movement range.", "zh-CN": "你的部队移动距离 +1。", "source": "manual"}
+{"id": "fc31dd9cc8eab7d5c60b", "en": "Mobilization", "zh-CN": "动员", "source": "manual"}
+{"id": "0135d2b62f0f7eef2738", "en": "The trumpet wakes you from your slumber, it is the break of dawn.", "zh-CN": "破晓时分，号声将你从睡梦中唤醒。", "source": "manual"}
+{"id": "8ec6ea082601e51c4069", "en": "Wake up all resting troops on target territory.", "zh-CN": "唤醒目标领土上所有正在休整的部队。", "source": "manual"}
+{"id": "ee45ffc0ee400b2323fd", "en": "STRATEGY", "zh-CN": "策略", "source": "manual"}
+{"id": "d82acaf93991595e5590", "en": "Reveille", "zh-CN": "起床号", "source": "manual"}
+{"id": "e1e860a1bca3e3d1e94a", "en": "KABOOM!!!", "zh-CN": "轰！！！", "source": "manual"}
+{"id": "cf70507ba3abf2c2e41c", "en": "Destroy one enemy troop on target enemy territory.", "zh-CN": "消灭目标敌方领土上的一支敌军。", "source": "manual"}
+{"id": "321dab4b473bf5c5ad3b", "en": "Precision Strike", "zh-CN": "精确打击", "source": "manual"}
+{"id": "bbe787500336338e4fed", "en": "\"She's all fueled up and ready to go, sir!\" - Grunt 6767", "zh-CN": "“油加满了，随时可以出发，长官！”——士兵 6767", "source": "manual"}
+{"id": "9541cd5328a529ff3bca", "en": "Target troops get +3 movement range.", "zh-CN": "目标部队移动距离 +3。", "source": "manual"}
+{"id": "3fa4b34808caa9f03890", "en": "Vehicle Transport", "zh-CN": "载具运输", "source": "manual"}
+{"id": "9a50bf6729f810a26993", "en": "A balanced diet is good for your you.", "zh-CN": "均衡饮食有益健康。", "source": "manual"}
+{"id": "237d338cc21312cf726a", "en": "Allied troops spawn with 50% more health.", "zh-CN": "友军部署时生命值提高 50%。", "source": "manual"}
+{"id": "c31041598baf6800955f", "en": "COMBAT", "zh-CN": "战斗", "source": "manual"}
+{"id": "16023551790f28c35526", "en": "Well Nourished", "zh-CN": "营养充足", "source": "manual"}
+{"id": "98e6b207ad08a7d5b513", "en": "The new training regimen is yielding very promising results.", "zh-CN": "新的训练计划已初见成效。", "source": "manual"}
+{"id": "04842140f21e5ed26042", "en": "Your troops gain increased movement speed and are less likely to loose their balance.", "zh-CN": "你的部队移动更快，也更不容易失去平衡。", "source": "manual"}
+{"id": "9d2621fb2007895f5e85", "en": "Aerobics", "zh-CN": "有氧训练", "source": "manual"}
+{"id": "6cf35ba649001541d4d7", "en": "Aching bodies, hungry stomachs, lack of rest. Such is the lige of a grunt.", "zh-CN": "浑身酸痛、饥肠辘辘，又没休息够。这就是普通士兵的日子。", "source": "manual"}
+{"id": "b7f6555d284d7b5289f3", "en": "Enemy troops spawn at half health.", "zh-CN": "敌军部署时只有一半生命值。", "source": "manual"}
+{"id": "c52628035ebf5f7e96b3", "en": "Exhaustion", "zh-CN": "精疲力竭", "source": "manual"}
+{"id": "764c184d8eee880c7ac3", "en": "\"TANKS A LOT!\"", "zh-CN": "“坦克大礼！”", "source": "manual"}
+{"id": "8c3dc1d64dbc14b872ae", "en": "A battalion of tanks joins the fight.", "zh-CN": "一个坦克营加入战斗。", "source": "manual"}
+{"id": "dcc7e8d05def4abc2d52", "en": "Tank Battalion", "zh-CN": "坦克营", "source": "manual"}
+{"id": "027bce20827fa69a9a4b", "en": "<b>-World</b>", "zh-CN": "<b>-世界环境</b>", "source": "main-sch.txt:533（场景 36 复用）"}
+{"id": "0d81bde80d06b9109789", "en": "SUPERNOVA", "zh-CN": "超新星", "source": "manual"}
